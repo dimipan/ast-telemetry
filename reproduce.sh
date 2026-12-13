@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
 # Reproduce the paper. Run from the repository root. Outputs go to $AST_OUTPUT (default outputs/).
-#   ./reproduce.sh            studies, component analysis and Study 4 evaluation of the saved policies (~9 min on one core)
+#   ./reproduce.sh            every result: studies, component analysis, Study 4 evaluation of the saved policies
+#                             and the revision analyses (~18 min on one core)
 #   ./reproduce.sh studies    Studies 1-3 (~6 min on one core)
 #   ./reproduce.sh components component analysis of the friction index, Appendix E (~4 min)
 #   ./reproduce.sh rl-eval    Study 4: evaluate the 300 saved policies in checkpoints/study4 (Table 1, Fig. 5)
+#   ./reproduce.sh revision   simpler detectors, resolution state, saturation and no-gain stopping rule
+#                             (Appendix E.1-E.2, F.4 and I.4; PROTOCOL_REVISION.md) (~9 min)
 #   JOBS=16 ./reproduce.sh rl-train   Study 4: retrain the 300 policies, then evaluate them (~1-2 h on 16 cores)
 # Every target ends with the figures and a comparison of all results with reference/.
 set -euo pipefail
@@ -25,6 +28,11 @@ studies() {
 }
 components() { python experiments/component_analysis.py; }
 rl_eval() { python experiments/study4_evaluate.py checkpoints/study4; }
+revision() {
+    python experiments/revision_detectors.py
+    python experiments/revision_saturation.py
+    python experiments/revision_termination.py
+}
 rl_train() {
     python experiments/study4_train.py --jobs "$JOBS"
     python experiments/study4_evaluate.py "$AST_OUTPUT/study4_checkpoints"
@@ -34,10 +42,11 @@ case "${1:-all}" in
     studies) studies ;;
     components) components ;;
     rl-eval) rl_eval ;;
+    revision) revision ;;
     rl-train) rl_train ;;
     figures) ;;
-    all) studies; components; rl_eval ;;
-    *) echo "usage: $0 [all|studies|components|rl-eval|rl-train|figures]"; exit 1 ;;
+    all) studies; components; rl_eval; revision ;;
+    *) echo "usage: $0 [all|studies|components|rl-eval|revision|rl-train|figures]"; exit 1 ;;
 esac
 python experiments/figures.py --outputs "$AST_OUTPUT"
 python experiments/check.py --outputs "$AST_OUTPUT"

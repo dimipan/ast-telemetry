@@ -55,3 +55,37 @@ and Table E.2 values. The full readout equals the monitor's own friction at ever
 - **SAR.** Stall burden for every detector is computed over all turns, as for AST.
 - **Saturation strata.** Span coverage is not defined within a stratum, so it is not reported per stratum.
   MetaWorld C0 has no stall labels, so only clean alarm rates are reported for it.
+
+## 2026-12-13: corrections after the independent audit
+
+The entry above is kept as written. It is corrected here.
+
+- **Harness assertion.**
+  - The entry above says the full readout "equals the monitor's own friction at every exchange (asserted)". That
+    assertion was self-referential. `revision_common._friction` replaced `Monitor.friction` and returned its own
+    `full` readout, so the check compared the replacement with itself.
+  - `revision_common` now keeps the unpatched `Monitor.friction` and asserts at every exchange that the `full`
+    readout equals it, called separately on the same state (tolerance 1e-12).
+  - Rerun on 2026-12-13 (Python 3.12, single-thread BLAS): the assertion held at every exchange of A, B and C. All
+    previously archived values in `reference/revision/*.json` are unchanged (max |diff| 0).
+  - A standalone check before the fix found the same result: 8,848 calls, max difference 0.0.
+  - The independent audit found exact agreement by the same method.
+- **Secondary operating point.**
+  - `PROTOCOL_REVISION.md` required each comparator's negative alarm rate to equal AST's. The implemented rule
+    takes the smallest threshold whose in-sample rate does not exceed AST's, because integer counter scores tie.
+  - Equality holds in 6 of the 20 comparisons.
+  - This tie-handling rule was not prespecified. It was documented with the results, without a prior amendment.
+  - The same nominal exchanges select and evaluate the threshold, so these are in-sample operating points.
+- **Preliminary saturation count.**
+  - The exploratory count made before the protocol, 38 of 280 MetaWorld I1 stall exchanges in the saturated
+    stratum, is superseded: the count is 40/280 before warm-up exclusion and 40/200 scored.
+  - The difference of two events is not explained by warm-up exclusion.
+  - The exploratory 74% and 60% shares are unchanged.
+- **Added outputs.** No analysis or parameter changed.
+  - `detectors.json` gains `labelled_resolution_state`: attained resolution and AST alarm location on scored
+    labelled exchanges (paper Table E.6).
+  - `termination.json` gains `paired_with_own_termination_condition`: each policy evaluated under its own
+    termination condition and under the no-gain rule (Table F.1). All 209 policies that complete under their own
+    condition complete on the same exchange under the no-gain rule. The 91 others fail under both.
+- **Reproduction.** `./reproduce.sh` now runs these analyses (`revision` target, also part of `all`), and
+  `check.py` compares `outputs/revision/*.json` with `reference/revision/`.

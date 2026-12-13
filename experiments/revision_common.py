@@ -3,7 +3,8 @@
 The published monitor is not modified. Its friction method is wrapped so that, at every exchange, the published
 readout is recorded together with readouts computed from the same causal state:
 
-    full        published SI (asserted equal to the monitor's own output)
+    full        published SI (asserted equal, at every exchange, to the unpatched Monitor.friction called separately
+                on the same state; until 2026-12-13 the assertion compared the readout with itself, see VERIFICATION.md)
     no_gate     D = 1                                  (Appendix E, La)
     no_volume   1 - upsilon_i = 1                      (Appendix E, Lb)
     nearest     nearest-vector recurrence              (Appendix E, Lc)
@@ -57,7 +58,7 @@ def _readouts(self, r, gain):
     return out, ranks
 
 
-_original_init, _original_step = M.Monitor.__init__, M.Monitor.step
+_original_init, _original_step, _original_friction = M.Monitor.__init__, M.Monitor.step, M.Monitor.friction
 
 
 def _init(self, *args, **kwargs):
@@ -69,6 +70,8 @@ def _init(self, *args, **kwargs):
 def _friction(self, r, gain):
     self._last, self._ranks = _readouts(self, r, gain)
     self._dim = int(np.asarray(r).shape[0])
+    reference = _original_friction(self, r, gain)
+    assert abs(self._last["full"] - reference) < 1e-12, "full readout differs from the original Monitor.friction"
     return self._last["full"]
 
 

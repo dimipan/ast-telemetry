@@ -194,6 +194,16 @@
      "auc_difference_AST_minus_comparator": 0.0875964837049743,
      "verdict": "AST advantage"
     }
+   },
+   "labelled_resolution_state": {
+    "labelled": 440,
+    "nominal": 1060,
+    "target_complete": 70,
+    "all_complete": 0,
+    "low_gain": 409,
+    "ast_alarms": 328,
+    "ast_alarms_target_complete": 0,
+    "ast_alarms_all_complete": 0
    }
   },
   "MiniGrid I2": {
@@ -412,6 +422,16 @@
      "comparator": 0.525,
      "difference_AST_minus_comparator": -0.05833333333333335
     }
+   },
+   "labelled_resolution_state": {
+    "labelled": 240,
+    "nominal": 1260,
+    "target_complete": 96,
+    "all_complete": 0,
+    "low_gain": 228,
+    "ast_alarms": 112,
+    "ast_alarms_target_complete": 0,
+    "ast_alarms_all_complete": 0
    }
   },
   "Crafter injected": {
@@ -608,6 +628,16 @@
      "auc_difference_AST_minus_comparator": 0.15637891403954762,
      "verdict": "AST advantage"
     }
+   },
+   "labelled_resolution_state": {
+    "labelled": 367,
+    "nominal": 179,
+    "target_complete": 7,
+    "all_complete": 0,
+    "low_gain": 360,
+    "ast_alarms": 256,
+    "ast_alarms_target_complete": 0,
+    "ast_alarms_all_complete": 0
    }
   },
   "MetaWorld I1": {
@@ -804,6 +834,16 @@
      "auc_difference_AST_minus_comparator": 0.005339285714285769,
      "verdict": "no difference demonstrated (within 0.02, descriptive)"
     }
+   },
+   "labelled_resolution_state": {
+    "labelled": 200,
+    "nominal": 700,
+    "target_complete": 0,
+    "all_complete": 0,
+    "low_gain": 200,
+    "ast_alarms": 200,
+    "ast_alarms_target_complete": 0,
+    "ast_alarms_all_complete": 0
    }
   },
   "MetaWorld I2": {
@@ -1022,6 +1062,16 @@
      "comparator": 0.039285714285714285,
      "difference_AST_minus_comparator": -0.0035714285714285726
     }
+   },
+   "labelled_resolution_state": {
+    "labelled": 280,
+    "nominal": 620,
+    "target_complete": 269,
+    "all_complete": 266,
+    "low_gain": 280,
+    "ast_alarms": 10,
+    "ast_alarms_target_complete": 0,
+    "ast_alarms_all_complete": 0
    }
   }
  },

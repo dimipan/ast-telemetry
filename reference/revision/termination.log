@@ -8,7 +8,3 @@ trained B/Coupled-Blind    cats 3.47 [2.63,4.27]  full 0.20 [0.10,0.30]  turns 9
 trained B/AST-Obs          cats 1.57 [0.63,2.87]  full 0.10 [0.00,0.27]  turns 4.8   | published cats 1.73 full 0.10
 trained B/AST-Pen          cats 7.07 [6.33,7.77]  full 0.87 [0.77,0.97]  turns 7.5   | published cats 7.07 full 0.87
 trained B/Full-AST         cats 6.93 [6.23,7.60]  full 0.83 [0.73,0.93]  turns 7.4   | published cats 6.93 full 0.83
-
-real	0m8.040s
-user	0m19.262s
-sys	0m0.834s

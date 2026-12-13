@@ -31,7 +31,9 @@ pytest
 ## Reproduce
 
 ```bash
-./reproduce.sh                  # Studies 1-3, component analysis, Study 4 from the saved policies (~9 min on one core)
+./reproduce.sh                  # every result: Studies 1-3, component analysis, Study 4 from the saved policies,
+                                # simpler detectors, saturation and no-gain stopping rule (~18 min on one core)
+./reproduce.sh revision         # only the analyses of Appendices E.1-E.2, F.4 and I.4 (PROTOCOL_REVISION.md, ~9 min)
 JOBS=16 ./reproduce.sh rl-train # Study 4 retrained from scratch (~1-2 h on 16 cores)
 ```
 

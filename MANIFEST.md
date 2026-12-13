@@ -1,7 +1,8 @@
 # Manifest
 
-Each figure and table of the paper (29-page version), the script that produces it, and the output it is
-checked against. Outputs are written to `outputs/<study>/` and compared with `reference/<study>.json` by
+Each figure and table of the paper (29-page version, and the revised version with Appendices E.1-E.2, F.4 and
+I.4), the script that produces it, and the output it is checked against. Outputs are written to
+`outputs/<study>/` and compared with `reference/<study>.json` (and `reference/revision/*.json`) by
 `experiments/check.py`.
 
 | Paper item | Script | Output | Status |
@@ -22,4 +23,8 @@ checked against. Outputs are written to `outputs/<study>/` and compared with `re
 | Table E.1, gain-gate exposure cells ("10.8 to 44.9 points in all seven eligible cells", footnote b) | — | — | pending: eligibility rule of the original protocol |
 | Table 1, Fig. 5, closed-loop PPO | `study4_evaluate.py checkpoints/study4`, `figures.py` | `study4/table1.json`, `figures/fig5_rl.png` | verified |
 | Appendix F, cost-weight calibration (ρ = 0.143) | `study4_train.py` | `checkpoints/study4/rho.json` | verified |
+| Results 3.4.5 and Appendix E.1, simpler detectors; Tables E.3, E.4, E.5 (all k in {2, 3, 5}) | `revision_detectors.py` | `revision/detectors.json` | verified (revised paper) |
+| Results 3.4.2-3.4.3 and Appendix E.2, resolution state on labelled exchanges; Table E.6 | `revision_detectors.py` | `revision/detectors.json`, key `labelled_resolution_state` | verified (revised paper) |
+| Section 3.5 and Appendix F.4, no-gain stopping rule; Table F.1 | `revision_termination.py` | `revision/termination.json` | verified (revised paper) |
+| Section 2.2 and Appendix I.4, rank saturation; Table I.1 | `revision_saturation.py` | `revision/saturation.json` | verified (revised paper) |
 | Extended Data Table 1, Table A.1, Appendices G-I | Descriptive; bindings in `asttel/bindings/`, monitor in `asttel/monitor.py` | — | — |

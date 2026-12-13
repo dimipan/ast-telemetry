@@ -43,6 +43,15 @@ def main():
         worst, mismatched = compare(json.loads(ref.read_text()), json.loads(result.read_text()))
         status = "ok" if worst <= TOLERANCE.get(study, 1e-6) and not mismatched else "differs"
         print(f"{study:22s} {status:8s} max |diff| {worst:.2e}" + (f"  mismatched {mismatched[:3]}" if mismatched else ""))
+    for ref in sorted((REFERENCE / "revision").glob("*.json")):
+        result = Path(args.outputs) / "revision" / ref.name
+        name = f"revision/{ref.stem}"
+        if not result.exists():
+            print(f"{name:22s} not run")
+            continue
+        worst, mismatched = compare(json.loads(ref.read_text()), json.loads(result.read_text()))
+        status = "ok" if worst <= 1e-9 and not mismatched else "differs"
+        print(f"{name:22s} {status:8s} max |diff| {worst:.2e}" + (f"  mismatched {mismatched[:3]}" if mismatched else ""))
 
 
 if __name__ == "__main__":

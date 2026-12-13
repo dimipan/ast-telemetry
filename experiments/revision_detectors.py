@@ -37,6 +37,31 @@ def verdict(cell, ast_auc, comp_auc):
     return "no difference demonstrated (within 0.02, descriptive)"
 
 
+def resolution_state(runs, warmup, schema, complete=0.80):
+    """Attained resolution on scored labelled exchanges (post-update state, as the monitor evaluates it)."""
+    c = dict.fromkeys(("labelled", "nominal", "target_complete", "all_complete", "low_gain", "ast_alarms",
+                       "ast_alarms_target_complete", "ast_alarms_all_complete"), 0)
+    for records in runs:
+        for r in records:
+            if r["t"] <= warmup:
+                continue
+            if not r["stall_gt"]:
+                c["nominal"] += 1
+                continue
+            up, target = r["upsilon"], r["target"]
+            tc = target in up and up[target] >= complete
+            ac = all(up[d] >= complete for d in schema)
+            alarm = r["si"] > THETA
+            c["labelled"] += 1
+            c["target_complete"] += tc
+            c["all_complete"] += ac
+            c["low_gain"] += r["g"] < 0.01
+            c["ast_alarms"] += alarm
+            c["ast_alarms_target_complete"] += alarm and tc
+            c["ast_alarms_all_complete"] += alarm and ac
+    return c
+
+
 def main():
     out = output_dir("revision")
     cells = study3_conditions()
@@ -65,6 +90,7 @@ def main():
                 name: {"AST": ast["recall"], "comparator": row[name]["primary"]["recall"],
                        "difference_AST_minus_comparator": ast["recall"] - row[name]["primary"]["recall"]}
                 for name in ("R", "N", "N_glob", "N_loc")}
+        row["labelled_resolution_state"] = resolution_state(runs, warmup, schema)
         result["study3"][cell] = row
 
     sessions = sar_sessions()

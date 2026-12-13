@@ -61,8 +61,10 @@ def main():
         model = PPO.load(path, device="cpu")
         env = NoGainTermination(corpora[corpus], embeddings, variant)
         eval_seed = 10000 + seed * 100_000 + CORPORA.index(corpus) * 1_000
-        rows.append({"trained": trained, "variant": variant, "seed": seed, "corpus": corpus,
-                     **rollout(model, env, eval_seed)})
+        alt = rollout(model, env, eval_seed)
+        own = rollout(model, InterviewEnv(corpora[corpus], embeddings, variant, condition=trained), eval_seed)
+        rows.append({"trained": trained, "variant": variant, "seed": seed, "corpus": corpus, **alt,
+                     "own_condition": {k: own[k] for k in ("full_resolution", "turns", "categories_resolved")}})
     seed_means = defaultdict(list)
     for r in rows:
         seed_means[(r["trained"], r["variant"], r["seed"])].append(r)
@@ -77,8 +79,20 @@ def main():
                     for metric in METRICS},
                 "published_same_training_condition": published[f"{trained}/{variant}"],
             }
+    paired = {}
+    for trained in ("A", "B"):
+        for variant in VARIANTS:
+            sel = [r for r in rows if r["trained"] == trained and r["variant"] == variant]
+            paired[f"trained {trained}/{variant}"] = {
+                "complete_both": int(sum(r["full_resolution"] and r["own_condition"]["full_resolution"] for r in sel)),
+                "complete_own_only": int(sum(r["own_condition"]["full_resolution"] and not r["full_resolution"] for r in sel)),
+                "complete_no_gain_only": int(sum(r["full_resolution"] and not r["own_condition"]["full_resolution"] for r in sel)),
+                "complete_both_same_turn": int(sum(r["full_resolution"] and r["own_condition"]["full_resolution"]
+                                               and r["turns"] == r["own_condition"]["turns"] for r in sel)),
+                "n": len(sel)}
     write_json(out / "termination.json", {"rule": f"truncate after {K} consecutive exchanges with aggregate gain < {EPS}",
-                                          "n_policies": len(rows), "table": table})
+                                          "n_policies": len(rows), "table": table,
+                                          "paired_with_own_termination_condition": paired})
     for key, row in table.items():
         n = row["no_gain_termination"]
         p = row["published_same_training_condition"]

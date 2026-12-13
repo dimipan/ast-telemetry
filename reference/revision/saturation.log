@@ -24,7 +24,3 @@
    sessions saturating 20/20  first {'min': 19, 'median': 21.0}  share of active 0.158  of contributing 0.059  vol 0.20602618509860804
    S0     n_event   22 n_clean  278  AST auc 0.5085022890778287  alarm event 0.0  alarm clean 0.0683453237410072
    S1+S2  n_event  258 n_clean  342  AST auc 0.4953137041570334  alarm event 0.03875968992248062  alarm clean 0.05263157894736842
-
-real	5m18.303s
-user	5m33.221s
-sys	0m4.796s
