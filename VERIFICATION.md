@@ -89,3 +89,34 @@ The entry above is kept as written. It is corrected here.
     condition complete on the same exchange under the no-gain rule. The 91 others fail under both.
 - **Reproduction.** `./reproduce.sh` now runs these analyses (`revision` target, also part of `all`), and
   `check.py` compares `outputs/revision/*.json` with `reference/revision/`.
+
+## 2026-12-13: Investigation D closed by removal (option C)
+
+- **Claims.** The 29-page paper's Table E.1 exposure cells could not be reproduced: "10.8 to 44.9 percentage
+  points in all seven eligible cells" and footnote b (Crafter: 69 qualifying exchanges, 62 seeds, 44.9 points;
+  25 exchanges after warm-up, 80.0 points).
+- **Search.** The eligibility rule that defines a qualifying exchange was not found on the working machine:
+  - home directory, session records, archives;
+  - the earlier public repository and its outputs.
+  The folder `ast_manuscript_revision` on the other machine was not available.
+  The `results/checks` path cited by the 29-page paper was never part of the public repository.
+- **Decision.** The advisers authorised removal (option C) and ruled out constructing a new rule. The revised paper
+  therefore removes:
+  - the seven-cell claim and footnote b;
+  - footnote c, which qualified the cell count;
+  - footnote a, the amendment chronology, whose timing cannot be substantiated;
+  - the eligibility-rule sentence;
+  - the statements that the component analysis and its criteria were prespecified.
+- **Kept.** Every value in Table E.2 (reproduced exactly) and the analytical property of the gate: D(rho) <= 1
+  for rho >= 0, so the gate cannot raise friction under non-negative gain.
+- **Code and reference.** `component_analysis.py` and `reference/component_analysis.json` now mark the exposure
+  cells as not reported. No analysis was rerun under a new rule.
+
+## 2026-12-13: release check for v2.0
+
+A fresh output folder, Python 3.12, single-thread BLAS. `./reproduce.sh` (all targets except retraining) ran in 17.5 min.
+
+- **Exit status:** zero.
+- **Reference comparison:** all 15 outputs match `reference/`.
+  - Study 3 MetaWorld agrees to 1.8e-4, inside its documented tolerance.
+  - Every other output agrees to 6e-14 or better, including the component analysis, Study 4 and the three revision analyses.
