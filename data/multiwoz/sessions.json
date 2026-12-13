@@ -1,0 +1,4536 @@
+{
+ "schema": [
+  "departure",
+  "destination",
+  "day",
+  "leaveat",
+  "arriveby",
+  "people"
+ ],
+ "sessions": [
+  {
+   "dialogue_id": "SNG0285.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I have 19 trains going to broxbourne on Sunday. To help narrow it down, where would you like to depart from and what time?",
+     "answer": "I want it to leave from cambridge after 09:15.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Let me look up those times for you. One minute.",
+     "answer": "Not looking to book, can I just get the train ID, price, and travel time? Thanks!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "I'm sorry, I'm not finding that fits those criteria. Is there a different time you could leave?",
+     "answer": "There are no trains going to broxbourne from cambridge on Sunday after 09:15?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "No, I'm sorry, it doesn't appear that those trains run on Sundays.  Is there a different day you could travel?  Also, will you leave from Broxbourne or Cambridge?",
+     "answer": "I need to go TO Broxbourne FROM Cambridge on Sunday, leaving any time after 9:15. Please check again with those details, please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "I'm terribly sorry -- you are correct.  There are trains every hour, at one minute past. There is a 10:01 train on Sunday, for example. Travel time is 60 minutes.",
+     "answer": "Great. What's the train ID and price?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "The TrainID is TR9580 which leaves at 10:01. The price From Cambridge to Broxbourne is 14.32 pounds. Do you need additional information?",
+     "answer": "Yes, what is the duration of the train ride?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "The duration is six minutes. Can I get you a ticket?",
+     "answer": "No, that's all right.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG02243.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I'd be happy to help. Are you departing from a specific station, or do you have a specific destination in mind?",
+     "answer": "I'd like to leave from London and travel to Cambridge on Saturday around 15:00",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Would you like to depart from London Kings Cross or London Liverpool Street?",
+     "answer": "I would like to depart from Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Please state your departure location and your destination. Also, is 15:00 the time you want to leave or to arrive?",
+     "answer": "I am leaving from cambridge going to broxbourne and want to arrive by 8:30.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "How about TR8674? It leaves at 05:01.",
+     "answer": "As long as it arrives by 8:30 that sounds good. I'll need 7 seats please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "It does and I have booked 7 seats for you.  Anything else?",
+     "answer": "Reference number please?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Sure, the reference number is VATL0RJL. Is there anything else I can help you with?",
+     "answer": "That is all, thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01160.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I have a train going to London King's Cross that will leave at 05:00.",
+     "answer": "Actually I need to go to London Liverpool Street from Cabridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Alright, what time would you like to leave?",
+     "answer": "I would like to leave anytime after 20:15.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Ok, I have TR9616 that leaves at 21:39. Will that work for you?",
+     "answer": "Is that on Tuesday? If so that would work. I'll need the train ID and price.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "The train ID is TR9616.",
+     "answer": "I also need the price.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "The price is 16.60 pounds.  Do you need any further assistance?",
+     "answer": "No, that's all. Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01180.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Many trains leave Cambridge around 20:45, what is the destination?",
+     "answer": "I need to get to london liverpool street.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "I have several options for you, and the price and exact departure time varies by day of the week. Do you have a day preference?",
+     "answer": "I would like to leave on Thursday",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Train TR3695 leaves 21:59 and arrives on 23:27.  Would you like to book it?",
+     "answer": "Thanks, that's all. Good bye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01252.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Ok I can assist you with that.  Where will you be departing from?",
+     "answer": "I will be leaving from Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "I found more than 1,000 trains. Do you have a destination in mind?",
+     "answer": "I need to go to Birmingham New Street.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Thanks. And what day will you be traveling, please?",
+     "answer": "Monday is the day I plan to travel",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "these is the schedule for that day",
+     "answer": "I need a train going to birmingham new street leaving on monday. The train is going to cambridge leaving after 18:30.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "TR3283 leaves Cambridge at 19:01 and arrives at birmingham new street at 21:44. Do you want a booking?",
+     "answer": "Yes.  Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Is it one ticket you need or more?",
+     "answer": "Just one ticket please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Booking was successful, the total fee is 75.09 GBP payable at the station. Reference number is : BP0P7TU6.",
+     "answer": "Thank you.That's all I need for now.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01185.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are several available option to travel to Kings cross today. What time would you like to travel?",
+     "answer": "I need to travel after 9am",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "There are 56 trains. How does the TR2000 train that leaves at 9 am sound?",
+     "answer": "that will be ok. thank you for your help",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Can I look up anything else for you?",
+     "answer": "That's on Wednesday, right?",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "No, that's on Friday, actually. On Wednesday, I have TR6583 departing Cambridge at 9:00, going to London King's Cross. Will that work for you?",
+     "answer": "Okay very good. What's the train ID on that please?",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "TR6583, would you like for me to get you tickets?",
+     "answer": "Yes please book that train for me.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Sure, will you be traveling alone?",
+     "answer": "Yes it's just going to be me.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "I've booked you a ticket. The fee is 23.6 GBP, payable at the station. The reference number is 3XI4V3C1. Is there anything else I can assist with?",
+     "answer": "No, that's all. Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 8,
+     "question": "thanks for your service",
+     "answer": "Have a nice day.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 9,
+     "question": "Have a great day. Let me know if you need any other help.",
+     "answer": "I will. Thanks again!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01339.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I'd love to help. Where are you departing from?",
+     "answer": "The train should depart from cambridge and should leave on friday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "How does train TR1090 that leaves at 13:40 sound?",
+     "answer": "That sounds like an excellent choice! Thank you for the help!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "welcome. at your service next time",
+     "answer": "Can you make a booking for me?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Your train leaving at 13:40 from Cambridge going to Stansted airport has been booked.  Your reference number is 39OY8NLR. The total fee is 10.1 GBP payable at the station.",
+     "answer": "I just need to verify that that booking is for 4 people. If not, can you change it?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "I have you for for, reference is X06J64WK. What else may I do?",
+     "answer": "I think we have taken care of everything. Thank you so much for your time!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01208.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are 70 trains meeting those requirements. What day of the week are you leaving?",
+     "answer": "I need to leave on Saturday and arrive by 17:00.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "I have a train that fits your criteria Saturday, it leaves at 05:17 and arrives at 06:08. Would you like me to book it for you?",
+     "answer": "No, I need to arrive by 5:00 no 6:00 can you check the schedule again?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "I have a train that arrives at 16:08. Is that what you are looking for?",
+     "answer": "I need to arrive in Cambridge by 17:00.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Booking was successful, the total fee is 18.88 GBP payable at the station .\nReference number is : 8602X6OE.",
+     "answer": "Thank you for your help",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Is there anything else I can help you with?",
+     "answer": "No thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG1313.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where would you like to go?",
+     "answer": "I would like to depart from Cambridge, and travel to Bishops Stortford.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Is there a time you would like to be picked up  by?",
+     "answer": "I want to get there by 12:45.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The TR7928 goes from cambridge to bishops stortford on monday at 11:29 arriving at 12:07.  Shall I book that for you?",
+     "answer": "I need to book it right now but what is that travel time?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "The travel time on TR7928 is 38 minutes. Should I book it for you?",
+     "answer": "What is the price for that train?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "The price is 10.10 pounds per ticket. I can make those reservations for you if you'd like.",
+     "answer": "Not right now. I need to make sure of how many of us can go. Thank you",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG02053.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I'd love to help! where's your destination?",
+     "answer": "I would like to go to London Liverpool Street.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "I'd love to help! Where are you departing from?",
+     "answer": "I am departing from cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "How about TR5154 that leaves at 05:59?",
+     "answer": "help me  get price and train ID",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "The price is 16.60 pounds. Train ID is TR5154. Would you like to make a reservation for this train?",
+     "answer": "Not today, thank you. Does the train arrive by 09:15?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "No, it arrives at 7:27.",
+     "answer": "Can you go ahead and book it and get me a price please?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Before booking, could you please confirm either the time you'd like to depart or arrive?",
+     "answer": "I need to arrive at 09:15.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "How about TR5154 which leaves on Friday at 05:59 and arrives by 07:27. It is 16.60 pounds and total trip is 88 minutes. Would you like me to book that?",
+     "answer": "No I don't need to book. Thanks for the information.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG02042.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where are you headed?",
+     "answer": "I am heading to Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "How about TR5570 that leaves at 05:32?",
+     "answer": "I will need to arrive by 17:15.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "What day will you be travelling?",
+     "answer": "I will be leaving on Wednesday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "How about the TR0788 train that leaves at 05:32?",
+     "answer": "Does that train arrive in Cambridge before 17:15?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "TR0788 arrives in cambridge by 06:32.  Would you like me to find something closer to arriving at 17:15?",
+     "answer": "Yes, and I'll just need the train id and departure time.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "TR5972 leaves Broxbourne  Wednesday at 15:32 and arrives in Cambridge at 16:32, The fare is 17 pounds 90.",
+     "answer": "Okay. Would you please book 2 tickets for that one?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Booking was successful, the total fee is 35.79 GBP payable at the station .\nReference number is : G2JZA2ZE.",
+     "answer": "I can't imagine why I asked you to book passage. I always buy my own tickets. In any case, thanks ever so much.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 8,
+     "question": "Is there anything else I can help you with today?",
+     "answer": "no thanks for your service i enjoyed",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01311.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Is there a specific destination you need to depart from?",
+     "answer": "Yes, the train should arrive by 18:15 and should depart from ely.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "What is your destination?",
+     "answer": "I want to go to Cambridge, please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "trainID\tdeparture\tdestination\tday\tleaveAt\tarriveBy\tprice\tduration\tbook\n(optional)\nTR8519\tely\tcambridge\tfriday\t05:35\t05:52\t4.40 pounds\t17 minutes\t\nTR8510\tely\tcambridge\tfriday\t07:35\t07:52\t4.40 pounds\t17 minutes\t\nTR3976\tely\tcambridge\tfriday\t09:35\t09:52\t4.40 pounds\t17 minutes\t\nTR0212\tely\tcambridge\tfriday\t11:35\t11:52\t4.40 pounds\t17 minutes\t\nTR0236\tely\tcambridge\tfriday\t13:35\t13:52\t4.40 pounds\t17 minutes there is a sample",
+     "answer": "Thanks, that's all I need.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Did you say you were leaving on Friday?",
+     "answer": "I need to leave on Thursday, not Friday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "I see. All right, I've adjusted that information for you.",
+     "answer": "That is all i needed.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG1231.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "We have a large amount of trains that day, is there a specific location?",
+     "answer": "I want to go from london liverpool street to cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "What time would you like to leave?",
+     "answer": "I want to leave after 08:45 please",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The first train to London Liverpool street is at 09:39 and arrives at 11:07 in Cambridge. Does this time work for you? or would you like later?",
+     "answer": "Oh sorry, I wanted a train on Friday, not Saturday. Anything after 08:45 from london liverpool street. to cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "I'm sorry. There is no train leaving from london live to cambridge on friday by 8:45. Would you like to try a different day or time?",
+     "answer": "what are the available options",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "I apologize for the earlier confusion, we do have trains leaving every two hours starting at 09:39 until 01:07am. Which time works for you?",
+     "answer": "Tell me the arrival time of the 09:39 train please",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Sure. The 9:30 train leaves London Liverpool Street on Friday and arrives in Cambridge by 11:07. Would you like me to book that?",
+     "answer": "yes, i will book that",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Of course, how many tickets will you need?",
+     "answer": "I just need one ticket please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 8,
+     "question": "I have you booked on the TR0637 train. The total cost is 16.60 GBP, and the reference number is KQMHCZNL. IS there anything else that I can help you with?",
+     "answer": "No that is everything that I need.  Thank you so much for your help.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0337.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Do you want the earliest train?",
+     "answer": "It needs to leave after 9:15",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "There are 105 trains making that trip do you have a day you need to travel?",
+     "answer": "I am looking to leave on Thursday. Can you also please give me the train ID for this trip?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "TR0031 leaves at 9:24, would you like me to book it for you?",
+     "answer": "That might be cutting it a little close. Maybe one an hour later?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Okay I have a 10:24 that arrives at 10:52.",
+     "answer": "Can you give me the train ID for the 10:24?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Sure, the TR2635\ttrain leaves at 10:24 and arrives at 10:52 with a travel time of 28 minutes.",
+     "answer": "Thank you very much. I appreciate your help.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Did you need anything else today, or may I close this conversation in our system?",
+     "answer": "That's all. Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01161.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "TR7423\tcambridge\tlondon kings cross\tsunday\t05:00\t05:51\t18.88 pounds\t51 minutes",
+     "answer": "Can you verify that it will arrive in stevenage by 09:00?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Ah, no, you will need another train to get to Stevenage. TR5390 leaves at 05:21 and TR3889 leaves at 07:21. Do you have a preference?",
+     "answer": "I don't have a preference I just need to arrive by 09:00. Can you please provide me the travel time, departure time and price?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "TR3889 departs at 07:21 and takes 49 minutes to arrive. The fee is 10.24 pounds. Would you like me to book that for you?",
+     "answer": "Thanks, that's all. Good bye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0435.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are daily departures from Cambridge at 07:06 that arrive in Petersborough at 07:56.  Which day were you planning to travel?",
+     "answer": "I am planning to travel on Thursday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "There are daily departures from Cambridge at 07:06 that arrive in Petersborough at 07:56. Would you like to book tickets?",
+     "answer": "Yes, I'll need 4 tickets please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Your Booking was successful, the total fee is 66 GBP payable at the station .The reference number is : ZW9TAO4I.",
+     "answer": "Great, thanks! That's all I needed.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG1203.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where would you like the train to take you?",
+     "answer": "I need to leave from cambridge and get to Kings Lynn by 8:00 on Saturday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "The TR2973 leaves from cambridge on Saturday at 07:11 and arrives at kings lynn at 07:58. If you want one that leaves more time there is one an hour earlier.",
+     "answer": "That one will work, can you get me 7 tickets please?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Alright, I've booked that and it was successful. Your Reference number is D2D4VN6F and the total fee is 62.72 GBP. Anything else?",
+     "answer": "That's all for today. Have a great one!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01210.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Yes, what day and time will you be travelling?",
+     "answer": "I'm traveling to Norwich on Thursday after 20:00 (8 pm)",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Will you be departing from Cabridge?",
+     "answer": "No, I'm looking to leave from Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Ok I have found a train that departs at 22:36 and arrives 23:55 it is 17.60 pounds, would you like me to book it for you?",
+     "answer": "Thanks, that's all. Good bye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0361.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I have 14 trains that will arrive before that time, is there a particular day you'd like?",
+     "answer": "I would like to leave on Wednesday.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "I have no trains leaving at that time on Wednesday. Could you pick a different time or date?",
+     "answer": "You have no trains departing Cambridge to london liverpool street on Wednesday that will arrive by 8:30?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Oh wait I have found you one that departs at 5:59 and arrives in London at 7:27. would that do? Everything else is later.",
+     "answer": "Yes that is fine. How long is the journey and how much is the ticket by the way?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "It will be 88 minutes and the price is 16.60 pounds. Shall I book a ticket?",
+     "answer": "Yes book me a ticket please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "No problem, your ticket is booked.  The reference number is 69URTU8A.",
+     "answer": "Thank you, that's all I needed today.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG02251.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "the train id is TR7966",
+     "answer": "How much is a ticket?",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "The train ticket will cost you 10.10 pounds.",
+     "answer": "Does that train arrive by 16:45, I need to be there by then.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The TR7966 is the first train of the day, arriving at 6:08. The latest train arriving before 16:45 would be the TR9427 arriving at 16:08. Would you prefer that?",
+     "answer": "Do either of those trains depart from Cambridge? I'd like to leave from there if possible.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "TR7966 does depart from Cambridge and arrives at 6:08. The latest train from Cambridge to Stansted airport on Thursday arrives at 10:10. It is train TR6242. Which do you prefer?",
+     "answer": "The 10:10 would work for me!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Alright, how many tickets do you need?",
+     "answer": "I can get my own ticket, thank you. How much will it cost?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "The fare is 10 pounds 10. May I help you with anything else?",
+     "answer": "No, that's all Thanks",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Thanks I have enjoyed the service",
+     "answer": "THE CONVERSTION    IS  ABOUT THE TRAIN   TICKET BOOK",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01434.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "What time would you like the train to arrive at Cambridge? Keep in mind the train ride duration is approximately 28 minutes.",
+     "answer": "Arrival time doesn't matter so much, but I want to leave after noon. Not a morning person :)",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "How about TR5985? It leaves at 12:40.",
+     "answer": "Thank you goodbye",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01209.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where are you departing from, please?",
+     "answer": "I am leaving from Cambridge where I am now.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "What is your destination?",
+     "answer": "I'm going to london liverpool street.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Booking was successful, the total fee is 23.6 GBP payable at the station .\nReference number is : XFCGPXHA.",
+     "answer": "Thank you, that's all I need. good bye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01284.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I have found several, is there a day and time you are looking for?",
+     "answer": "I plan to leave this Saturday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Okay, is there a specific time you would like to leave or arrive by?",
+     "answer": "I would like to arrive in Cambridge by 8:15.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "TR4162 arrives in Cambridge on Saturday by 08:07, will this suit you?",
+     "answer": "tell me about the departure and travel time",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "TR4162 departs at 7:29 and total duration is 38 minutes. Do you need to reserve a seat?",
+     "answer": "Not yet, I was just looking for information. Thank you for all of your help.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01326.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Alright, where will you be leaving from, or where are you heading?",
+     "answer": "The train should go to cambridge and should depart from stansted airport.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Alright, I have many options for you depending on the day of the week or times you wish to travel. Do you have a preference?",
+     "answer": "leaves at 1900hrs, arrives on sunday and booked fir one person.get me the reference number too",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Booking was successful, the total fee is 10.1 GBP payable at the station .\nReference number is : 70MPLUW8.",
+     "answer": "Thank you for your help.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01535.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are several trains where are you going?",
+     "answer": "I am going to Cambridge from Leicester.  I am planning to leave on Sunday and I need to be there by 11:45.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "If you take the TR1079 at 9:09 you can arrive in Cambridge by 10:54. Would you like me to book it?",
+     "answer": "Yes, that sounds great. I would like to  book the train for 7 people. What is the reference number?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "there is the reference number TR4106",
+     "answer": "Thank you for your help",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Thank you for using our services. Do you need any further assistance?",
+     "answer": "That is all I needed.  Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "You're welcome. Have a nice day and please call us again!",
+     "answer": "Wait, I don't think that's a valid reference number.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "35VBB0LK if your reference numbers, what else may I help you with?",
+     "answer": "Great. Nothing else. Thanks, again. Goodbye for now.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0323.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where will you be going?",
+     "answer": "I want to go to Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "When will you be leaving?",
+     "answer": "I would like to leave after 14:15 on tuesday please",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "TR8932 departs at 15:11 would that work for you?",
+     "answer": "Yes, please give me travel time.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "That will be 47 minutes.",
+     "answer": "Great, that's all I need, thanks!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0351.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "But of course. I just need a bit more info. What time do you want to leave and on what day?",
+     "answer": "I want to leave on Monday. It doesn't matter what time the train leaves as long as I arrive by 14:00.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Just to confirm:  Is your destination Cambridge or another city?",
+     "answer": "Yes, my destination is Cambridge, and I'll be coming in from Broxbourne.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Okay, that helps give us a good start, what day are you wanting to travel?",
+     "answer": "Monday, please. For 6 people.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "It looks like there is a train leaving broxbourne at 12:32 and arriving in cambridge at 13:32. The price is 17.90 pounds per passenger. Shall I book this for you?",
+     "answer": "Yes, please. I'll need 6 tickets.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "The Booking for TR0354 was successful, the total fee is 107.4 GBP payable at the station .\nReference number is : 8UV8Y3A7.",
+     "answer": "Thank you so much. You have been very helpful!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0450.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "I can certainly help you with that. Which day did you have in mind to travel?",
+     "answer": "I want to leave on Friday.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Unfortunately, the only train I have matching your criteria is one leaving 23:59 and arriving at 01:27 in the morning. Did you want to book that?",
+     "answer": "Yes that's fine. I'll take 8 tickets for that train please.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Alright, your train tickets have been booked and the reference number is NFA1DPXI. The train ID is TR3138. Is there anything else I can help you with?",
+     "answer": "Nope, that is everything. Thank you so much!",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0392.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Sure.  Where will you be going?",
+     "answer": "I am going to Cambridge.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "All right, and where would you like to depart from?",
+     "answer": "I'll will be leaving from London Liverpool Street.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "I've got 10 trains that are on that route. Do you have a preferred departure or arrival time?",
+     "answer": "I need on that will leave London after 21:00.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "I have two trains that will leave after 21:00. One leaves at 21:39 and one leaves at 23:39. Which would you prefer?",
+     "answer": "What time does the one that leaves at 21:39 arrive in Cambridge? Also, what is the train ID?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "The train ID is TR5906 and it arrives by 23:07 in Cambridge. Would you like me to book that one for you?",
+     "answer": "No I don't need to book it right now. Thanks for the information.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "You're very welcome. Is there anything else I can help you with today?",
+     "answer": "Nope. Thanks though. Goodbye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01258.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Ok.  I can help you find a train. Where will you be departing from?",
+     "answer": "I will be leaving from Brookshite.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Brookshite? Can you please repeat that?",
+     "answer": "Sorry about that, i'm leaving from norwich.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "ive boked that for you trainID\tdeparture\tdestination\tday\tleaveAt\tarriveBy\tprice\tduration\tbook\n(optional)\nTR9900\tnorwich\tcambridge\tfriday\t05:16\t06:35\t17.60 pounds\t79 minutes",
+     "answer": "Yes please book that and I need the reference number.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "You're all set! The reference number is 44LHUSZT.",
+     "answer": "Thank you for your help",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG1347.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "We have over 200 trains, do you have a departure site or time?",
+     "answer": "I'm departing from Norwich and need to arrive by 12:15.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "There are many options available. Is there a certain time you would like to depart?",
+     "answer": "No just tell me the price of the trip please",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The price of the train would be 17.60 pounds. Anything else you need?",
+     "answer": "That'll be all, thanks so much for your assistance!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0284.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Which day will you be traveling?",
+     "answer": "I want to leave on Thursday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Ok, I should be able to do that for you.",
+     "answer": "I want to go to Cambridge, how much will that cost?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "There are three trains that will fit your needs, and the tickets are 16.60 pounds each. Would you like me to purchase tickets for you?",
+     "answer": "Yes, that sounds good. Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Would you like me to book that for you?",
+     "answer": "Can you tell me how much the ticket is?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Yes, there are 3 that cost 16.60 pounds.  You could leave at 5:39 if you'd like.  Can I book that for you?",
+     "answer": "No, thanks. No need. I will do that later. Thank you for all the info. Have a nice day.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0446.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "What is your destination that you would like to go to?",
+     "answer": "I'm heading to Stansted Airport, I need to book for 2 people and can I please get a reference number?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Sure thing. The reference number is WRAD7NNO. Can I assist with anything else?",
+     "answer": "No that will be all . Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01277.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are several trains that meet that criteria. What destination are you looking for?",
+     "answer": "I need to leave from Peterborough.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "How about TR5042 that arrives at 05:19?",
+     "answer": "I'd like to arrive by 10:45, do you have something close to that time?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "There are several trains that meet that criteria. what time would you like to depart?",
+     "answer": "Departure time doesn't matter, just want to arrive by 10:45 so whatever is closest to that arrival time.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Great, I have a train that meets your criteria. Would you like me to book it for you?",
+     "answer": "Wait, does this train go to Cambridge? That's my destination.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Yes I have a train that arrives at Cambridge on tuesday at 10:38 would you like me to book that for you?",
+     "answer": "Yes please book it.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "I'd be happy to  help with your request, how many tickets do you need?",
+     "answer": "Just one please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Booking was successful, the total fee is 16.5 GBP payable at the station. Reference number is : ORMU35RU.",
+     "answer": "I didn't actually need to reserve a seat. Could you comfirm the departure time of that train?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 8,
+     "question": "TR9620 leaves at 09:48. Do you need anything else?",
+     "answer": "No, that's all I need for now, thanks!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01176.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Alright. Where are you headed?",
+     "answer": "I'm head to Leicester from Cambridge on Saturday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "What time are you planning to leave?",
+     "answer": "Anytime after 8:45.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "TR3371 leaves at 09:21 and arrives at 11:06. It is 30.24 pounds. Would you be interested in that?",
+     "answer": "I meant to say I want to leave after 20:45.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Great, I have TR9209 that meets your criteria  and is 30.24 pounds. Would you like me to book it?",
+     "answer": "Yes, please. I booking for one person.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Pardon me, did you say you are traveling on Saturday or Sunday?",
+     "answer": "I am traveling on Saturday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Okay, I have TR7610 that leaves at 21:21. The price is 30.24 pounds. Would you like me to book it?",
+     "answer": "Yes please, for one person.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "Okay, booking was successful. Your reference number is MHMRVMR4. Anything else?",
+     "answer": "Nope, that's all. Thanks!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG01959.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Where are you planning to depart from?",
+     "answer": "I would like to leave from the birmingham new street station please. On a Saturday.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Okay, what time do you need to leave by?",
+     "answer": "I need to arrive by 16:45, departure is not as important.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "How about TR3415 that arrives at 08:23?",
+     "answer": "you can book it please. get me the reference number too",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Reference number is : PA6L738Y.",
+     "answer": "Thank you for your help",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "welcome. at your service next time",
+     "answer": "Sorry, I should have specified but the booking needs to be for 3 people",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "Booking was successful, the total fee is 180.24 GBP payable at the station for 3 tickets. Reference number is : 0UP7SB1H.",
+     "answer": "Perfect. Thank you so much! Have a great day!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "You are quite welcome. Is there anything else I can assist you with today?",
+     "answer": "No that was all. Thanks",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0436.json",
+   "group": "success",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Okay, and which day would you like to travel?",
+     "answer": "I would like to leave on Saturday from london liverpool street",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "The TR3390 arrives Saturday at 8:38.  Would you like me to book it for you?",
+     "answer": "Can I get travel time and price first, please?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The trip is 50 minutes long and it is 13.20 pounds for a ticket.",
+     "answer": "Ok thanks, Im ready to book.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 1.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Great, I have booked your ticket, your reference number is : 9LLWMNOM. May I help with anything further.",
+     "answer": "I'm so sorry.  I didn't mean to book yet.  I won't need that reservation.  Could you make sure that train TR3390 is departing from London Liverpool?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "Train TR3390 is departing from peterborough to cambridge. Would you like me to look for a train departing from London Liverpool?",
+     "answer": "Yes, please. I need to know the price and travel time for that as well.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "TR7397 leaves from London Liverpool Street on Saturday at 05:39 and arrives in Cambridge at 07:07 with travel time of 88 minutes. Cost is 13.28 pounds. Shall I book this ticket?",
+     "answer": "No, thank you. That's all I needed today.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 1.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0287.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "Sure. Where would you like to depart from?",
+     "answer": "Kings Lynn after 16:00 on Saturday, please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "TR4235 departs kings lynn at 16:11 and arrives in cambridge at 16:58. Would you like to book passage on that train?",
+     "answer": "What is the price on that trip?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "The price of TR4235, departing Kings Lynn at 16:11 on Saturday, is 7.84 pounds. Shall I book passage on that train?",
+     "answer": "No. Not right now. thank you very much for your help today.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "Ok, is there anything else you need assistance with?",
+     "answer": "No that is all for the time being. Thank you.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "You're welcome.  Enjoy your trip.  Are you quite sure there's nothing else I can help with?",
+     "answer": "I actually do need the price for that train please.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 6,
+     "question": "The price is 7.84 pounds.",
+     "answer": "Thanks.  That's all I wanted to know.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 7,
+     "question": "You're welcome. Can I help you with anything else today?",
+     "answer": "No.  That's all I need.  Thanks!",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0264.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "What is your destination?",
+     "answer": "im going to kings lynn",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "Where will you be leaving from?",
+     "answer": "I would be leaving from Cambridge.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "There is a train leaving at 9:11 would that work for you?",
+     "answer": "Yes, that would be fine. What's the train ID and travel time for that one?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "the cambridge train leaves at 9:11 on sunday.",
+     "answer": "Can you give me the ID for this train and the overall travel time?",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 5,
+     "question": "The ID is TR6088 and the total travel time is 47 minutes. Can I be of further assistance today?",
+     "answer": "That is all I will need. Good bye.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 1.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "dialogue_id": "SNG0403.json",
+   "group": "failure",
+   "qa_pairs": [
+    {
+     "turn_number": 1,
+     "question": "There are 150 trains that match your requirements. What is your destination, and from where are you traveling?",
+     "answer": "I want to get to Norwich please.",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 2,
+     "question": "There is a train that arrives at Norwich at 10:55. Would you like to book that?",
+     "answer": "Does it depart from Cambridge?",
+     "knowledge_scores": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 3,
+     "question": "Yes, the train goes from Cambridge to Norwich on Saturday. It departs at 9:36 and arrives at 10:55. There is also a train that arrives at 11:55 on the same route.",
+     "answer": "Let me get the train ID and price for the one arriving at 11:55.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    },
+    {
+     "turn_number": 4,
+     "question": "The train ID is TR9588 and the cost is 14.08 pounds. Can I book that for you?",
+     "answer": "No, but I have all the information I need. Thanks.",
+     "knowledge_scores": {
+      "departure": 1.0,
+      "destination": 1.0,
+      "day": 1.0,
+      "leaveat": 0.0,
+      "arriveby": 1.0,
+      "people": 0.0
+     },
+     "belief_delta": {
+      "departure": 0.0,
+      "destination": 0.0,
+      "day": 0.0,
+      "leaveat": 0.0,
+      "arriveby": 0.0,
+      "people": 0.0
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "rho": 0.14304509052880449,
+ "reference_policy": "uniform random",
+ "episodes_per_corpus": 200,
+ "friction_per_exchange": 0.3136265268352633,
+ "operational_cost_per_exchange": 2.1925011594306305
+}

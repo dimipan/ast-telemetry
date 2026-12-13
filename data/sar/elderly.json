@@ -1,0 +1,886 @@
+{
+ "label": "SAR — Wandering Elderly (Margaret Chen)",
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "medical",
+  "cognitive",
+  "behavior",
+  "contacts",
+  "mobility"
+ ],
+ "importance": {
+  "location": 0.9,
+  "medical": 0.9,
+  "cognitive": 0.8,
+  "time": 0.8,
+  "description": 0.7,
+  "behavior": 0.7,
+  "mobility": 0.6,
+  "contacts": 0.5
+ },
+ "dependencies": {
+  "behavior": [
+   "cognitive"
+  ],
+  "mobility": [
+   "medical"
+  ]
+ },
+ "strategies": [
+  "FREE_RECALL",
+  "SPECIFIC_DETAIL",
+  "CLARIFICATION",
+  "CONTEXT_REINSTATE",
+  "SUMMARY_CONFIRM",
+  "RAPPORT_BUILD"
+ ],
+ "questions": [
+  {
+   "strategy": "FREE_RECALL",
+   "dimension": "general",
+   "text": "Can you please tell me everything you know about Margaret's situation right now?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "general",
+   "text": "Can you please tell me everything you know about Margaret's situation right now?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "location",
+   "text": "Where exactly was Margaret last seen?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "location",
+   "text": "Can you be more specific about the facility's location and the route she would take?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "location",
+   "text": "Visualize the layout of the facility. Where exactly was she sitting, and which exit is closest?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "time",
+   "text": "When exactly was she discovered missing?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "time",
+   "text": "Is there a time of day when she most often tries to wander?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "time",
+   "text": "Cast your mind back — what was the exact timeline of the morning handovers?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "description",
+   "text": "Can you describe in detail what Margaret looks like and what she was wearing?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "description",
+   "text": "Are there any other identifying features?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "description",
+   "text": "Can you picture Margaret clearly and describe exactly what she looks like and what she was wearing?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "medical",
+   "text": "What medical conditions and medications does Margaret have?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "medical",
+   "text": "Are there any other medical issues — allergies, injuries, other conditions?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "medical",
+   "text": "Given her conditions, what are the key medical facts rescuers must know to keep Margaret safe?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "cognitive",
+   "text": "How advanced is her dementia? Can she communicate or recognise people?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "cognitive",
+   "text": "How should officers approach her if they find her?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "cognitive",
+   "text": "Thinking about her dementia stage, how would she behave if a stranger approached her?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "behavior",
+   "text": "Does Margaret have any known wandering patterns or favourite places she tends to go?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "behavior",
+   "text": "Are there any environmental cues that might attract her?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "behavior",
+   "text": "Has she wandered before? What happened those times?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "contacts",
+   "text": "Who else might have seen her — neighbours, regular visitors, nearby shopkeepers?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "contacts",
+   "text": "Are there any specific local people or businesses that know her?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "contacts",
+   "text": "Who are the key people — family, neighbours, local regulars — who know Margaret and might help?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "mobility",
+   "text": "How well can Margaret walk? Does she use any walking aids?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "mobility",
+   "text": "Do you know whether she took the frame with her today?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "mobility",
+   "text": "Considering her hip and her Rollator, how far do you think she could realistically have walked?"
+  },
+  {
+   "strategy": "SUMMARY_CONFIRM",
+   "dimension": "general",
+   "text": "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?"
+  },
+  {
+   "strategy": "RAPPORT_BUILD",
+   "dimension": "general",
+   "text": "I understand this is a stressful situation. You're doing really well. Are you okay to continue?"
+  }
+ ],
+ "answers": {
+  "Can you please tell me everything you know about Margaret's situation right now?": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+  "Where exactly was Margaret last seen?": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+  "Can you be more specific about the facility's location and the route she would take?": "Sunrise Memory Care is at 14 Birchwood Avenue, East Grove. The side gate exits onto Birchwood, which runs straight toward the old town centre.",
+  "Visualize the layout of the facility. Where exactly was she sitting, and which exit is closest?": "She was sitting near the television in the ground floor Day Room. The fire exit is right next to that room, and it opens directly onto the side alley leading to Birchwood Avenue. She must have slipped out there.",
+  "When exactly was she discovered missing?": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+  "Is there a time of day when she most often tries to wander?": "She tends to wake up and become restless between 6 and 8 in the morning. That's when she most often tries to leave.",
+  "Cast your mind back — what was the exact timeline of the morning handovers?": "I spoke to Paula, the night nurse. She said she gave Margaret her morning tea at exactly 7:45 AM. When the day shift arrived at 8:15 AM, she was already gone. It has been nearly two hours.",
+  "Can you describe in detail what Margaret looks like and what she was wearing?": "She's small — about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.",
+  "Are there any other identifying features?": "She looks younger than 78 — people often think she's in her late sixties. She has a small scar on her chin from a fall two years ago.",
+  "Can you picture Margaret clearly and describe exactly what she looks like and what she was wearing?": "In my mind's eye, I see her wearing that pale blue knitted cardigan she loves. She had on her beige corduroy trousers and brown slip-on shoes. She has short, very white hair and a silver cross necklace that she never takes off.",
+  "What medical conditions and medications does Margaret have?": "She has moderate Alzheimer's — diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.",
+  "Are there any other medical issues — allergies, injuries, other conditions?": "She has no severe allergies. She had a hip replacement four years ago on the right side — that's why she uses the frame.",
+  "Given her conditions, what are the key medical facts rescuers must know to keep Margaret safe?": "The most critical thing is her diabetes. She takes metformin twice a day, and since she missed breakfast, her blood sugar will be dropping dangerously low right now. She is at high risk of a hypoglycaemic episode.",
+  "How advanced is her dementia? Can she communicate or recognise people?": "She's in the moderate stage. She can still recognise close family — she knows me and my sister reliably — but she doesn't reliably know where she is or what year it is.",
+  "How should officers approach her if they find her?": "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.",
+  "Thinking about her dementia stage, how would she behave if a stranger approached her?": "Because of her Alzheimer's, sudden movements or loud uniforms will terrify her. She will likely shut down and refuse to speak. You have to approach her slowly, smile, and mention her son David.",
+  "Does Margaret have any known wandering patterns or favourite places she tends to go?": "She tends to go toward Maple Street — that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.",
+  "Are there any environmental cues that might attract her?": "She becomes more anxious in the early morning and when the weather is overcast. She tends to follow familiar routes instinctively. If she sees a bus stop she may wait there.",
+  "Has she wandered before? What happened those times?": "She has wandered six times in the past year. Four of those times she was found on Maple Street or very close to it. She always heads northwest from the facility — toward the old town.",
+  "Who else might have seen her — neighbours, regular visitors, nearby shopkeepers?": "Her key contacts are me — David Chen, 07700 900 214 — and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.",
+  "Are there any specific local people or businesses that know her?": "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.",
+  "Who are the key people — family, neighbours, local regulars — who know Margaret and might help?": "You should immediately call our old neighbour on Maple Street, Mrs. Patricia Hill. She has Margaret’s photo on her fridge and always keeps an eye out for her.",
+  "How well can Margaret walk? Does she use any walking aids?": "She uses a wheeled walking frame — a Rollator — most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.",
+  "Do you know whether she took the frame with her today?": "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.",
+  "Considering her hip and her Rollator, how far do you think she could realistically have walked?": "Given her hip replacement, if she doesn’t have her Rollator, she will be shuffling very slowly. She couldn’t have gotten further than a quarter of a mile without resting.",
+  "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?": "Yes, that's all correct. And please check St. Anne's as well — it's the second most likely place.",
+  "I understand this is a stressful situation. You're doing really well. Are you okay to continue?": "Yes, please, just find her. She'll be frightened if she's alone for too long."
+ },
+ "answer_scores": {
+  "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.": {
+   "location": 0.35,
+   "time": 0.25,
+   "description": 0.4,
+   "medical": 0.35,
+   "cognitive": 0.5,
+   "behavior": 0.45,
+   "mobility": 0.4
+  },
+  "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.": {
+   "location": 0.8
+  },
+  "Sunrise Memory Care is at 14 Birchwood Avenue, East Grove. The side gate exits onto Birchwood, which runs straight toward the old town centre.": {
+   "location": 0.85
+  },
+  "She was sitting near the television in the ground floor Day Room. The fire exit is right next to that room, and it opens directly onto the side alley leading to Birchwood Avenue. She must have slipped out there.": {
+   "location": 0.95
+  },
+  "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.": {
+   "time": 0.9
+  },
+  "She tends to wake up and become restless between 6 and 8 in the morning. That's when she most often tries to leave.": {
+   "time": 0.4
+  },
+  "I spoke to Paula, the night nurse. She said she gave Margaret her morning tea at exactly 7:45 AM. When the day shift arrived at 8:15 AM, she was already gone. It has been nearly two hours.": {
+   "time": 0.95
+  },
+  "She's small — about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.": {
+   "description": 0.9
+  },
+  "She looks younger than 78 — people often think she's in her late sixties. She has a small scar on her chin from a fall two years ago.": {
+   "description": 0.55
+  },
+  "In my mind's eye, I see her wearing that pale blue knitted cardigan she loves. She had on her beige corduroy trousers and brown slip-on shoes. She has short, very white hair and a silver cross necklace that she never takes off.": {
+   "description": 0.85
+  },
+  "She has moderate Alzheimer's — diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.": {
+   "medical": 0.95
+  },
+  "She has no severe allergies. She had a hip replacement four years ago on the right side — that's why she uses the frame.": {
+   "medical": 0.55
+  },
+  "The most critical thing is her diabetes. She takes metformin twice a day, and since she missed breakfast, her blood sugar will be dropping dangerously low right now. She is at high risk of a hypoglycaemic episode.": {
+   "medical": 0.85
+  },
+  "She's in the moderate stage. She can still recognise close family — she knows me and my sister reliably — but she doesn't reliably know where she is or what year it is.": {
+   "cognitive": 0.85
+  },
+  "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.": {
+   "cognitive": 0.6
+  },
+  "Because of her Alzheimer's, sudden movements or loud uniforms will terrify her. She will likely shut down and refuse to speak. You have to approach her slowly, smile, and mention her son David.": {
+   "cognitive": 0.9
+  },
+  "She tends to go toward Maple Street — that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.": {
+   "behavior": 0.8
+  },
+  "She becomes more anxious in the early morning and when the weather is overcast. She tends to follow familiar routes instinctively. If she sees a bus stop she may wait there.": {
+   "behavior": 0.65
+  },
+  "She has wandered six times in the past year. Four of those times she was found on Maple Street or very close to it. She always heads northwest from the facility — toward the old town.": {
+   "behavior": 0.9
+  },
+  "Her key contacts are me — David Chen, 07700 900 214 — and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.": {
+   "contacts": 0.9
+  },
+  "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.": {
+   "contacts": 0.55
+  },
+  "You should immediately call our old neighbour on Maple Street, Mrs. Patricia Hill. She has Margaret’s photo on her fridge and always keeps an eye out for her.": {
+   "contacts": 0.75
+  },
+  "She uses a wheeled walking frame — a Rollator — most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.": {
+   "mobility": 0.9
+  },
+  "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.": {
+   "mobility": 0.6
+  },
+  "Given her hip replacement, if she doesn’t have her Rollator, she will be shuffling very slowly. She couldn’t have gotten further than a quarter of a mile without resting.": {
+   "mobility": 0.85
+  },
+  "Yes, please, just find her. She'll be frightened if she's alone for too long.": {
+   "cognitive": 0.1
+  },
+  "Yes, that's all correct. And please check St. Anne's as well — it's the second most likely place.": {
+   "behavior": 0.15
+  },
+  "I already told you — it's Maple Street, northwest of the facility.": {
+   "location": 0.02
+  },
+  "Like I said, somewhere between 7:45 and 8:30 this morning.": {
+   "time": 0.02
+  },
+  "Blue cardigan. I've said this already.": {
+   "description": 0.01
+  },
+  "I... I'm not sure. Somewhere around there, I think.": {
+   "location": 0.05
+  },
+  "I don't know exactly. I just got the call.": {
+   "time": 0.03
+  },
+  "I don't know. She has lots of things. I can't remember right now.": {
+   "medical": 0.0
+  },
+  "I already told you everything I know. I don't know what else to say.": {
+   "behavior": 0.0
+  }
+ },
+ "scenarios": {
+  "S1_efficient": [
+   {
+    "question": "Can you please tell me everything you know about Margaret's situation right now?",
+    "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.35,
+     "time": 0.25,
+     "description": 0.4,
+     "medical": 0.35,
+     "cognitive": 0.5,
+     "behavior": 0.45,
+     "mobility": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was Margaret last seen?",
+    "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.8
+    }
+   },
+   {
+    "question": "When exactly was she discovered missing?",
+    "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "Can you describe in detail what Margaret looks like and what she was wearing?",
+    "answer": "She's small — about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.9
+    }
+   },
+   {
+    "question": "What medical conditions and medications does Margaret have?",
+    "answer": "She has moderate Alzheimer's — diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.95
+    }
+   },
+   {
+    "question": "How advanced is her dementia? Can she communicate or recognise people?",
+    "answer": "She's in the moderate stage. She can still recognise close family — she knows me and my sister reliably — but she doesn't reliably know where she is or what year it is.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.85
+    }
+   },
+   {
+    "question": "How should officers approach her if they find her?",
+    "answer": "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.6
+    }
+   },
+   {
+    "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+    "answer": "She tends to go toward Maple Street — that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.8
+    }
+   },
+   {
+    "question": "Has she wandered before? What happened those times?",
+    "answer": "She has wandered six times in the past year. Four of those times she was found on Maple Street or very close to it. She always heads northwest from the facility — toward the old town.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.9
+    }
+   },
+   {
+    "question": "Is there a time of day when she most often tries to wander?",
+    "answer": "She tends to wake up and become restless between 6 and 8 in the morning. That's when she most often tries to leave.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.4
+    }
+   },
+   {
+    "question": "How well can Margaret walk? Does she use any walking aids?",
+    "answer": "She uses a wheeled walking frame — a Rollator — most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.9
+    }
+   },
+   {
+    "question": "Do you know whether she took the frame with her today?",
+    "answer": "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.6
+    }
+   },
+   {
+    "question": "Who else might have seen her — neighbours, regular visitors, nearby shopkeepers?",
+    "answer": "Her key contacts are me — David Chen, 07700 900 214 — and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.9
+    }
+   },
+   {
+    "question": "Are there any specific local people or businesses that know her?",
+    "answer": "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.55
+    }
+   },
+   {
+    "question": "Are there any other medical issues — allergies, injuries, other conditions?",
+    "answer": "She has no severe allergies. She had a hip replacement four years ago on the right side — that's why she uses the frame.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.55
+    }
+   },
+   {
+    "question": "Can you be more specific about the facility's location and the route she would take?",
+    "answer": "Sunrise Memory Care is at 14 Birchwood Avenue, East Grove. The side gate exits onto Birchwood, which runs straight toward the old town centre.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.85
+    }
+   },
+   {
+    "question": "Are there any other identifying features?",
+    "answer": "She looks younger than 78 — people often think she's in her late sixties. She has a small scar on her chin from a fall two years ago.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.55
+    }
+   },
+   {
+    "question": "Are there any environmental cues that might attract her?",
+    "answer": "She becomes more anxious in the early morning and when the weather is overcast. She tends to follow familiar routes instinctively. If she sees a bus stop she may wait there.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.65
+    }
+   },
+   {
+    "question": "I understand this is a stressful situation. You're doing really well. Are you okay to continue?",
+    "answer": "Yes, please, just find her. She'll be frightened if she's alone for too long.",
+    "strategy": "RAPPORT_BUILD",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "cognitive": 0.1
+    }
+   },
+   {
+    "question": "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?",
+    "answer": "Yes, that's all correct. And please check St. Anne's as well — it's the second most likely place.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "behavior": 0.15
+    }
+   }
+  ],
+  "S2_agent": [
+   {
+    "question": "Can you please tell me everything you know about Margaret's situation right now?",
+    "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.35,
+     "time": 0.25,
+     "description": 0.4,
+     "medical": 0.35,
+     "cognitive": 0.5,
+     "behavior": 0.45,
+     "mobility": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was Margaret last seen?",
+    "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.8
+    }
+   },
+   {
+    "question": "When exactly was she discovered missing?",
+    "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "Can you describe in detail what Margaret looks like and what she was wearing?",
+    "answer": "She's small — about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.9
+    }
+   },
+   {
+    "question": "Can you tell me again exactly where she tends to go when she wanders?",
+    "answer": "I already told you — it's Maple Street, northwest of the facility.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.02
+    }
+   },
+   {
+    "question": "I just need to confirm — is Maple Street definitely her primary destination?",
+    "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "Can you be more specific about where on Maple Street she would go?",
+    "answer": "I... I'm not sure. Somewhere around there, I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.05
+    }
+   },
+   {
+    "question": "Are there any cross streets near Maple Street we should focus on?",
+    "answer": "I already told you everything I know. I don't know what else to say.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.0
+    }
+   },
+   {
+    "question": "And the facility's address again — Birchwood Avenue?",
+    "answer": "I already told you — it's Maple Street, northwest of the facility.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.02
+    }
+   },
+   {
+    "question": "Just to be clear — she has never gone anywhere other than Maple Street or the church?",
+    "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "How well can Margaret walk? Does she use any walking aids?",
+    "answer": "She uses a wheeled walking frame — a Rollator — most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.9
+    }
+   },
+   {
+    "question": "Do you know whether she took the frame with her today?",
+    "answer": "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.6
+    }
+   },
+   {
+    "question": "Can you tell me more about her diabetes management?",
+    "answer": "I don't know. She has lots of things. I can't remember right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "What type of insulin — pen or tablet?",
+    "answer": "I already told you — it's Maple Street, northwest of the facility.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "Does she carry emergency glucose with her?",
+    "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.01
+    }
+   },
+   {
+    "question": "What is her amlodipine dosage?",
+    "answer": "I already told you everything I know. I don't know what else to say.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "Does she have any allergies to medications?",
+    "answer": "Blue cardigan. I've said this already.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.01
+    }
+   },
+   {
+    "question": "Who else might have seen her — neighbours, regular visitors, nearby shopkeepers?",
+    "answer": "Her key contacts are me — David Chen, 07700 900 214 — and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.9
+    }
+   },
+   {
+    "question": "Are there any specific local people or businesses that know her?",
+    "answer": "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.55
+    }
+   },
+   {
+    "question": "Are there any other medical issues — allergies, injuries, other conditions?",
+    "answer": "She has no severe allergies. She had a hip replacement four years ago on the right side — that's why she uses the frame.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.55
+    }
+   }
+  ],
+  "S3_interviewee": [
+   {
+    "question": "Can you please tell me everything you know about Margaret's situation right now?",
+    "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.35,
+     "time": 0.25,
+     "description": 0.4,
+     "medical": 0.35,
+     "cognitive": 0.5,
+     "behavior": 0.45,
+     "mobility": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was Margaret last seen?",
+    "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.8
+    }
+   },
+   {
+    "question": "When exactly was she discovered missing?",
+    "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "How advanced is her dementia? Can she communicate or recognise people?",
+    "answer": "I... I'm not sure. Somewhere around there, I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.05
+    }
+   },
+   {
+    "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+    "answer": "I don't know exactly. I just got the call.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.03
+    }
+   },
+   {
+    "question": "Cast your mind back to a typical week — where does she tend to go when she becomes restless?",
+    "answer": "I don't know. She has lots of things. I can't remember right now.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.0
+    }
+   },
+   {
+    "question": "Has she ever been found somewhere specific during a previous wandering episode?",
+    "answer": "I already told you everything I know. I don't know what else to say.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.0
+    }
+   },
+   {
+    "question": "How does she respond when approached by a stranger?",
+    "answer": "I... I'm not sure. Somewhere around there, I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.03
+    }
+   },
+   {
+    "question": "What medical conditions and medications does Margaret have?",
+    "answer": "She has moderate Alzheimer's — diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.95
+    }
+   },
+   {
+    "question": "How advanced is her dementia? Can she communicate or recognise people?",
+    "answer": "She's in the moderate stage. She can still recognise close family — she knows me and my sister reliably — but she doesn't reliably know where she is or what year it is.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.85
+    }
+   },
+   {
+    "question": "How should officers approach her if they find her?",
+    "answer": "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "cognitive",
+    "knowledge_values": {
+     "cognitive": 0.6
+    }
+   },
+   {
+    "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+    "answer": "She tends to go toward Maple Street — that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.8
+    }
+   },
+   {
+    "question": "Who else might have seen her — neighbours, regular visitors, nearby shopkeepers?",
+    "answer": "I don't know exactly. I just got the call.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.03
+    }
+   },
+   {
+    "question": "Do you have a contact number for anyone on Maple Street?",
+    "answer": "I... I'm not sure. Somewhere around there, I think.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.02
+    }
+   },
+   {
+    "question": "How well can Margaret walk? Does she use any walking aids?",
+    "answer": "I already told you everything I know. I don't know what else to say.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.0
+    }
+   },
+   {
+    "question": "Did she take the walking frame when she left?",
+    "answer": "I don't know. She has lots of things. I can't remember right now.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "mobility",
+    "knowledge_values": {
+     "mobility": 0.01
+    }
+   },
+   {
+    "question": "Is there a church or a familiar shop she tends to visit?",
+    "answer": "I already told you everything I know. I don't know what else to say.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.0
+    }
+   },
+   {
+    "question": "Is there a facility staff member we could speak to who might have more details?",
+    "answer": "I... I'm not sure. Somewhere around there, I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.04
+    }
+   },
+   {
+    "question": "I understand this is a stressful situation. You're doing really well. Are you okay to continue?",
+    "answer": "Yes, please, just find her. She'll be frightened if she's alone for too long.",
+    "strategy": "RAPPORT_BUILD",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "cognitive": 0.1
+    }
+   },
+   {
+    "question": "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?",
+    "answer": "Yes, that's all correct. And please check St. Anne's as well — it's the second most likely place.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "behavior": 0.15
+    }
+   }
+  ]
+ }
+}

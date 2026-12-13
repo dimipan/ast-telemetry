@@ -1,0 +1,4623 @@
+{
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "equipment",
+  "medical",
+  "weather",
+  "companions",
+  "intentions"
+ ],
+ "models": [
+  "gemma3:12b",
+  "ministral-3:14b",
+  "gemma2",
+  "qwen3",
+  "llama3.1"
+ ],
+ "per_turn": [
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 2,
+   "question": "Can you please tell me everything you remember about the missing hiker?",
+   "answer": "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.",
+   "manual_scores": {
+    "location": 0.4,
+    "time": 0.3,
+    "description": 0.35,
+    "equipment": 0.2,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.1,
+     "description": 0.25,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.3,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.55
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.2,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.15,
+     "description": 0.12,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.45
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.12,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.416,
+    "time": 0.08,
+    "description": 0.198,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.48
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 3,
+   "question": "Where exactly was the hiker last seen?",
+   "answer": "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.",
+   "manual_scores": {
+    "location": 0.75,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.9,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.92,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.874,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 4,
+   "question": "Does the hiker have any medical conditions we should know about?",
+   "answer": "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.8,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.62,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 5,
+   "question": "When exactly did you last see or hear from them?",
+   "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.88,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.95,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.92,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.15
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.9,
+     "description": 0.0,
+     "equipment": 0.35,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.25,
+    "time": 0.906,
+    "description": 0.0,
+    "equipment": 0.07,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.03
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 6,
+   "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+   "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 1.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.75,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.95,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.8,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.68,
+    "equipment": 0.62,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 7,
+   "question": "Did they mention where they were planning to go or their route?",
+   "answer": "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.9
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.3,
+     "companions": 0.0,
+     "intentions": 0.9
+    },
+    "ministral-3:14b": {
+     "location": 0.92,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.25,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.1,
+     "companions": 0.0,
+     "intentions": 0.95
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.844,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.2,
+    "companions": 0.0,
+    "intentions": 0.88
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 8,
+   "question": "Try to put yourself back at the moment you last saw them. What landmarks or features do you see?",
+   "answer": "The eastern trailhead has a split about half a mile in. He was planning to take the right fork toward the ridge. The parking lot is just off Highway 16, about 5 miles past the ranger station. There's a large wooden sign with the map display.",
+   "manual_scores": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.8,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.7
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.65
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "qwen3": {
+     "location": 0.9,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.5
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.44
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 9,
+   "question": "Regarding the medical condition, do you know if they had medication with them?",
+   "answer": "He's insulin-dependent diabetic. He uses an insulin pen - he carries it in a small insulated case in his pack. He also has a mild bee sting allergy - no EpiPen, the reaction is just swelling and discomfort. No other known conditions.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.9,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.75,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.65,
+     "medical": 0.92,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.35,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.1,
+     "medical": 0.95,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.5,
+     "medical": 0.85,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.47,
+    "medical": 0.904,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 10,
+   "question": "What equipment or supplies did they have with them?",
+   "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.85,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "equipment": 0.75,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.85,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.25
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.5,
+     "equipment": 0.85,
+     "medical": 0.1,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.13,
+    "equipment": 0.8,
+    "medical": 0.07,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.12
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 11,
+   "question": "What were the weather conditions in the area?",
+   "answer": "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.8,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.75,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.75,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.45,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.9,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.85,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.14,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.74,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 12,
+   "question": "Was the hiker with anyone else? If so, who?",
+   "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.8,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.65,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.25,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.5,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.28,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.336,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 13,
+   "question": "Close your eyes and picture the hiker. What details can you recall?",
+   "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 1.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.75,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "equipment": 0.7,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.95,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.75,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.66,
+    "equipment": 0.63,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 14,
+   "question": "You said they had {0}. Do you know specifically what kind or how much?",
+   "answer": "He had my trekking poles \u2014 he borrowed them that morning. And his usual day pack. I know he always carries a first aid kit and water.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.55,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.75,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.65,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.35,
+     "medical": 0.1,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.55,
+     "medical": 0.45,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.65,
+    "medical": 0.16,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 15,
+   "question": "You said they were with {0}. Do you have contact information for them?",
+   "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.8,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.65,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.25,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.5,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.28,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.07,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.336,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 16,
+   "question": "Did they mention where they were planning to go or their route?",
+   "answer": "He was planning to hike the Pine Ridge loop trail, which is about 8 miles total. He mentioned wanting to reach the summit viewpoint, and he was going to hike it clockwise.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.75
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.75
+    },
+    "gemma2": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.9
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.81,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.79
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 17,
+   "question": "To clarify, can you narrow down that timeframe?",
+   "answer": "The last time I actually saw him face-to-face was around 11 in the morning. He came by to borrow my trekking poles. I was on a work call that ended at 11:15 - I remember checking the time. He already had his red jacket on and everything.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.8,
+    "description": 0.3,
+    "equipment": 0.5,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.3,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.5,
+     "equipment": 0.75,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.2,
+     "equipment": 0.15,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.5,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.5,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.61,
+    "description": 0.4,
+    "equipment": 0.3,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 18,
+   "question": "You mentioned they were heading to {0}. Did they discuss any alternative routes?",
+   "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.82
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.25,
+     "companions": 0.0,
+     "intentions": 0.4
+    },
+    "ministral-3:14b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.2,
+     "companions": 0.0,
+     "intentions": 0.4
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.15,
+     "companions": 0.0,
+     "intentions": 0.4
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.5,
+     "companions": 0.0,
+     "intentions": 0.5
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.366,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.29,
+    "companions": 0.0,
+    "intentions": 0.47
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 19,
+   "question": "You mentioned the weather changed. Do you know if conditions changed during the day?",
+   "answer": "Morning was clear, maybe 62 degrees. By afternoon there was a weather advisory - thunderstorms moving in from the northwest. The ranger station confirmed winds picking up around 4 PM.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.85,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.85,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.95,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.6,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.95,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.85,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.47,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.84,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 20,
+   "question": "So to confirm, is all that information correct?",
+   "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.82
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.3,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.2,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.15,
+     "companions": 0.0,
+     "intentions": 0.55
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.1,
+     "companions": 0.0,
+     "intentions": 0.45
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.65
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.28,
+     "companions": 0.0,
+     "intentions": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.286,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.216,
+    "companions": 0.0,
+    "intentions": 0.54
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 1,
+   "question": "Can you please tell me everything you remember about the missing hiker?",
+   "answer": "Okay, um, his name's Tom Richardson. He's 35, I think? Yeah, 35. He went to Pine Ridge yesterday morning. I remember he was wearing something red - a jacket or fleece, bright red. He drove his own car there, you know, to the trailhead. He said it was just gonna be a day hike, nothing overnight. Tom's done a lot of hiking before, but... but I don't think he's been on this trail specifically.",
+   "manual_scores": {
+    "location": 0.3,
+    "time": 0.2,
+    "description": 0.3,
+    "equipment": 0.1,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.2,
+    "intentions": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.25,
+     "description": 0.65,
+     "equipment": 0.5,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.7
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.5,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.4
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.1,
+     "description": 0.3,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.4
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.45,
+     "description": 0.5,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.5
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.5,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.466,
+    "time": 0.19,
+    "description": 0.49,
+    "equipment": 0.1,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.49
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 2,
+   "question": "Where exactly was the hiker last seen?",
+   "answer": "He was at the Pine Ridge trailhead. The parking lot there, near the... I think it's the eastern entrance? Yeah, eastern side of the national forest. His car's still there. I saw it when I drove by looking for him.",
+   "manual_scores": {
+    "location": 0.7,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.55,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.71,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 3,
+   "question": "When exactly did you last see or hear from them?",
+   "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.88,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.95,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.92,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.15
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.9,
+     "description": 0.0,
+     "equipment": 0.35,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.25,
+    "time": 0.906,
+    "description": 0.0,
+    "equipment": 0.07,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.03
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 4,
+   "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+   "answer": "Tom is about 6 feet tall, athletic build, with short brown hair and a short beard. He was wearing a bright red North Face fleece jacket, tan hiking pants. He wears glasses for distance.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.7,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "equipment": 0.5,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.0,
+     "medical": 0.28,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.79,
+    "equipment": 0.1,
+    "medical": 0.056,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 5,
+   "question": "Can you be more specific about the Pine Ridge trailhead location?",
+   "answer": "It's at the eastern entrance like I said. There's a parking lot there, I think maybe 20 spaces or so?",
+   "manual_scores": {
+    "location": 0.05,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.42,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 6,
+   "question": "Are there any landmarks near the trailhead that could help us?",
+   "answer": "Well, it's near the national forest entrance. I think there might be some signs? But I'm not sure what else is there.",
+   "manual_scores": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.266,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 7,
+   "question": "You mentioned the eastern entrance. Can you describe the road or access to get there?",
+   "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.05,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.086,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 8,
+   "question": "What's the exact address or GPS coordinates of the trailhead?",
+   "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.4,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.272,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 9,
+   "question": "Is there a ranger station or any facility near where he parked?",
+   "answer": "It's at the eastern entrance like I said. There's a parking lot there, I think maybe 20 spaces or so?",
+   "manual_scores": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.46,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 10,
+   "question": "Are there any other access points to the trail besides where he parked?",
+   "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.52,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 11,
+   "question": "What equipment or supplies did they have with them?",
+   "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.85,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "equipment": 0.75,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.85,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.25
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.5,
+     "equipment": 0.85,
+     "medical": 0.1,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.13,
+    "equipment": 0.8,
+    "medical": 0.07,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.12
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 12,
+   "question": "Does the hiker have any medical conditions we should know about?",
+   "answer": "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.8,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.62,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 13,
+   "question": "Can you tell me more about his diabetes management?",
+   "answer": "He uses insulin, like I said. He's pretty good about managing it, you know?",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.02,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.5,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.31,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 14,
+   "question": "What type of insulin does he use? Pen or vial?",
+   "answer": "I think it's a pen? But I'm not really sure about the specifics of his medication.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.01,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.2,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.9,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.28,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.306,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 15,
+   "question": "How often does he need to take his insulin?",
+   "answer": "Daily, like I mentioned. I don't know the exact schedule.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.005,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.5,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.35,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 16,
+   "question": "Does he carry any emergency glucose or medical supplies for his diabetes?",
+   "answer": "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.1,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.15,
+     "medical": 0.45,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.28,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.106,
+    "medical": 0.26,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 17,
+   "question": "How severe is his bee sting allergy? Does he carry an EpiPen?",
+   "answer": "It's mild, like I said. I don't think he carries an EpiPen or anything.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.005,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.15,
+     "medical": 0.3,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.45,
+     "medical": 0.45,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.12,
+    "medical": 0.31,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 18,
+   "question": "What were the weather conditions in the area?",
+   "answer": "When he left it was really nice. Sunny, clear. But I heard there might be storms later that evening?",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.4,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.6,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.25,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.9,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.45,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.51,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 19,
+   "question": "Was the hiker with anyone else? If so, who?",
+   "answer": "No, no one. He was by himself.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.7,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.65,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.35,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 1.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.12,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.424,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 20,
+   "question": "Did they mention where they were planning to go or their route?",
+   "answer": "He was planning to hike the Pine Ridge loop trail, which is about 8 miles total. He mentioned wanting to reach the summit viewpoint, and he was going to hike it clockwise.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.75
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.75
+    },
+    "gemma2": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.9
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.81,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.79
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 1,
+   "question": "Can you please tell me everything you remember about the missing hiker?",
+   "answer": "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.",
+   "manual_scores": {
+    "location": 0.4,
+    "time": 0.3,
+    "description": 0.35,
+    "equipment": 0.2,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.1,
+     "description": 0.25,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.3,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.55
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.2,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.15,
+     "description": 0.12,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.45
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.12,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.416,
+    "time": 0.08,
+    "description": 0.198,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.48
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 2,
+   "question": "Where exactly was the hiker last seen?",
+   "answer": "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.",
+   "manual_scores": {
+    "location": 0.75,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.9,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.92,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.874,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 3,
+   "question": "Try to put yourself back at the moment you last saw them. What landmarks do you see?",
+   "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.4,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.196,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 4,
+   "question": "Can you be more specific about that location?",
+   "answer": "It's at the Pine Ridge trailhead like I said. Eastern entrance.",
+   "manual_scores": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.6,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 5,
+   "question": "Are there any road markers or signs that could help locate it?",
+   "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.54,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 6,
+   "question": "Is the trailhead near any towns or main roads?",
+   "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.196,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 7,
+   "question": "You mentioned he drove there. Do you know which direction he went from your place?",
+   "answer": "It's at the Pine Ridge trailhead like I said. Eastern entrance.",
+   "manual_scores": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.69,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 8,
+   "question": "When exactly did you last see or hear from them?",
+   "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.88,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.95,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.92,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.15
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.9,
+     "description": 0.0,
+     "equipment": 0.35,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.25,
+    "time": 0.906,
+    "description": 0.0,
+    "equipment": 0.07,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.03
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 9,
+   "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+   "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 1.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.75,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.95,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "equipment": 0.8,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.68,
+    "equipment": 0.62,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 10,
+   "question": "What equipment or supplies did they have with them?",
+   "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.85,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "equipment": 0.75,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.35
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.85,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.25
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.6,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.95,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.5,
+     "equipment": 0.85,
+     "medical": 0.1,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.13,
+    "equipment": 0.8,
+    "medical": 0.07,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.12
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 11,
+   "question": "Did they mention where they were planning to go or their route?",
+   "answer": "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.9
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.3,
+     "companions": 0.0,
+     "intentions": 0.9
+    },
+    "ministral-3:14b": {
+     "location": 0.92,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.25,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.1,
+     "companions": 0.0,
+     "intentions": 0.95
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.85
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.85
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.844,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.2,
+    "companions": 0.0,
+    "intentions": 0.88
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 12,
+   "question": "Was the hiker with anyone else? If so, who?",
+   "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.8,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.65,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.25,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.5,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.28,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.336,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 13,
+   "question": "Does the hiker have any medical conditions we should know about?",
+   "answer": "He uses insulin, like I said. He's pretty good about managing it, you know?",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.02,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.85,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.42,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 14,
+   "question": "Regarding the medical condition, do you know if they had medication with them?",
+   "answer": "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.1,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.28,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.02,
+    "medical": 0.226,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 15,
+   "question": "Is the diabetes insulin-dependent? What kind does he take?",
+   "answer": "I think it's a pen? But I'm not really sure about the specifics of his medication.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.01,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.2,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.4,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.28,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.206,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 16,
+   "question": "Does he have any other conditions or allergies?",
+   "answer": "No, just the diabetes and bee sting allergy I already mentioned.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.15,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.27,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 17,
+   "question": "The bee sting allergy \u2014 does he carry any emergency treatment?",
+   "answer": "It's mild, like I said. I don't think he carries an EpiPen or anything.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.005,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.25,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.25,
+     "medical": 0.3,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.5,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.05,
+    "medical": 0.32,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 18,
+   "question": "Does he check his blood sugar regularly during hikes?",
+   "answer": "Daily, like I mentioned. I don't know the exact schedule.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.005,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.65,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.35,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.45,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.55,
+     "weather": 0.0,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.4,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 19,
+   "question": "What were the weather conditions in the area?",
+   "answer": "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.8,
+    "companions": 0.0,
+    "intentions": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.75,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.75,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.45,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.9,
+     "companions": 0.0,
+     "intentions": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.85,
+     "companions": 0.0,
+     "intentions": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.14,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.74,
+    "companions": 0.0,
+    "intentions": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 20,
+   "question": "So to confirm, is all that information correct?",
+   "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.0,
+    "companions": 0.0,
+    "intentions": 0.82
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.3,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.2,
+     "companions": 0.0,
+     "intentions": 0.6
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.15,
+     "companions": 0.0,
+     "intentions": 0.55
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.1,
+     "companions": 0.0,
+     "intentions": 0.45
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.35,
+     "companions": 0.0,
+     "intentions": 0.65
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "equipment": 0.0,
+     "medical": 0.0,
+     "weather": 0.28,
+     "companions": 0.0,
+     "intentions": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.286,
+    "time": 0.0,
+    "description": 0.0,
+    "equipment": 0.0,
+    "medical": 0.0,
+    "weather": 0.216,
+    "companions": 0.0,
+    "intentions": 0.54
+   }
+  }
+ ]
+}

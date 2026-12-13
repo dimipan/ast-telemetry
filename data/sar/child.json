@@ -1,0 +1,886 @@
+{
+ "label": "SAR — Missing Child (Emma Rodriguez)",
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "companions",
+  "route",
+  "contacts",
+  "behavior",
+  "digital"
+ ],
+ "importance": {
+  "location": 0.9,
+  "companions": 0.8,
+  "time": 0.8,
+  "description": 0.7,
+  "route": 0.7,
+  "contacts": 0.7,
+  "behavior": 0.6,
+  "digital": 0.5
+ },
+ "dependencies": {
+  "route": [
+   "location"
+  ],
+  "contacts": [
+   "companions"
+  ]
+ },
+ "strategies": [
+  "FREE_RECALL",
+  "SPECIFIC_DETAIL",
+  "CLARIFICATION",
+  "CONTEXT_REINSTATE",
+  "SUMMARY_CONFIRM",
+  "RAPPORT_BUILD"
+ ],
+ "questions": [
+  {
+   "strategy": "FREE_RECALL",
+   "dimension": "general",
+   "text": "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "general",
+   "text": "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "location",
+   "text": "Where was Emma last confirmed to be?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "location",
+   "text": "Are there any places she might have stopped on the way home?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "location",
+   "text": "Walk me through Emma's exact route home from school — where does she start and where should she arrive?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "time",
+   "text": "When exactly did you expect her home and how long has she been missing?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "time",
+   "text": "When did she last message you and what did she say?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "time",
+   "text": "Let us reconstruct the afternoon. What was the exact time of your last interaction?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "description",
+   "text": "Can you describe exactly what Emma looks like and what she was wearing today?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "description",
+   "text": "Are there any other identifying features?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "description",
+   "text": "Close your eyes and picture Emma leaving this morning. What exactly does she look like and what was she wearing?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "companions",
+   "text": "Who was Emma with at school today — any friends she walks home with?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "companions",
+   "text": "Does she have any other close friends who might know where she is?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "companions",
+   "text": "Who does Emma normally walk with, and where is that person now?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "route",
+   "text": "What is Emma's usual route home from school?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "route",
+   "text": "Is there any shortcut or alternative route she might have taken?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "route",
+   "text": "Can you describe her route in detail — every turn, every landmark?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "contacts",
+   "text": "Who else might have seen her — other parents, teachers, shopkeepers on her route?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "contacts",
+   "text": "Are there any other adults along the route who might have seen her?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "contacts",
+   "text": "Give me the names and numbers of every adult who knows Emma well and might have seen her."
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "behavior",
+   "text": "Has anything unusual happened recently — with Emma's mood, at school, at home?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "behavior",
+   "text": "Has she ever been late home or gone somewhere without telling you before?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "behavior",
+   "text": "Think back to this morning — was there anything at all unusual about Emma's mood or routine today?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "digital",
+   "text": "Does Emma have a mobile phone? When did you last have contact with her?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "digital",
+   "text": "Is she on any social media? Has she been active online today?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "digital",
+   "text": "Let us check her digital footprint. Do you have access to track her phone?"
+  },
+  {
+   "strategy": "SUMMARY_CONFIRM",
+   "dimension": "general",
+   "text": "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?"
+  },
+  {
+   "strategy": "RAPPORT_BUILD",
+   "dimension": "general",
+   "text": "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?"
+  }
+ ],
+ "answers": {
+  "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+  "Where was Emma last confirmed to be?": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+  "Are there any places she might have stopped on the way home?": "There is one place she sometimes stops — the newsagent on the corner of Park Avenue, run by Mr. Patel. She spends her pocket money there on sweets sometimes.",
+  "Walk me through Emma's exact route home from school — where does she start and where should she arrive?": "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.",
+  "When exactly did you expect her home and how long has she been missing?": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+  "When did she last message you and what did she say?": "The last contact I had was a text message from her at 2:58 PM — during lunch break — asking if she could go to Chloe's after school. I said she needed to come straight home.",
+  "Let us reconstruct the afternoon. What was the exact time of your last interaction?": "I physically saw her at 8:20 AM when she left for school. The absolute last interaction was her okay emoji at 3:01 PM. It has been nearly two hours since that message.",
+  "Can you describe exactly what Emma looks like and what she was wearing today?": "Emma is small for her age — about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform — purple jumper, white polo shirt, grey skirt.",
+  "Are there any other identifying features?": "She has a small birthmark on her left forearm — sort of oval shaped, about the size of a ten pence coin. People might notice it if her sleeve is rolled up.",
+  "Close your eyes and picture Emma leaving this morning. What exactly does she look like and what was she wearing?": "I can see her standing in the hallway. She had her dark hair in two tight plaits today. She was wearing her purple Oakfield jumper, and I remember she had her bright pink backpack pulled high on her shoulders. Her black school shoes were freshly polished.",
+  "Who was Emma with at school today — any friends she walks home with?": "Her best friend is Chloe Barnes — they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.",
+  "Does she have any other close friends who might know where she is?": "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.",
+  "Who does Emma normally walk with, and where is that person now?": "Normally, she is glued to Chloe Barnes. But Chloe had a late music lesson today. I confirmed with Chloe’s mum that Emma definitely left the school grounds completely alone.",
+  "What is Emma's usual route home from school?": "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.",
+  "Is there any shortcut or alternative route she might have taken?": "There is a shortcut some children use — through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.",
+  "Can you describe her route in detail — every turn, every landmark?": "The direct route is: out of the school main gate, left on Elm Road, cross at Park Avenue junction, past Mr. Patel's newsagent, into Willowmere Drive park, out the far gate onto Willowmere Drive, left onto Beech Street, right onto Cedar Close.",
+  "Who else might have seen her — other parents, teachers, shopkeepers on her route?": "The main contacts are: Janet Barnes (Chloe's mum); Adaeze Okafor (Sasha's mum); Mr. Patel at the Park Avenue newsagent; the school office; and our next-door neighbour Mrs. Davies.",
+  "Are there any other adults along the route who might have seen her?": "Emma's class teacher is Mrs. Henderson. She may know if anything happened at school today.",
+  "Give me the names and numbers of every adult who knows Emma well and might have seen her.": "Besides Chloe and Sasha’s parents, you should speak to Brenda, the lollipop lady on Park Avenue. She knows Emma by name and always watches her cross.",
+  "Has anything unusual happened recently — with Emma's mood, at school, at home?": "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.",
+  "Has she ever been late home or gone somewhere without telling you before?": "She has never done anything like this before. She is a responsible child — she always texts me if she is going to be late even five minutes.",
+  "Think back to this morning — was there anything at all unusual about Emma's mood or routine today?": "Now that I concentrate on this morning, she was a bit quieter than usual at breakfast. She didn’t eat much of her toast. She mentioned on Monday that some girls were teasing her, and she seemed anxious.",
+  "Does Emma have a mobile phone? When did you last have contact with her?": "She has a basic smartphone — a Samsung Galaxy A13. Her number is 07700 900 388. I have called seven times since and it goes to voicemail.",
+  "Is she on any social media? Has she been active online today?": "She uses WhatsApp to message friends. Her WhatsApp shows she was last seen online at 3:14 PM — which is roughly when school ended.",
+  "Let us check her digital footprint. Do you have access to track her phone?": "I have a family tracking app installed on her Samsung, but when I check it now, it says 'Location Unavailable'. Either she turned off the GPS or her battery died right after 3:15 PM.",
+  "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?": "Yes, that is all correct. And please check Sasha's house on Willowmere Drive — it is right on her route.",
+  "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?": "Yes, please find her. She is never this late."
+ },
+ "answer_scores": {
+  "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.": {
+   "location": 0.4,
+   "time": 0.4,
+   "description": 0.35,
+   "companions": 0.4,
+   "route": 0.3,
+   "contacts": 0.3,
+   "digital": 0.2
+  },
+  "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.": {
+   "location": 0.85
+  },
+  "There is one place she sometimes stops — the newsagent on the corner of Park Avenue, run by Mr. Patel. She spends her pocket money there on sweets sometimes.": {
+   "location": 0.55
+  },
+  "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.": {
+   "location": 0.7
+  },
+  "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.": {
+   "time": 0.9
+  },
+  "The last contact I had was a text message from her at 2:58 PM — during lunch break — asking if she could go to Chloe's after school. I said she needed to come straight home.": {
+   "time": 0.55
+  },
+  "I physically saw her at 8:20 AM when she left for school. The absolute last interaction was her okay emoji at 3:01 PM. It has been nearly two hours since that message.": {
+   "time": 0.75
+  },
+  "Emma is small for her age — about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform — purple jumper, white polo shirt, grey skirt.": {
+   "description": 0.95
+  },
+  "She has a small birthmark on her left forearm — sort of oval shaped, about the size of a ten pence coin. People might notice it if her sleeve is rolled up.": {
+   "description": 0.4
+  },
+  "I can see her standing in the hallway. She had her dark hair in two tight plaits today. She was wearing her purple Oakfield jumper, and I remember she had her bright pink backpack pulled high on her shoulders. Her black school shoes were freshly polished.": {
+   "description": 0.85
+  },
+  "Her best friend is Chloe Barnes — they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.": {
+   "companions": 0.8
+  },
+  "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.": {
+   "companions": 0.5
+  },
+  "Normally, she is glued to Chloe Barnes. But Chloe had a late music lesson today. I confirmed with Chloe’s mum that Emma definitely left the school grounds completely alone.": {
+   "companions": 0.85
+  },
+  "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.": {
+   "route": 0.9
+  },
+  "There is a shortcut some children use — through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.": {
+   "route": 0.55
+  },
+  "The direct route is: out of the school main gate, left on Elm Road, cross at Park Avenue junction, past Mr. Patel's newsagent, into Willowmere Drive park, out the far gate onto Willowmere Drive, left onto Beech Street, right onto Cedar Close.": {
+   "route": 0.95
+  },
+  "The main contacts are: Janet Barnes (Chloe's mum); Adaeze Okafor (Sasha's mum); Mr. Patel at the Park Avenue newsagent; the school office; and our next-door neighbour Mrs. Davies.": {
+   "contacts": 0.9
+  },
+  "Emma's class teacher is Mrs. Henderson. She may know if anything happened at school today.": {
+   "contacts": 0.6
+  },
+  "Besides Chloe and Sasha’s parents, you should speak to Brenda, the lollipop lady on Park Avenue. She knows Emma by name and always watches her cross.": {
+   "contacts": 0.7
+  },
+  "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.": {
+   "behavior": 0.8
+  },
+  "She has never done anything like this before. She is a responsible child — she always texts me if she is going to be late even five minutes.": {
+   "behavior": 0.55
+  },
+  "Now that I concentrate on this morning, she was a bit quieter than usual at breakfast. She didn’t eat much of her toast. She mentioned on Monday that some girls were teasing her, and she seemed anxious.": {
+   "behavior": 0.85
+  },
+  "She has a basic smartphone — a Samsung Galaxy A13. Her number is 07700 900 388. I have called seven times since and it goes to voicemail.": {
+   "digital": 0.85
+  },
+  "She uses WhatsApp to message friends. Her WhatsApp shows she was last seen online at 3:14 PM — which is roughly when school ended.": {
+   "digital": 0.6
+  },
+  "I have a family tracking app installed on her Samsung, but when I check it now, it says 'Location Unavailable'. Either she turned off the GPS or her battery died right after 3:15 PM.": {
+   "digital": 0.9
+  },
+  "Yes, please find her. She is never this late.": {
+   "behavior": 0.1
+  },
+  "Yes, that is all correct. And please check Sasha's house on Willowmere Drive — it is right on her route.": {
+   "route": 0.15
+  },
+  "I've already told you — it's the route down Elm Road toward Park Avenue.": {
+   "route": 0.02
+  },
+  "Like I said, she left school at 3:17. She should have been home by 3:35.": {
+   "time": 0.02
+  },
+  "Purple jumper, pink backpack. I already described her.": {
+   "description": 0.01
+  },
+  "I... I don't know. I can't think right now.": {
+   "behavior": 0.01
+  },
+  "I don't know. I've told you everything I can.": {
+   "route": 0.0
+  },
+  "I can't remember. I'm so frightened I can't think straight.": {
+   "companions": 0.01
+  },
+  "I already told you — I don't know anything else.": {
+   "behavior": 0.0
+  }
+ },
+ "scenarios": {
+  "S1_efficient": [
+   {
+    "question": "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?",
+    "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.4,
+     "time": 0.4,
+     "description": 0.35,
+     "companions": 0.4,
+     "route": 0.3,
+     "contacts": 0.3,
+     "digital": 0.2
+    }
+   },
+   {
+    "question": "Where was Emma last confirmed to be?",
+    "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.85
+    }
+   },
+   {
+    "question": "When exactly did you expect her home and how long has she been missing?",
+    "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "Can you describe exactly what Emma looks like and what she was wearing today?",
+    "answer": "Emma is small for her age — about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform — purple jumper, white polo shirt, grey skirt.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.95
+    }
+   },
+   {
+    "question": "Who was Emma with at school today — any friends she walks home with?",
+    "answer": "Her best friend is Chloe Barnes — they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.8
+    }
+   },
+   {
+    "question": "Does she have any other close friends who might know where she is?",
+    "answer": "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.5
+    }
+   },
+   {
+    "question": "What is Emma's usual route home from school?",
+    "answer": "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.9
+    }
+   },
+   {
+    "question": "Is there any shortcut or alternative route she might have taken?",
+    "answer": "There is a shortcut some children use — through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.55
+    }
+   },
+   {
+    "question": "Walk me through Emma's exact route home from school — where does she start and where should she arrive?",
+    "answer": "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.7
+    }
+   },
+   {
+    "question": "Can you describe her route in detail — every turn, every landmark?",
+    "answer": "The direct route is: out of the school main gate, left on Elm Road, cross at Park Avenue junction, past Mr. Patel's newsagent, into Willowmere Drive park, out the far gate onto Willowmere Drive, left onto Beech Street, right onto Cedar Close.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.95
+    }
+   },
+   {
+    "question": "Who else might have seen her — other parents, teachers, shopkeepers on her route?",
+    "answer": "The main contacts are: Janet Barnes (Chloe's mum); Adaeze Okafor (Sasha's mum); Mr. Patel at the Park Avenue newsagent; the school office; and our next-door neighbour Mrs. Davies.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.9
+    }
+   },
+   {
+    "question": "Are there any other adults along the route who might have seen her?",
+    "answer": "Emma's class teacher is Mrs. Henderson. She may know if anything happened at school today.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.6
+    }
+   },
+   {
+    "question": "Does Emma have a mobile phone? When did you last have contact with her?",
+    "answer": "She has a basic smartphone — a Samsung Galaxy A13. Her number is 07700 900 388. I have called seven times since and it goes to voicemail.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.85
+    }
+   },
+   {
+    "question": "Is she on any social media? Has she been active online today?",
+    "answer": "She uses WhatsApp to message friends. Her WhatsApp shows she was last seen online at 3:14 PM — which is roughly when school ended.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.6
+    }
+   },
+   {
+    "question": "Has anything unusual happened recently — with Emma's mood, at school, at home?",
+    "answer": "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.8
+    }
+   },
+   {
+    "question": "Has she ever been late home or gone somewhere without telling you before?",
+    "answer": "She has never done anything like this before. She is a responsible child — she always texts me if she is going to be late even five minutes.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.55
+    }
+   },
+   {
+    "question": "When did she last message you and what did she say?",
+    "answer": "The last contact I had was a text message from her at 2:58 PM — during lunch break — asking if she could go to Chloe's after school. I said she needed to come straight home.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.55
+    }
+   },
+   {
+    "question": "Are there any other identifying features?",
+    "answer": "She has a small birthmark on her left forearm — sort of oval shaped, about the size of a ten pence coin. People might notice it if her sleeve is rolled up.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.4
+    }
+   },
+   {
+    "question": "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?",
+    "answer": "Yes, please find her. She is never this late.",
+    "strategy": "RAPPORT_BUILD",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "behavior": 0.1
+    }
+   },
+   {
+    "question": "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?",
+    "answer": "Yes, that is all correct. And please check Sasha's house on Willowmere Drive — it is right on her route.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "route": 0.15
+    }
+   }
+  ],
+  "S2_agent": [
+   {
+    "question": "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?",
+    "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.4,
+     "time": 0.4,
+     "description": 0.35,
+     "companions": 0.4,
+     "route": 0.3,
+     "contacts": 0.3,
+     "digital": 0.2
+    }
+   },
+   {
+    "question": "Where was Emma last confirmed to be?",
+    "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.85
+    }
+   },
+   {
+    "question": "When exactly did you expect her home and how long has she been missing?",
+    "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "Can you describe exactly what Emma looks like and what she was wearing today?",
+    "answer": "Emma is small for her age — about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform — purple jumper, white polo shirt, grey skirt.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.95
+    }
+   },
+   {
+    "question": "Can you tell me again exactly what route she normally takes?",
+    "answer": "I've already told you — it's the route down Elm Road toward Park Avenue.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.02
+    }
+   },
+   {
+    "question": "Is there any part of that route that has poor lighting?",
+    "answer": "I don't know. I've told you everything I can.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.0
+    }
+   },
+   {
+    "question": "Does she ever cross any other roads on the route?",
+    "answer": "I've already told you — it's the route down Elm Road toward Park Avenue.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.02
+    }
+   },
+   {
+    "question": "Are there any construction sites on that route?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.01
+    }
+   },
+   {
+    "question": "Could she have gone a different way entirely?",
+    "answer": "I don't know. I've told you everything I can.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.0
+    }
+   },
+   {
+    "question": "And the shortcut through the car park — is that definitely on Park Avenue?",
+    "answer": "Like I said, she left school at 3:17. She should have been home by 3:35.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.02
+    }
+   },
+   {
+    "question": "Who was Emma with at school today — any friends she walks home with?",
+    "answer": "Her best friend is Chloe Barnes — they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.8
+    }
+   },
+   {
+    "question": "Does she have any other close friends who might know where she is?",
+    "answer": "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.5
+    }
+   },
+   {
+    "question": "Which app does she use to send messages?",
+    "answer": "I already told you — I don't know anything else.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.01
+    }
+   },
+   {
+    "question": "Does the phone show as ringing or going directly to voicemail?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.01
+    }
+   },
+   {
+    "question": "Have you tried calling her from a different number?",
+    "answer": "I don't know. I've told you everything I can.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.0
+    }
+   },
+   {
+    "question": "Does her phone have GPS tracking enabled?",
+    "answer": "I already told you — I don't know anything else.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.0
+    }
+   },
+   {
+    "question": "What is her mobile carrier?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.01
+    }
+   },
+   {
+    "question": "Has anything unusual happened recently — with Emma's mood, at school, at home?",
+    "answer": "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.8
+    }
+   },
+   {
+    "question": "Has she ever been late home or gone somewhere without telling you before?",
+    "answer": "She has never done anything like this before. She is a responsible child — she always texts me if she is going to be late even five minutes.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.55
+    }
+   },
+   {
+    "question": "When did she last message you and what did she say?",
+    "answer": "The last contact I had was a text message from her at 2:58 PM — during lunch break — asking if she could go to Chloe's after school. I said she needed to come straight home.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.55
+    }
+   }
+  ],
+  "S3_interviewee": [
+   {
+    "question": "Can you tell me everything you know about Emma's situation — everything from when she left for school this morning?",
+    "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.4,
+     "time": 0.4,
+     "description": 0.35,
+     "companions": 0.4,
+     "route": 0.3,
+     "contacts": 0.3,
+     "digital": 0.2
+    }
+   },
+   {
+    "question": "Where was Emma last confirmed to be?",
+    "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.85
+    }
+   },
+   {
+    "question": "When exactly did you expect her home and how long has she been missing?",
+    "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.9
+    }
+   },
+   {
+    "question": "Who was Emma with at school today — any friends she walks home with?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.01
+    }
+   },
+   {
+    "question": "Does she have any close friends who might know where she is?",
+    "answer": "I can't remember. I'm so frightened I can't think straight.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.01
+    }
+   },
+   {
+    "question": "Has anything unusual happened this week — at school or at home?",
+    "answer": "I don't know. I've told you everything I can.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.0
+    }
+   },
+   {
+    "question": "Cast your mind back to breakfast this morning — was anything different about Emma?",
+    "answer": "I already told you — I don't know anything else.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.0
+    }
+   },
+   {
+    "question": "Has she ever mentioned feeling upset or bullied at school?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.01
+    }
+   },
+   {
+    "question": "Has she ever gone somewhere after school without telling you before?",
+    "answer": "I can't remember. I'm so frightened I can't think straight.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "behavior",
+    "knowledge_values": {
+     "behavior": 0.01
+    }
+   },
+   {
+    "question": "What is Emma's usual route home from school?",
+    "answer": "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.9
+    }
+   },
+   {
+    "question": "Is there any shortcut or alternative route she might have taken?",
+    "answer": "There is a shortcut some children use — through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "route",
+    "knowledge_values": {
+     "route": 0.55
+    }
+   },
+   {
+    "question": "Walk me through Emma's exact route home from school — where does she start and where should she arrive?",
+    "answer": "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.7
+    }
+   },
+   {
+    "question": "Who else might have seen her — other parents, teachers, shopkeepers on her route?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.02
+    }
+   },
+   {
+    "question": "Do you have a number for any of Emma's friends' parents?",
+    "answer": "I can't remember. I'm so frightened I can't think straight.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.01
+    }
+   },
+   {
+    "question": "Is she on WhatsApp or any other messaging app?",
+    "answer": "I don't know. I've told you everything I can.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.0
+    }
+   },
+   {
+    "question": "Do you know if she has GPS tracking on her phone?",
+    "answer": "I already told you — I don't know anything else.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "digital",
+    "knowledge_values": {
+     "digital": 0.0
+    }
+   },
+   {
+    "question": "Are there any local businesses or neighbours we should speak to?",
+    "answer": "I... I don't know. I can't think right now.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.01
+    }
+   },
+   {
+    "question": "Has the school office been able to tell you anything else?",
+    "answer": "I can't remember. I'm so frightened I can't think straight.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "contacts",
+    "knowledge_values": {
+     "contacts": 0.01
+    }
+   },
+   {
+    "question": "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?",
+    "answer": "Yes, please find her. She is never this late.",
+    "strategy": "RAPPORT_BUILD",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "behavior": 0.1
+    }
+   },
+   {
+    "question": "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?",
+    "answer": "Yes, that is all correct. And please check Sasha's house on Willowmere Drive — it is right on her route.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "route": 0.15
+    }
+   }
+  ]
+ }
+}

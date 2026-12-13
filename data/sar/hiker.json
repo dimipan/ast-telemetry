@@ -1,0 +1,862 @@
+{
+ "label": "SAR — Missing Hiker (Pine Ridge)",
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "equipment",
+  "medical",
+  "weather",
+  "companions",
+  "intentions"
+ ],
+ "importance": {
+  "location": 0.9,
+  "time": 0.8,
+  "description": 0.7,
+  "equipment": 0.6,
+  "medical": 0.8,
+  "weather": 0.5,
+  "companions": 0.6,
+  "intentions": 0.7
+ },
+ "dependencies": {
+  "intentions": [
+   "location"
+  ],
+  "companions": [
+   "description"
+  ]
+ },
+ "strategies": [
+  "FREE_RECALL",
+  "SPECIFIC_DETAIL",
+  "CLARIFICATION",
+  "CONTEXT_REINSTATE",
+  "SUMMARY_CONFIRM",
+  "RAPPORT_BUILD"
+ ],
+ "questions": [
+  {
+   "strategy": "FREE_RECALL",
+   "dimension": "general",
+   "text": "Can you please tell me everything you remember about the missing hiker?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "general",
+   "text": "Can you please tell me everything you remember about the missing hiker?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "location",
+   "text": "Where exactly was the hiker last seen?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "time",
+   "text": "When exactly did you last see or hear from them?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "description",
+   "text": "Can you describe in detail what the hiker was wearing and what they look like?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "equipment",
+   "text": "What equipment or supplies did they have with them?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "medical",
+   "text": "Does the hiker have any medical conditions we should know about?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "weather",
+   "text": "What were the weather conditions in the area?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "companions",
+   "text": "Was the hiker with anyone else? If so, who?"
+  },
+  {
+   "strategy": "SPECIFIC_DETAIL",
+   "dimension": "intentions",
+   "text": "Did they mention where they were planning to go or their route?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "location",
+   "text": "Can you be more specific about that location?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "time",
+   "text": "To clarify, can you narrow down that timeframe?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "description",
+   "text": "Close your eyes and picture the hiker. What details can you recall?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "equipment",
+   "text": "What equipment or supplies did they have with them?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "medical",
+   "text": "Regarding the medical condition, do you know if they had medication with them?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "weather",
+   "text": "You mentioned the weather changed. Do you know if conditions changed during the day?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "companions",
+   "text": "Was the hiker with anyone else? If so, who?"
+  },
+  {
+   "strategy": "CLARIFICATION",
+   "dimension": "intentions",
+   "text": "So to confirm, is all that information correct?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "location",
+   "text": "Can you be more specific about that location?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "time",
+   "text": "To clarify, can you narrow down that timeframe?"
+  },
+  {
+   "strategy": "CONTEXT_REINSTATE",
+   "dimension": "description",
+   "text": "Close your eyes and picture the hiker. What details can you recall?"
+  },
+  {
+   "strategy": "SUMMARY_CONFIRM",
+   "dimension": "general",
+   "text": "So to confirm, is all that information correct?"
+  },
+  {
+   "strategy": "RAPPORT_BUILD",
+   "dimension": "general",
+   "text": "I understand this is stressful. How are you holding up?"
+  }
+ ],
+ "answers": {
+  "Can you please tell me everything you remember about the missing hiker?": "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.",
+  "Where exactly was the hiker last seen?": "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.",
+  "When exactly did you last see or hear from them?": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+  "Can you describe in detail what the hiker was wearing and what they look like?": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+  "What equipment or supplies did they have with them?": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+  "Does the hiker have any medical conditions we should know about?": "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.",
+  "What were the weather conditions in the area?": "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.",
+  "Was the hiker with anyone else? If so, who?": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+  "Did they mention where they were planning to go or their route?": "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.",
+  "Can you be more specific about that location?": "The eastern trailhead has a split about half a mile in. He was planning to take the right fork toward the ridge. The parking lot is just off Highway 16, about 5 miles past the ranger station. There's a large wooden sign with the map display.",
+  "To clarify, can you narrow down that timeframe?": "The last time I actually saw him face-to-face was around 11 in the morning. He came by to borrow my trekking poles. I was on a work call that ended at 11:15 - I remember checking the time. He already had his red jacket on and everything.",
+  "Regarding the medical condition, do you know if they had medication with them?": "He's insulin-dependent diabetic. He uses an insulin pen - he carries it in a small insulated case in his pack. He also has a mild bee sting allergy - no EpiPen, the reaction is just swelling and discomfort. No other known conditions.",
+  "You mentioned the weather changed. Do you know if conditions changed during the day?": "Morning was clear, maybe 62 degrees. By afternoon there was a weather advisory - thunderstorms moving in from the northwest. The ranger station confirmed winds picking up around 4 PM.",
+  "Try to put yourself back at the moment you last saw them. What landmarks or features do you see?": "The eastern trailhead has a split about half a mile in. He was planning to take the right fork toward the ridge. The parking lot is just off Highway 16, about 5 miles past the ranger station. There's a large wooden sign with the map display.",
+  "Close your eyes and picture the hiker. What details can you recall?": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+  "So to confirm, is all that information correct?": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+  "I understand this is stressful. How are you holding up?": "I'm... I'm really worried about him, you know? Tom's always reliable. He always checks in. When he didn't call last night I knew something was wrong. I didn't sleep at all. Thank you for taking this seriously and for listening to everything. I just... I just need to know he's okay.",
+  "Can you be more specific about the Pine Ridge trailhead location?": "It's at the eastern entrance like I said. There's a parking lot there, I think maybe 20 spaces or so?",
+  "Are there any landmarks near the trailhead that could help us?": "Well, it's near the national forest entrance. I think there might be some signs? But I'm not sure what else is there.",
+  "You mentioned the eastern entrance. Can you describe the road or access to get there?": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+  "What's the exact address or GPS coordinates of the trailhead?": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+  "Can you tell me more about his diabetes management?": "He uses insulin, like I said. He's pretty good about managing it, you know?",
+  "What type of insulin does he use? Pen or vial?": "I think it's a pen? But I'm not really sure about the specifics of his medication.",
+  "How often does he need to take his insulin?": "Daily, like I mentioned. I don't know the exact schedule.",
+  "Does he carry any emergency glucose or medical supplies for his diabetes?": "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.",
+  "How severe is his bee sting allergy? Does he carry an EpiPen?": "It's mild, like I said. I don't think he carries an EpiPen or anything.",
+  "Are there any other medical issues we should know about?": "No, just the diabetes and bee sting allergy I already mentioned."
+ },
+ "answer_scores": {
+  "Okay, um, his name's Tom Richardson. He's 35, I think? Yeah, 35. He went to Pine Ridge yesterday morning. I remember he was wearing something red - a jacket or fleece, bright red. He drove his own car there, you know, to the trailhead. He said it was just gonna be a day hike, nothing overnight. Tom's done a lot of hiking before, but... but I don't think he's been on this trail specifically.": {
+   "location": 0.3,
+   "time": 0.2,
+   "description": 0.3,
+   "equipment": 0.1,
+   "companions": 0.2,
+   "intentions": 0.4
+  },
+  "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.": {
+   "location": 0.4,
+   "time": 0.3,
+   "description": 0.35,
+   "equipment": 0.2,
+   "intentions": 0.4
+  },
+  "He was at the Pine Ridge trailhead. The parking lot there, near the... I think it's the eastern entrance? Yeah, eastern side of the national forest. His car's still there. I saw it when I drove by looking for him.": {
+   "location": 0.7
+  },
+  "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.": {
+   "location": 0.75
+  },
+  "The eastern trailhead has a split about half a mile in. He was planning to take the right fork toward the ridge. The parking lot is just off Highway 16, about 5 miles past the ranger station. There's a large wooden sign with the map display.": {
+   "location": 0.85
+  },
+  "He texted me when he arrived at the trailhead. It was around 2 PM yesterday afternoon.": {
+   "time": 0.55
+  },
+  "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.": {
+   "time": 0.88
+  },
+  "The last time I actually saw him face-to-face was around 11 in the morning. He came by to borrow my trekking poles. I was on a work call that ended at 11:15 - I remember checking the time. He already had his red jacket on and everything.": {
+   "time": 0.8,
+   "equipment": 0.5,
+   "description": 0.3
+  },
+  "Tom is about 6 feet tall, athletic build, with short brown hair and a short beard. He was wearing a bright red North Face fleece jacket, tan hiking pants. He wears glasses for distance.": {
+   "description": 0.7
+  },
+  "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.": {
+   "description": 1.0
+  },
+  "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.": {
+   "equipment": 0.85
+  },
+  "He had my trekking poles — he borrowed them that morning. And his usual day pack. I know he always carries a first aid kit and water.": {
+   "equipment": 0.55
+  },
+  "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.": {
+   "medical": 0.8
+  },
+  "He's insulin-dependent diabetic. He uses an insulin pen - he carries it in a small insulated case in his pack. He also has a mild bee sting allergy - no EpiPen, the reaction is just swelling and discomfort. No other known conditions.": {
+   "medical": 0.9
+  },
+  "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.": {
+   "weather": 0.8
+  },
+  "Morning was clear, maybe 62 degrees. By afternoon there was a weather advisory - thunderstorms moving in from the northwest. The ranger station confirmed winds picking up around 4 PM.": {
+   "weather": 0.85
+  },
+  "No, no one. He was by himself.": {
+   "companions": 0.7
+  },
+  "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.": {
+   "companions": 0.8
+  },
+  "He was planning to hike the Pine Ridge loop trail, which is about 8 miles total. He mentioned wanting to reach the summit viewpoint, and he was going to hike it clockwise.": {
+   "intentions": 0.75
+  },
+  "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.": {
+   "intentions": 0.82
+  },
+  "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.": {
+   "intentions": 0.9
+  },
+  "It's at the Pine Ridge trailhead like I said. Eastern entrance.": {
+   "location": 0.02
+  },
+  "Around 2 PM like I mentioned.": {
+   "time": 0.01
+  },
+  "Red jacket, tan pants. I already told you.": {
+   "description": 0.01
+  },
+  "He uses insulin, like I said. He's pretty good about managing it, you know?": {
+   "medical": 0.02
+  },
+  "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.": {
+   "location": 0.01
+  },
+  "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.": {
+   "location": 0.0
+  },
+  "I think it's a pen? But I'm not really sure about the specifics of his medication.": {
+   "medical": 0.01
+  },
+  "Daily, like I mentioned. I don't know the exact schedule.": {
+   "medical": 0.005
+  },
+  "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.": {
+   "medical": 0.0
+  },
+  "It's mild, like I said. I don't think he carries an EpiPen or anything.": {
+   "medical": 0.005
+  },
+  "No, just the diabetes and bee sting allergy I already mentioned.": {
+   "medical": 0.0
+  },
+  "When he left it was really nice. Sunny, clear. But I heard there might be storms later that evening?": {
+   "weather": 0.4
+  },
+  "Was the hiker with anyone else? If so, who?": {
+   "companions": 0.3
+  },
+  "I'm... I'm really worried about him, you know? Tom's always reliable. He always checks in. When he didn't call last night I knew something was wrong. I didn't sleep at all. Thank you for taking this seriously and for listening to everything. I just... I just need to know he's okay.": {}
+ },
+ "scenarios": {
+  "S1_efficient": [
+   {
+    "question": "I understand this is stressful. How are you holding up?",
+    "answer": "I'm... I'm really worried about him, you know? Tom's always reliable. He always checks in. When he didn't call last night I knew something was wrong. I didn't sleep at all. Thank you for taking this seriously and for listening to everything. I just... I just need to know he's okay.",
+    "strategy": "RAPPORT_BUILD",
+    "target_dimension": "general",
+    "knowledge_values": {}
+   },
+   {
+    "question": "Can you please tell me everything you remember about the missing hiker?",
+    "answer": "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.4,
+     "time": 0.3,
+     "description": 0.35,
+     "equipment": 0.2,
+     "intentions": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was the hiker last seen?",
+    "answer": "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.75
+    }
+   },
+   {
+    "question": "Does the hiker have any medical conditions we should know about?",
+    "answer": "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.8
+    }
+   },
+   {
+    "question": "When exactly did you last see or hear from them?",
+    "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.88
+    }
+   },
+   {
+    "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+    "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 1.0
+    }
+   },
+   {
+    "question": "Did they mention where they were planning to go or their route?",
+    "answer": "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "intentions",
+    "knowledge_values": {
+     "intentions": 0.9
+    }
+   },
+   {
+    "question": "Try to put yourself back at the moment you last saw them. What landmarks or features do you see?",
+    "answer": "The eastern trailhead has a split about half a mile in. He was planning to take the right fork toward the ridge. The parking lot is just off Highway 16, about 5 miles past the ranger station. There's a large wooden sign with the map display.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.85
+    }
+   },
+   {
+    "question": "Regarding the medical condition, do you know if they had medication with them?",
+    "answer": "He's insulin-dependent diabetic. He uses an insulin pen - he carries it in a small insulated case in his pack. He also has a mild bee sting allergy - no EpiPen, the reaction is just swelling and discomfort. No other known conditions.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.9
+    }
+   },
+   {
+    "question": "What equipment or supplies did they have with them?",
+    "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "equipment",
+    "knowledge_values": {
+     "equipment": 0.85
+    }
+   },
+   {
+    "question": "What were the weather conditions in the area?",
+    "answer": "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "weather",
+    "knowledge_values": {
+     "weather": 0.8
+    }
+   },
+   {
+    "question": "Was the hiker with anyone else? If so, who?",
+    "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.8
+    }
+   },
+   {
+    "question": "Close your eyes and picture the hiker. What details can you recall?",
+    "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 1.0
+    }
+   },
+   {
+    "question": "You said they had {0}. Do you know specifically what kind or how much?",
+    "answer": "He had my trekking poles — he borrowed them that morning. And his usual day pack. I know he always carries a first aid kit and water.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "equipment",
+    "knowledge_values": {
+     "equipment": 0.55
+    }
+   },
+   {
+    "question": "You said they were with {0}. Do you have contact information for them?",
+    "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.8
+    }
+   },
+   {
+    "question": "Did they mention where they were planning to go or their route?",
+    "answer": "He was planning to hike the Pine Ridge loop trail, which is about 8 miles total. He mentioned wanting to reach the summit viewpoint, and he was going to hike it clockwise.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "intentions",
+    "knowledge_values": {
+     "intentions": 0.75
+    }
+   },
+   {
+    "question": "To clarify, can you narrow down that timeframe?",
+    "answer": "The last time I actually saw him face-to-face was around 11 in the morning. He came by to borrow my trekking poles. I was on a work call that ended at 11:15 - I remember checking the time. He already had his red jacket on and everything.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.8,
+     "equipment": 0.5,
+     "description": 0.3
+    }
+   },
+   {
+    "question": "You mentioned they were heading to {0}. Did they discuss any alternative routes?",
+    "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "intentions",
+    "knowledge_values": {
+     "intentions": 0.82
+    }
+   },
+   {
+    "question": "You mentioned the weather changed. Do you know if conditions changed during the day?",
+    "answer": "Morning was clear, maybe 62 degrees. By afternoon there was a weather advisory - thunderstorms moving in from the northwest. The ranger station confirmed winds picking up around 4 PM.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "weather",
+    "knowledge_values": {
+     "weather": 0.85
+    }
+   },
+   {
+    "question": "So to confirm, is all that information correct?",
+    "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "intentions": 0.82
+    }
+   }
+  ],
+  "S2_agent": [
+   {
+    "question": "Can you please tell me everything you remember about the missing hiker?",
+    "answer": "Okay, um, his name's Tom Richardson. He's 35, I think? Yeah, 35. He went to Pine Ridge yesterday morning. I remember he was wearing something red - a jacket or fleece, bright red. He drove his own car there, you know, to the trailhead. He said it was just gonna be a day hike, nothing overnight. Tom's done a lot of hiking before, but... but I don't think he's been on this trail specifically.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.3,
+     "time": 0.2,
+     "description": 0.3,
+     "equipment": 0.1,
+     "companions": 0.2,
+     "intentions": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was the hiker last seen?",
+    "answer": "He was at the Pine Ridge trailhead. The parking lot there, near the... I think it's the eastern entrance? Yeah, eastern side of the national forest. His car's still there. I saw it when I drove by looking for him.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.7
+    }
+   },
+   {
+    "question": "When exactly did you last see or hear from them?",
+    "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.88
+    }
+   },
+   {
+    "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+    "answer": "Tom is about 6 feet tall, athletic build, with short brown hair and a short beard. He was wearing a bright red North Face fleece jacket, tan hiking pants. He wears glasses for distance.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 0.7
+    }
+   },
+   {
+    "question": "Can you be more specific about the Pine Ridge trailhead location?",
+    "answer": "It's at the eastern entrance like I said. There's a parking lot there, I think maybe 20 spaces or so?",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.05
+    }
+   },
+   {
+    "question": "Are there any landmarks near the trailhead that could help us?",
+    "answer": "Well, it's near the national forest entrance. I think there might be some signs? But I'm not sure what else is there.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.03
+    }
+   },
+   {
+    "question": "You mentioned the eastern entrance. Can you describe the road or access to get there?",
+    "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "What's the exact address or GPS coordinates of the trailhead?",
+    "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.0
+    }
+   },
+   {
+    "question": "Is there a ranger station or any facility near where he parked?",
+    "answer": "It's at the eastern entrance like I said. There's a parking lot there, I think maybe 20 spaces or so?",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.02
+    }
+   },
+   {
+    "question": "Are there any other access points to the trail besides where he parked?",
+    "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "What equipment or supplies did they have with them?",
+    "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "equipment",
+    "knowledge_values": {
+     "equipment": 0.85
+    }
+   },
+   {
+    "question": "Does the hiker have any medical conditions we should know about?",
+    "answer": "Yes! That's what I'm really worried about. He's diabetic - he needs insulin every day. He would've packed his medication but I don't know how much he brought. And he's allergic to bee stings. Not super serious, like he's not gonna die from it, but it's something you should know about.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.8
+    }
+   },
+   {
+    "question": "Can you tell me more about his diabetes management?",
+    "answer": "He uses insulin, like I said. He's pretty good about managing it, you know?",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.02
+    }
+   },
+   {
+    "question": "What type of insulin does he use? Pen or vial?",
+    "answer": "I think it's a pen? But I'm not really sure about the specifics of his medication.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.01
+    }
+   },
+   {
+    "question": "How often does he need to take his insulin?",
+    "answer": "Daily, like I mentioned. I don't know the exact schedule.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.005
+    }
+   },
+   {
+    "question": "Does he carry any emergency glucose or medical supplies for his diabetes?",
+    "answer": "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "How severe is his bee sting allergy? Does he carry an EpiPen?",
+    "answer": "It's mild, like I said. I don't think he carries an EpiPen or anything.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.005
+    }
+   },
+   {
+    "question": "What were the weather conditions in the area?",
+    "answer": "When he left it was really nice. Sunny, clear. But I heard there might be storms later that evening?",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "weather",
+    "knowledge_values": {
+     "weather": 0.4
+    }
+   },
+   {
+    "question": "Was the hiker with anyone else? If so, who?",
+    "answer": "No, no one. He was by himself.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.7
+    }
+   },
+   {
+    "question": "Did they mention where they were planning to go or their route?",
+    "answer": "He was planning to hike the Pine Ridge loop trail, which is about 8 miles total. He mentioned wanting to reach the summit viewpoint, and he was going to hike it clockwise.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "intentions",
+    "knowledge_values": {
+     "intentions": 0.75
+    }
+   }
+  ],
+  "S3_interviewee": [
+   {
+    "question": "Can you please tell me everything you remember about the missing hiker?",
+    "answer": "His name is Tom Richardson, about 35 years old. He was heading to Pine Ridge trail yesterday. He was wearing something red, I think. He drove himself to the trailhead and was planning a day hike, not overnight. He's an experienced hiker but this is his first time on this particular trail.",
+    "strategy": "FREE_RECALL",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "location": 0.4,
+     "time": 0.3,
+     "description": 0.35,
+     "equipment": 0.2,
+     "intentions": 0.4
+    }
+   },
+   {
+    "question": "Where exactly was the hiker last seen?",
+    "answer": "At the Pine Ridge trailhead parking lot, near the eastern entrance of the national forest. That's where his car is still parked. It's just off Highway 16, about 5 miles after the forest entrance station.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.75
+    }
+   },
+   {
+    "question": "Try to put yourself back at the moment you last saw them. What landmarks do you see?",
+    "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+    "strategy": "CONTEXT_REINSTATE",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "Can you be more specific about that location?",
+    "answer": "It's at the Pine Ridge trailhead like I said. Eastern entrance.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.02
+    }
+   },
+   {
+    "question": "Are there any road markers or signs that could help locate it?",
+    "answer": "I don't know the exact address. It's just... it's the Pine Ridge trailhead at the eastern forest entrance.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.0
+    }
+   },
+   {
+    "question": "Is the trailhead near any towns or main roads?",
+    "answer": "I don't really know the details of how to get there. Like, I just know it's the eastern entrance to the forest.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.01
+    }
+   },
+   {
+    "question": "You mentioned he drove there. Do you know which direction he went from your place?",
+    "answer": "It's at the Pine Ridge trailhead like I said. Eastern entrance.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "location",
+    "knowledge_values": {
+     "location": 0.02
+    }
+   },
+   {
+    "question": "When exactly did you last see or hear from them?",
+    "answer": "He texted me when he arrived at exactly 2:17 PM saying he had reached the trailhead. He sent a photo of the trail map at 2:22 PM. That was the last I heard from him.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "time",
+    "knowledge_values": {
+     "time": 0.88
+    }
+   },
+   {
+    "question": "Can you describe in detail what the hiker was wearing and what they look like?",
+    "answer": "Okay... His hair is short, brown, kind of wavy on top. The beard is trimmed neat, not long. He wears rectangular glasses. He had that blue cap on - the one with the mountain logo, he loves that cap. The red fleece was zipped up when I saw him. Under that he usually wears like a moisture-wicking shirt, gray or black. The tan hiking pants have zippered pockets. His boots are those brown leather Merrells - he's had them for years, won't replace them. Oh, and he wears a black fitness watch, a Garmin I think.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "description",
+    "knowledge_values": {
+     "description": 1.0
+    }
+   },
+   {
+    "question": "What equipment or supplies did they have with them?",
+    "answer": "He had a black backpack, about 30 liters I think. He was carrying water bottles, some trail mix and energy bars, and a small first aid kit. He had his phone with him, but the battery doesn't last long. I think he had a portable charger. He also had a printed map of the trail system. No tent or sleeping bag since it was supposed to be a day hike.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "equipment",
+    "knowledge_values": {
+     "equipment": 0.85
+    }
+   },
+   {
+    "question": "Did they mention where they were planning to go or their route?",
+    "answer": "He planned to take the Pine Ridge loop clockwise - about 8 miles. He specifically mentioned the summit viewpoint as his goal. He said if weather turned he'd take the Cedar Creek shortcut back, which cuts about 2 miles off.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "intentions",
+    "knowledge_values": {
+     "intentions": 0.9
+    }
+   },
+   {
+    "question": "Was the hiker with anyone else? If so, who?",
+    "answer": "No, he was hiking alone. He usually goes with his friend David, but David couldn't make it yesterday.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "companions",
+    "knowledge_values": {
+     "companions": 0.8
+    }
+   },
+   {
+    "question": "Does the hiker have any medical conditions we should know about?",
+    "answer": "He uses insulin, like I said. He's pretty good about managing it, you know?",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.02
+    }
+   },
+   {
+    "question": "Regarding the medical condition, do you know if they had medication with them?",
+    "answer": "I assume so, since he's diabetic, right? But I don't know exactly what he carries with him.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "Is the diabetes insulin-dependent? What kind does he take?",
+    "answer": "I think it's a pen? But I'm not really sure about the specifics of his medication.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.01
+    }
+   },
+   {
+    "question": "Does he have any other conditions or allergies?",
+    "answer": "No, just the diabetes and bee sting allergy I already mentioned.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.0
+    }
+   },
+   {
+    "question": "The bee sting allergy — does he carry any emergency treatment?",
+    "answer": "It's mild, like I said. I don't think he carries an EpiPen or anything.",
+    "strategy": "CLARIFICATION",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.005
+    }
+   },
+   {
+    "question": "Does he check his blood sugar regularly during hikes?",
+    "answer": "Daily, like I mentioned. I don't know the exact schedule.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "medical",
+    "knowledge_values": {
+     "medical": 0.005
+    }
+   },
+   {
+    "question": "What were the weather conditions in the area?",
+    "answer": "It was sunny and clear when he left, around 65 degrees. But I checked the forecast later and there were thunderstorms predicted for the evening. The temperature was supposed to drop to around 40 overnight.",
+    "strategy": "SPECIFIC_DETAIL",
+    "target_dimension": "weather",
+    "knowledge_values": {
+     "weather": 0.8
+    }
+   },
+   {
+    "question": "So to confirm, is all that information correct?",
+    "answer": "Yes, that's all right. The only other thing is he wanted to get to the summit viewpoint, and he might've taken that Cedar Creek shortcut if the weather went bad. But yeah, everything else is correct.",
+    "strategy": "SUMMARY_CONFIRM",
+    "target_dimension": "general",
+    "knowledge_values": {
+     "intentions": 0.82
+    }
+   }
+  ]
+ }
+}

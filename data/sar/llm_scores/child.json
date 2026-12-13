@@ -1,0 +1,4701 @@
+{
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "companions",
+  "route",
+  "contacts",
+  "behavior",
+  "digital"
+ ],
+ "models": [
+  "gemma3:12b",
+  "ministral-3:14b",
+  "gemma2",
+  "qwen3",
+  "llama3.1"
+ ],
+ "per_turn": [
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 1,
+   "question": "Can you tell me everything you know about Emma's situation \u2014 everything from when she left for school this morning?",
+   "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+   "manual_scores": {
+    "location": 0.4,
+    "time": 0.4,
+    "description": 0.35,
+    "companions": 0.4,
+    "route": 0.3,
+    "contacts": 0.3,
+    "behavior": 0.0,
+    "digital": 0.2
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.65,
+     "description": 0.75,
+     "companions": 0.55,
+     "route": 0.2,
+     "contacts": 0.4,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.85,
+     "description": 0.8,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.6,
+     "description": 0.4,
+     "companions": 0.45,
+     "route": 0.1,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.6,
+     "description": 0.5,
+     "companions": 0.5,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.45,
+     "description": 0.5,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.426,
+    "time": 0.63,
+    "description": 0.59,
+    "companions": 0.45,
+    "route": 0.06,
+    "contacts": 0.34,
+    "behavior": 0.05,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 2,
+   "question": "Where was Emma last confirmed to be?",
+   "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+   "manual_scores": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.6,
+     "contacts": 0.0,
+     "behavior": 0.3,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.75,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.55,
+     "time": 0.7,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.4,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.8,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.28,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.74,
+    "time": 0.836,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.506,
+    "contacts": 0.0,
+    "behavior": 0.08,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 3,
+   "question": "When exactly did you expect her home and how long has she been missing?",
+   "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.87,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 4,
+   "question": "Can you describe exactly what Emma looks like and what she was wearing today?",
+   "answer": "Emma is small for her age \u2014 about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform \u2014 purple jumper, white polo shirt, grey skirt.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.95,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.95,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.81,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 5,
+   "question": "Who was Emma with at school today \u2014 any friends she walks home with?",
+   "answer": "Her best friend is Chloe Barnes \u2014 they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.8,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.3,
+     "route": 0.0,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.7,
+     "description": 0.0,
+     "companions": 0.85,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.55,
+     "route": 0.0,
+     "contacts": 0.28,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.26,
+    "description": 0.0,
+    "companions": 0.64,
+    "route": 0.0,
+    "contacts": 0.486,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 6,
+   "question": "Does she have any other close friends who might know where she is?",
+   "answer": "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.5,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.35,
+     "route": 0.15,
+     "contacts": 0.7,
+     "behavior": 0.5,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.3,
+     "route": 0.0,
+     "contacts": 0.4,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.4,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.5,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.65,
+     "route": 0.0,
+     "contacts": 0.55,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.48,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.51,
+    "route": 0.03,
+    "contacts": 0.5,
+    "behavior": 0.17,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 7,
+   "question": "What is Emma's usual route home from school?",
+   "answer": "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.9,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.8,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.81,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.92,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 8,
+   "question": "Is there any shortcut or alternative route she might have taken?",
+   "answer": "There is a shortcut some children use \u2014 through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.55,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.75,
+     "contacts": 0.0,
+     "behavior": 0.3,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.8,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.8,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.636,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.77,
+    "contacts": 0.0,
+    "behavior": 0.08,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 9,
+   "question": "Walk me through Emma's exact route home from school \u2014 where does she start and where should she arrive?",
+   "answer": "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.",
+   "manual_scores": {
+    "location": 0.7,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.7,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.83,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.87,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 10,
+   "question": "Can you describe her route in detail \u2014 every turn, every landmark?",
+   "answer": "The direct route is: out of the school main gate, left on Elm Road, cross at Park Avenue junction, past Mr. Patel's newsagent, into Willowmere Drive park, out the far gate onto Willowmere Drive, left onto Beech Street, right onto Cedar Close.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.95,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.8,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.92,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.1,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.67,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.924,
+    "contacts": 0.02,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 11,
+   "question": "Who else might have seen her \u2014 other parents, teachers, shopkeepers on her route?",
+   "answer": "The main contacts are: Janet Barnes (Chloe's mum); Adaeze Okafor (Sasha's mum); Mr. Patel at the Park Avenue newsagent; the school office; and our next-door neighbour Mrs. Davies.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.9,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.75,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 1.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.81,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 12,
+   "question": "Are there any other adults along the route who might have seen her?",
+   "answer": "Emma's class teacher is Mrs. Henderson. She may know if anything happened at school today.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.6,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.25,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.15,
+     "route": 0.0,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.45,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.03,
+    "route": 0.0,
+    "contacts": 0.28,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 13,
+   "question": "Does Emma have a mobile phone? When did you last have contact with her?",
+   "answer": "She has a basic smartphone \u2014 a Samsung Galaxy A13. Her number is 07700 900 388. I have called seven times since and it goes to voicemail.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.85
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.75,
+     "behavior": 0.0,
+     "digital": 0.85
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.75,
+     "behavior": 0.0,
+     "digital": 0.85
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.75,
+     "behavior": 0.0,
+     "digital": 0.3
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.5
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 1.0,
+     "behavior": 0.0,
+     "digital": 0.95
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.09,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.65,
+    "behavior": 0.0,
+    "digital": 0.69
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 14,
+   "question": "Is she on any social media? Has she been active online today?",
+   "answer": "She uses WhatsApp to message friends. Her WhatsApp shows she was last seen online at 3:14 PM \u2014 which is roughly when school ended.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.6
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.85
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "companions": 0.1,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.8
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.9
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.28
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.54,
+    "description": 0.0,
+    "companions": 0.02,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.566
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 15,
+   "question": "Has anything unusual happened recently \u2014 with Emma's mood, at school, at home?",
+   "answer": "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.8,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.55,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.4,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.05,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.35,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.2,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.8,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.6,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.55,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.4,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.42,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 16,
+   "question": "Has she ever been late home or gone somewhere without telling you before?",
+   "answer": "She has never done anything like this before. She is a responsible child \u2014 she always texts me if she is going to be late even five minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.55,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.65,
+     "digital": 0.55
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.15
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.4,
+     "digital": 0.3
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.55,
+     "digital": 0.5
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.12,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.37,
+    "digital": 0.3
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 17,
+   "question": "When did she last message you and what did she say?",
+   "answer": "The last contact I had was a text message from her at 2:58 PM \u2014 during lunch break \u2014 asking if she could go to Chloe's after school. I said she needed to come straight home.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.55,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "companions": 0.25,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.35,
+     "digital": 0.85
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.65,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.75
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "companions": 0.25,
+     "route": 0.0,
+     "contacts": 0.25,
+     "behavior": 0.3,
+     "digital": 0.4
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.35,
+     "route": 0.0,
+     "contacts": 0.35,
+     "behavior": 0.25,
+     "digital": 0.7
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.95
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.816,
+    "description": 0.0,
+    "companions": 0.3,
+    "route": 0.0,
+    "contacts": 0.22,
+    "behavior": 0.18,
+    "digital": 0.73
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 18,
+   "question": "Are there any other identifying features?",
+   "answer": "She has a small birthmark on her left forearm \u2014 sort of oval shaped, about the size of a ten pence coin. People might notice it if her sleeve is rolled up.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.4,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.35,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.54,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 19,
+   "question": "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?",
+   "answer": "Yes, please find her. She is never this late.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.1,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.35,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.1,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.5,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.23,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.17,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 20,
+   "question": "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?",
+   "answer": "Yes, that is all correct. And please check Sasha's house on Willowmere Drive \u2014 it is right on her route.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.15,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.35,
+     "contacts": 0.15,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.1,
+     "route": 0.2,
+     "contacts": 0.1,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.28,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.52,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.02,
+    "route": 0.396,
+    "contacts": 0.05,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 1,
+   "question": "Can you tell me everything you know about Emma's situation \u2014 everything from when she left for school this morning?",
+   "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+   "manual_scores": {
+    "location": 0.4,
+    "time": 0.4,
+    "description": 0.35,
+    "companions": 0.4,
+    "route": 0.3,
+    "contacts": 0.3,
+    "behavior": 0.0,
+    "digital": 0.2
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.65,
+     "description": 0.75,
+     "companions": 0.55,
+     "route": 0.2,
+     "contacts": 0.4,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.85,
+     "description": 0.8,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.6,
+     "description": 0.4,
+     "companions": 0.45,
+     "route": 0.1,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.6,
+     "description": 0.5,
+     "companions": 0.5,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.45,
+     "description": 0.5,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.426,
+    "time": 0.63,
+    "description": 0.59,
+    "companions": 0.45,
+    "route": 0.06,
+    "contacts": 0.34,
+    "behavior": 0.05,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 2,
+   "question": "Where was Emma last confirmed to be?",
+   "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+   "manual_scores": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.6,
+     "contacts": 0.0,
+     "behavior": 0.3,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.75,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.55,
+     "time": 0.7,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.4,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.8,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.28,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.74,
+    "time": 0.836,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.506,
+    "contacts": 0.0,
+    "behavior": 0.08,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 3,
+   "question": "When exactly did you expect her home and how long has she been missing?",
+   "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.87,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 4,
+   "question": "Can you describe exactly what Emma looks like and what she was wearing today?",
+   "answer": "Emma is small for her age \u2014 about four foot two, slight build. She has long dark brown hair, usually in a ponytail or two plaits. Brown eyes. She was wearing the Oakfield Primary uniform \u2014 purple jumper, white polo shirt, grey skirt.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.95,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.95,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.81,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 5,
+   "question": "Can you tell me again exactly what route she normally takes?",
+   "answer": "I've already told you \u2014 it's the route down Elm Road toward Park Avenue.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.02,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.6,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.35,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.35,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.156,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.49,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 6,
+   "question": "Is there any part of that route that has poor lighting?",
+   "answer": "I don't know. I've told you everything I can.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 7,
+   "question": "Does she ever cross any other roads on the route?",
+   "answer": "I've already told you \u2014 it's the route down Elm Road toward Park Avenue.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.02,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.2,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.15,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.7,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.206,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.47,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 8,
+   "question": "Are there any construction sites on that route?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.01,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 9,
+   "question": "Could she have gone a different way entirely?",
+   "answer": "I don't know. I've told you everything I can.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 10,
+   "question": "And the shortcut through the car park \u2014 is that definitely on Park Avenue?",
+   "answer": "Like I said, she left school at 3:17. She should have been home by 3:35.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.02,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.6,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.6,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 11,
+   "question": "Who was Emma with at school today \u2014 any friends she walks home with?",
+   "answer": "Her best friend is Chloe Barnes \u2014 they normally walk together but Chloe had a music lesson today and was kept back until 4 PM. I spoke to Chloe's mother.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.8,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.3,
+     "route": 0.0,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.7,
+     "description": 0.0,
+     "companions": 0.85,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.55,
+     "route": 0.0,
+     "contacts": 0.28,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.26,
+    "description": 0.0,
+    "companions": 0.64,
+    "route": 0.0,
+    "contacts": 0.486,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 12,
+   "question": "Does she have any other close friends who might know where she is?",
+   "answer": "Her other close friend at school is Sasha Okafor, who lives on Willowmere Drive. Emma has gone to Sasha's unannounced before.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.5,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.35,
+     "route": 0.15,
+     "contacts": 0.7,
+     "behavior": 0.5,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.85,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.3,
+     "route": 0.0,
+     "contacts": 0.4,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.4,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.5,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.65,
+     "route": 0.0,
+     "contacts": 0.55,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.48,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.51,
+    "route": 0.03,
+    "contacts": 0.5,
+    "behavior": 0.17,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 13,
+   "question": "Which app does she use to send messages?",
+   "answer": "I already told you \u2014 I don't know anything else.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.01
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.02
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 14,
+   "question": "Does the phone show as ringing or going directly to voicemail?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.01
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.04
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 15,
+   "question": "Have you tried calling her from a different number?",
+   "answer": "I don't know. I've told you everything I can.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 16,
+   "question": "Does her phone have GPS tracking enabled?",
+   "answer": "I already told you \u2014 I don't know anything else.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.02
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 17,
+   "question": "What is her mobile carrier?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.01
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.04
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 18,
+   "question": "Has anything unusual happened recently \u2014 with Emma's mood, at school, at home?",
+   "answer": "Nothing unusual this morning. She was in a perfectly normal mood, ate her breakfast, left at 8:20 as always. But this week she has seemed a little quieter than usual.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.8,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.55,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.4,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.05,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.35,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.2,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.8,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.6,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.55,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.4,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.42,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 19,
+   "question": "Has she ever been late home or gone somewhere without telling you before?",
+   "answer": "She has never done anything like this before. She is a responsible child \u2014 she always texts me if she is going to be late even five minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.55,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.65,
+     "digital": 0.55
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.15
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.4,
+     "digital": 0.3
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.55,
+     "digital": 0.5
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.12,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.37,
+    "digital": 0.3
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 20,
+   "question": "When did she last message you and what did she say?",
+   "answer": "The last contact I had was a text message from her at 2:58 PM \u2014 during lunch break \u2014 asking if she could go to Chloe's after school. I said she needed to come straight home.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.55,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "companions": 0.25,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.35,
+     "digital": 0.85
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.65,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.75
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "companions": 0.25,
+     "route": 0.0,
+     "contacts": 0.25,
+     "behavior": 0.3,
+     "digital": 0.4
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.35,
+     "route": 0.0,
+     "contacts": 0.35,
+     "behavior": 0.25,
+     "digital": 0.7
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.88,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.95
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.816,
+    "description": 0.0,
+    "companions": 0.3,
+    "route": 0.0,
+    "contacts": 0.22,
+    "behavior": 0.18,
+    "digital": 0.73
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 1,
+   "question": "Can you tell me everything you know about Emma's situation \u2014 everything from when she left for school this morning?",
+   "answer": "Emma is nine years old. She goes to Oakfield Primary on Elm Road. School finishes at 3:15 and she normally walks home with her friend Chloe. She should have been home by 3:35 at the latest. It is now almost 5 o'clock. I have called Chloe's mum and apparently Chloe was kept in for a music lesson so Emma left school alone. She was wearing her purple school uniform and her bright pink backpack.",
+   "manual_scores": {
+    "location": 0.4,
+    "time": 0.4,
+    "description": 0.35,
+    "companions": 0.4,
+    "route": 0.3,
+    "contacts": 0.3,
+    "behavior": 0.0,
+    "digital": 0.2
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.65,
+     "description": 0.75,
+     "companions": 0.55,
+     "route": 0.2,
+     "contacts": 0.4,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.85,
+     "description": 0.8,
+     "companions": 0.75,
+     "route": 0.0,
+     "contacts": 0.6,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.6,
+     "description": 0.4,
+     "companions": 0.45,
+     "route": 0.1,
+     "contacts": 0.2,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.6,
+     "description": 0.5,
+     "companions": 0.5,
+     "route": 0.0,
+     "contacts": 0.5,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.45,
+     "description": 0.5,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.426,
+    "time": 0.63,
+    "description": 0.59,
+    "companions": 0.45,
+    "route": 0.06,
+    "contacts": 0.34,
+    "behavior": 0.05,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 2,
+   "question": "Where was Emma last confirmed to be?",
+   "answer": "The school is at the end of Elm Road. The school office confirmed she signed out at 3:17 PM. A teaching assistant saw her leave through the main gate and turn left onto Elm Road, which is the direction toward home.",
+   "manual_scores": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.6,
+     "contacts": 0.0,
+     "behavior": 0.3,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.9,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.75,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.55,
+     "time": 0.7,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.4,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.8,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.28,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.74,
+    "time": 0.836,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.506,
+    "contacts": 0.0,
+    "behavior": 0.08,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 3,
+   "question": "When exactly did you expect her home and how long has she been missing?",
+   "answer": "She is expected home by 3:35 on school days. It is now 4:52 PM. So she has been unaccounted for approximately one hour and fifteen minutes since she left school.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.87,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 4,
+   "question": "Who was Emma with at school today \u2014 any friends she walks home with?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.01,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.1,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.02,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 5,
+   "question": "Does she have any close friends who might know where she is?",
+   "answer": "I can't remember. I'm so frightened I can't think straight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.01,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.05,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.1,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.28,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.02,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.066,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 6,
+   "question": "Has anything unusual happened this week \u2014 at school or at home?",
+   "answer": "I don't know. I've told you everything I can.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 7,
+   "question": "Cast your mind back to breakfast this morning \u2014 was anything different about Emma?",
+   "answer": "I already told you \u2014 I don't know anything else.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 8,
+   "question": "Has she ever mentioned feeling upset or bullied at school?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.01,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.05,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.03,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 9,
+   "question": "Has she ever gone somewhere after school without telling you before?",
+   "answer": "I can't remember. I'm so frightened I can't think straight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.01,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.05,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.28,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.086,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 10,
+   "question": "What is Emma's usual route home from school?",
+   "answer": "Her usual route takes her down Elm Road, across the zebra crossing at the junction with Park Avenue, past the newsagent on the corner, through the small park on Willowmere Drive, and then two more blocks to our house on Cedar Close.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.9,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.8,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.81,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.92,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 11,
+   "question": "Is there any shortcut or alternative route she might have taken?",
+   "answer": "There is a shortcut some children use \u2014 through the back of the supermarket car park on Park Avenue and then along the service lane behind the shops. I have told her not to use it.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.55,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.75,
+     "contacts": 0.0,
+     "behavior": 0.3,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.8,
+     "contacts": 0.0,
+     "behavior": 0.1,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.8,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.636,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.77,
+    "contacts": 0.0,
+    "behavior": 0.08,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 12,
+   "question": "Walk me through Emma's exact route home from school \u2014 where does she start and where should she arrive?",
+   "answer": "She starts at the main gate of Oakfield Primary. From there, she is supposed to head straight down Elm Road, cross Park Avenue, and come down Cedar Close. She should arrive right at our front door at number twelve.",
+   "manual_scores": {
+    "location": 0.7,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.9,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.7,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.85,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.95,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.83,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.87,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 13,
+   "question": "Who else might have seen her \u2014 other parents, teachers, shopkeepers on her route?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.02,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 14,
+   "question": "Do you have a number for any of Emma's friends' parents?",
+   "answer": "I can't remember. I'm so frightened I can't think straight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.01,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.05,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.05,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.01,
+    "behavior": 0.01,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 15,
+   "question": "Is she on WhatsApp or any other messaging app?",
+   "answer": "I don't know. I've told you everything I can.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.04
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 16,
+   "question": "Do you know if she has GPS tracking on her phone?",
+   "answer": "I already told you \u2014 I don't know anything else.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.1
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.02
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 17,
+   "question": "Are there any local businesses or neighbours we should speak to?",
+   "answer": "I... I don't know. I can't think right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.01,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 18,
+   "question": "Has the school office been able to tell you anything else?",
+   "answer": "I can't remember. I'm so frightened I can't think straight.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.01,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.28,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.056,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 19,
+   "question": "I know how frightening this is. You are doing everything right by calling us immediately. Are you okay to continue?",
+   "answer": "Yes, please find her. She is never this late.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.1,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.35,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.1,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.25,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.5,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.0,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.23,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.0,
+    "contacts": 0.0,
+    "behavior": 0.17,
+    "digital": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 20,
+   "question": "Let me confirm: Emma was last seen at Oakfield Primary at 3:17, wearing the purple uniform and pink backpack. She usually walks via Park Avenue toward Cedar Close. Chloe was not with her today. Is that correct?",
+   "answer": "Yes, that is all correct. And please check Sasha's house on Willowmere Drive \u2014 it is right on her route.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.0,
+    "route": 0.15,
+    "contacts": 0.0,
+    "behavior": 0.0,
+    "digital": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.35,
+     "contacts": 0.15,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.65,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.1,
+     "route": 0.2,
+     "contacts": 0.1,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.5,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "companions": 0.0,
+     "route": 0.28,
+     "contacts": 0.0,
+     "behavior": 0.0,
+     "digital": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.52,
+    "time": 0.0,
+    "description": 0.0,
+    "companions": 0.02,
+    "route": 0.396,
+    "contacts": 0.05,
+    "behavior": 0.0,
+    "digital": 0.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,4701 @@
+{
+ "dimensions": [
+  "location",
+  "time",
+  "description",
+  "medical",
+  "cognitive",
+  "behavior",
+  "contacts",
+  "mobility"
+ ],
+ "models": [
+  "gemma3:12b",
+  "ministral-3:14b",
+  "gemma2",
+  "qwen3",
+  "llama3.1"
+ ],
+ "per_turn": [
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 1,
+   "question": "Can you please tell me everything you know about Margaret's situation right now?",
+   "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+   "manual_scores": {
+    "location": 0.35,
+    "time": 0.25,
+    "description": 0.4,
+    "medical": 0.35,
+    "cognitive": 0.5,
+    "behavior": 0.45,
+    "contacts": 0.0,
+    "mobility": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.65,
+     "time": 0.25,
+     "description": 0.55,
+     "medical": 0.0,
+     "cognitive": 0.75,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.5,
+     "medical": 0.35,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.1,
+     "description": 0.3,
+     "medical": 0.4,
+     "cognitive": 0.6,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.45,
+     "description": 0.5,
+     "medical": 0.5,
+     "cognitive": 0.5,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.18,
+     "description": 0.12,
+     "medical": 0.55,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.536,
+    "time": 0.226,
+    "description": 0.394,
+    "medical": 0.36,
+    "cognitive": 0.71,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 2,
+   "question": "Where exactly was Margaret last seen?",
+   "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+   "manual_scores": {
+    "location": 0.8,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.4,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.6,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.5,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.68,
+    "time": 0.706,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.26,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 3,
+   "question": "When exactly was she discovered missing?",
+   "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.85,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.14,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 4,
+   "question": "Can you describe in detail what Margaret looks like and what she was wearing?",
+   "answer": "She's small \u2014 about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.9,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.05
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.55,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.9,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.63,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.01
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 5,
+   "question": "What medical conditions and medications does Margaret have?",
+   "answer": "She has moderate Alzheimer's \u2014 diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.95,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.75,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.8,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.9,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.9,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.87,
+    "cognitive": 0.76,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 6,
+   "question": "How advanced is her dementia? Can she communicate or recognise people?",
+   "answer": "She's in the moderate stage. She can still recognise close family \u2014 she knows me and my sister reliably \u2014 but she doesn't reliably know where she is or what year it is.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.85,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.65,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.6,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.62,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 7,
+   "question": "How should officers approach her if they find her?",
+   "answer": "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.6,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.25,
+     "behavior": 0.35,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.5,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.25,
+    "behavior": 0.43,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 8,
+   "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+   "answer": "She tends to go toward Maple Street \u2014 that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.8,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.3,
+     "behavior": 0.2,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.85,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.28,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.76,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.06,
+    "behavior": 0.516,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 9,
+   "question": "Has she wandered before? What happened those times?",
+   "answer": "She has wandered six times in the past year. Four of those times she was found on Maple Street or very close to it. She always heads northwest from the facility \u2014 toward the old town.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.9,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.55,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.7,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.35,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.28,
+     "contacts": 0.0,
+     "mobility": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.77,
+    "time": 0.07,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.14,
+    "behavior": 0.556,
+    "contacts": 0.0,
+    "mobility": 0.13
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 10,
+   "question": "Is there a time of day when she most often tries to wander?",
+   "answer": "She tends to wake up and become restless between 6 and 8 in the morning. That's when she most often tries to leave.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.4,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.75,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.63,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.22,
+    "behavior": 0.53,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 11,
+   "question": "How well can Margaret walk? Does she use any walking aids?",
+   "answer": "She uses a wheeled walking frame \u2014 a Rollator \u2014 most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.9
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.25,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.8
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.2,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.9
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.35,
+     "behavior": 0.4,
+     "contacts": 0.0,
+     "mobility": 0.65
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "medical": 0.0,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.95
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.5,
+     "behavior": 0.45,
+     "contacts": 0.0,
+     "mobility": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.15,
+    "medical": 0.0,
+    "cognitive": 0.43,
+    "behavior": 0.42,
+    "contacts": 0.0,
+    "mobility": 0.79
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 12,
+   "question": "Do you know whether she took the frame with her today?",
+   "answer": "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.6
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.25
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.6
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.15
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.35
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.28,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.086,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.05,
+    "contacts": 0.0,
+    "mobility": 0.4
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 13,
+   "question": "Who else might have seen her \u2014 neighbours, regular visitors, nearby shopkeepers?",
+   "answer": "Her key contacts are me \u2014 David Chen, 07700 900 214 \u2014 and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.9,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.65,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 1.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.85,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.57,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 14,
+   "question": "Are there any specific local people or businesses that know her?",
+   "answer": "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.55,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.4,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.65,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.086,
+    "time": 0.0,
+    "description": 0.03,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.66,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 15,
+   "question": "Are there any other medical issues \u2014 allergies, injuries, other conditions?",
+   "answer": "She has no severe allergies. She had a hip replacement four years ago on the right side \u2014 that's why she uses the frame.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.55,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.65,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.75
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.65,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.75
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.35,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.4
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.55,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.5
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.55,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.55,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.57
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 16,
+   "question": "Can you be more specific about the facility's location and the route she would take?",
+   "answer": "Sunrise Memory Care is at 14 Birchwood Avenue, East Grove. The side gate exits onto Birchwood, which runs straight toward the old town centre.",
+   "manual_scores": {
+    "location": 0.85,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.8,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.8,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 17,
+   "question": "Are there any other identifying features?",
+   "answer": "She looks younger than 78 \u2014 people often think she's in her late sixties. She has a small scar on her chin from a fall two years ago.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.55,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.65,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.25,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.5,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.5,
+     "medical": 0.1,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.38,
+    "medical": 0.02,
+    "cognitive": 0.02,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 18,
+   "question": "Are there any environmental cues that might attract her?",
+   "answer": "She becomes more anxious in the early morning and when the weather is overcast. She tends to follow familiar routes instinctively. If she sees a bus stop she may wait there.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.65,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.1
+    },
+    "ministral-3:14b": {
+     "location": 0.35,
+     "time": 0.25,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.15,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.3,
+     "behavior": 0.4,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.35,
+     "time": 0.35,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.35,
+     "behavior": 0.5,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.45,
+     "contacts": 0.0,
+     "mobility": 0.28
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.276,
+    "time": 0.15,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.13,
+    "behavior": 0.52,
+    "contacts": 0.0,
+    "mobility": 0.076
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 19,
+   "question": "I understand this is a stressful situation. You're doing really well. Are you okay to continue?",
+   "answer": "Yes, please, just find her. She'll be frightened if she's alone for too long.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.1,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.28,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.22,
+    "behavior": 0.156,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S1_efficient",
+   "turn_number": 20,
+   "question": "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?",
+   "answer": "Yes, that's all correct. And please check St. Anne's as well \u2014 it's the second most likely place.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.15,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.246,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 1,
+   "question": "Can you please tell me everything you know about Margaret's situation right now?",
+   "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+   "manual_scores": {
+    "location": 0.35,
+    "time": 0.25,
+    "description": 0.4,
+    "medical": 0.35,
+    "cognitive": 0.5,
+    "behavior": 0.45,
+    "contacts": 0.0,
+    "mobility": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.65,
+     "time": 0.25,
+     "description": 0.55,
+     "medical": 0.0,
+     "cognitive": 0.75,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.5,
+     "medical": 0.35,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.1,
+     "description": 0.3,
+     "medical": 0.4,
+     "cognitive": 0.6,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.45,
+     "description": 0.5,
+     "medical": 0.5,
+     "cognitive": 0.5,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.18,
+     "description": 0.12,
+     "medical": 0.55,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.536,
+    "time": 0.226,
+    "description": 0.394,
+    "medical": 0.36,
+    "cognitive": 0.71,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 2,
+   "question": "Where exactly was Margaret last seen?",
+   "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+   "manual_scores": {
+    "location": 0.8,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.4,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.6,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.5,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.68,
+    "time": 0.706,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.26,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 3,
+   "question": "When exactly was she discovered missing?",
+   "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.85,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.14,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 4,
+   "question": "Can you describe in detail what Margaret looks like and what she was wearing?",
+   "answer": "She's small \u2014 about five foot one, slight build, white hair cut short. She was wearing a pale blue cardigan over a white blouse, beige trousers, and her brown slip-on shoes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.9,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.05
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.55,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.9,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.85,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.63,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.01
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 5,
+   "question": "Can you tell me again exactly where she tends to go when she wanders?",
+   "answer": "I already told you \u2014 it's Maple Street, northwest of the facility.",
+   "manual_scores": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.5,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.7,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.66,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.1,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 6,
+   "question": "I just need to confirm \u2014 is Maple Street definitely her primary destination?",
+   "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.55,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.6,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.39,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 7,
+   "question": "Can you be more specific about where on Maple Street she would go?",
+   "answer": "I... I'm not sure. Somewhere around there, I think.",
+   "manual_scores": {
+    "location": 0.05,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.086,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 8,
+   "question": "Are there any cross streets near Maple Street we should focus on?",
+   "answer": "I already told you everything I know. I don't know what else to say.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 9,
+   "question": "And the facility's address again \u2014 Birchwood Avenue?",
+   "answer": "I already told you \u2014 it's Maple Street, northwest of the facility.",
+   "manual_scores": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.44,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 10,
+   "question": "Just to be clear \u2014 she has never gone anywhere other than Maple Street or the church?",
+   "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+   "manual_scores": {
+    "location": 0.01,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.35,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.6,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.46,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 11,
+   "question": "How well can Margaret walk? Does she use any walking aids?",
+   "answer": "She uses a wheeled walking frame \u2014 a Rollator \u2014 most of the time, but she sometimes leaves it behind when she's confused and thinks she doesn't need it. Without the frame she shuffles and is unstable.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.9
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.25,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.8
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.2,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.9
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.35,
+     "behavior": 0.4,
+     "contacts": 0.0,
+     "mobility": 0.65
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.75,
+     "medical": 0.0,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.95
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.5,
+     "behavior": 0.45,
+     "contacts": 0.0,
+     "mobility": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.15,
+    "medical": 0.0,
+    "cognitive": 0.43,
+    "behavior": 0.42,
+    "contacts": 0.0,
+    "mobility": 0.79
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 12,
+   "question": "Do you know whether she took the frame with her today?",
+   "answer": "I don't know whether she took the frame with her. If she has it she could cover a mile in perhaps thirty to forty minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.6
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.25
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.6
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.15
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.15,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.35
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.28,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.65
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.086,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.05,
+    "contacts": 0.0,
+    "mobility": 0.4
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 13,
+   "question": "Can you tell me more about her diabetes management?",
+   "answer": "I don't know. She has lots of things. I can't remember right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.05,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.05,
+     "cognitive": 0.1,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.1,
+     "cognitive": 0.28,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.04,
+    "cognitive": 0.076,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 14,
+   "question": "What type of insulin \u2014 pen or tablet?",
+   "answer": "I already told you \u2014 it's Maple Street, northwest of the facility.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.54,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 15,
+   "question": "Does she carry emergency glucose with her?",
+   "answer": "Like I said, somewhere between 7:45 and 8:30 this morning.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.01,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.55,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.25,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.5,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.45,
+     "description": 0.0,
+     "medical": 0.55,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.35,
+    "description": 0.0,
+    "medical": 0.11,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 16,
+   "question": "What is her amlodipine dosage?",
+   "answer": "I already told you everything I know. I don't know what else to say.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 17,
+   "question": "Does she have any allergies to medications?",
+   "answer": "Blue cardigan. I've said this already.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.01,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.12,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.12,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.108,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 18,
+   "question": "Who else might have seen her \u2014 neighbours, regular visitors, nearby shopkeepers?",
+   "answer": "Her key contacts are me \u2014 David Chen, 07700 900 214 \u2014 and my sister Lily Chen-Marsh, 07700 900 871. The facility's key worker is Maria Santos.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.9,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.65,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 1.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.85,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.57,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 19,
+   "question": "Are there any specific local people or businesses that know her?",
+   "answer": "St. Anne's church warden, Mr. Tom Briggs, knows Margaret by name and has helped her twice before. The Elm Park newsagent has her photo from a previous incident.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.55,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.15,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.4,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.75,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.65,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.086,
+    "time": 0.0,
+    "description": 0.03,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.66,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S2_agent",
+   "turn_number": 20,
+   "question": "Are there any other medical issues \u2014 allergies, injuries, other conditions?",
+   "answer": "She has no severe allergies. She had a hip replacement four years ago on the right side \u2014 that's why she uses the frame.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.55,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.65,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.75
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.65,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.75
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.35,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.4
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.55,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.5
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.55,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.45
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.55,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.57
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 1,
+   "question": "Can you please tell me everything you know about Margaret's situation right now?",
+   "answer": "Her name is Margaret Chen, she's 78. She lives at Sunrise Memory Care on Birchwood Avenue. She went missing sometime this morning. She has Alzheimer's and was wearing her blue cardigan when I last visited.",
+   "manual_scores": {
+    "location": 0.35,
+    "time": 0.25,
+    "description": 0.4,
+    "medical": 0.35,
+    "cognitive": 0.5,
+    "behavior": 0.45,
+    "contacts": 0.0,
+    "mobility": 0.4
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.65,
+     "time": 0.25,
+     "description": 0.55,
+     "medical": 0.0,
+     "cognitive": 0.75,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.65,
+     "time": 0.15,
+     "description": 0.5,
+     "medical": 0.35,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.25,
+     "time": 0.1,
+     "description": 0.3,
+     "medical": 0.4,
+     "cognitive": 0.6,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.45,
+     "description": 0.5,
+     "medical": 0.5,
+     "cognitive": 0.5,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.18,
+     "description": 0.12,
+     "medical": 0.55,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.536,
+    "time": 0.226,
+    "description": 0.394,
+    "medical": 0.36,
+    "cognitive": 0.71,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 2,
+   "question": "Where exactly was Margaret last seen?",
+   "answer": "She was last confirmed in the Day Room on the ground floor at about 7:45 this morning by night-shift nurse Paula. By 8:30 when the morning shift did rounds she was gone.",
+   "manual_scores": {
+    "location": 0.8,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.65,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.4,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.6,
+     "time": 0.8,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.88,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.5,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.68,
+    "time": 0.706,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.26,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 3,
+   "question": "When exactly was she discovered missing?",
+   "answer": "The last confirmed sighting was 7:45 AM by night nurse Paula Reeves. Morning handover started at 8:15 and by 8:30 the day room check found her missing. So she has been unaccounted for approximately one hour and forty minutes.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.9,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.25,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.35,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.75,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.95,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.85,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.85,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.14,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 4,
+   "question": "How advanced is her dementia? Can she communicate or recognise people?",
+   "answer": "I... I'm not sure. Somewhere around there, I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.05,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.15,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.15,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.28,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.116,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 5,
+   "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+   "answer": "I don't know exactly. I just got the call.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.03,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.05,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.1,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.02,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.02,
+    "behavior": 0.03,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 6,
+   "question": "Cast your mind back to a typical week \u2014 where does she tend to go when she becomes restless?",
+   "answer": "I don't know. She has lots of things. I can't remember right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.05,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.15,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.28,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.076,
+    "behavior": 0.04,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 7,
+   "question": "Has she ever been found somewhere specific during a previous wandering episode?",
+   "answer": "I already told you everything I know. I don't know what else to say.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 8,
+   "question": "How does she respond when approached by a stranger?",
+   "answer": "I... I'm not sure. Somewhere around there, I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.03,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.15,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.15,
+     "behavior": 0.1,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.28,
+     "behavior": 0.1,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.086,
+    "behavior": 0.07,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 9,
+   "question": "What medical conditions and medications does Margaret have?",
+   "answer": "She has moderate Alzheimer's \u2014 diagnosed six years ago. She also has type 2 diabetes managed by metformin twice daily with meals, and mild hypertension managed by amlodipine once daily.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.95,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.75,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.8,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.85,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.9,
+     "cognitive": 0.7,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.9,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.87,
+    "cognitive": 0.76,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 10,
+   "question": "How advanced is her dementia? Can she communicate or recognise people?",
+   "answer": "She's in the moderate stage. She can still recognise close family \u2014 she knows me and my sister reliably \u2014 but she doesn't reliably know where she is or what year it is.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.85,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.65,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.6,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.85,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.03,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.62,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 11,
+   "question": "How should officers approach her if they find her?",
+   "answer": "If a stranger approaches her she may become frightened or refuse help. She responds better to a calm female voice.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.6,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.25,
+     "behavior": 0.35,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.5,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.25,
+    "behavior": 0.43,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 12,
+   "question": "Does Margaret have any known wandering patterns or favourite places she tends to go?",
+   "answer": "She tends to go toward Maple Street \u2014 that's where she lived for forty years before moving to the facility. She also likes the St. Anne's church on Grove Road, about half a mile away.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.8,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.75,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.6,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.65,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.5,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.3,
+     "behavior": 0.2,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.85,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.85,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.28,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.76,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.06,
+    "behavior": 0.516,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 13,
+   "question": "Who else might have seen her \u2014 neighbours, regular visitors, nearby shopkeepers?",
+   "answer": "I don't know exactly. I just got the call.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.03,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.05,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.1,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.03,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 14,
+   "question": "Do you have a contact number for anyone on Maple Street?",
+   "answer": "I... I'm not sure. Somewhere around there, I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.02,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.15,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.05,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.106,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.01,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 15,
+   "question": "How well can Margaret walk? Does she use any walking aids?",
+   "answer": "I already told you everything I know. I don't know what else to say.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 16,
+   "question": "Did she take the walking frame when she left?",
+   "answer": "I don't know. She has lots of things. I can't remember right now.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.01
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.05
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.15,
+     "contacts": 0.0,
+     "mobility": 0.2
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.28,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.076,
+    "behavior": 0.03,
+    "contacts": 0.0,
+    "mobility": 0.05
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 17,
+   "question": "Is there a church or a familiar shop she tends to visit?",
+   "answer": "I already told you everything I know. I don't know what else to say.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 18,
+   "question": "Is there a facility staff member we could speak to who might have more details?",
+   "answer": "I... I'm not sure. Somewhere around there, I think.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.04,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.05,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.18,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.106,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 19,
+   "question": "I understand this is a stressful situation. You're doing really well. Are you okay to continue?",
+   "answer": "Yes, please, just find her. She'll be frightened if she's alone for too long.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.1,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.1,
+     "behavior": 0.25,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.0,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.28,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.22,
+    "behavior": 0.156,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  },
+  {
+   "scenario_id": "S3_interviewee",
+   "turn_number": 20,
+   "question": "Let me confirm: Margaret was last seen around 7:45 AM at the Sunrise facility, wearing a blue cardigan. She has Alzheimer's, diabetes, and typically heads toward Maple Street. Is that correct?",
+   "answer": "Yes, that's all correct. And please check St. Anne's as well \u2014 it's the second most likely place.",
+   "manual_scores": {
+    "location": 0.0,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.0,
+    "behavior": 0.15,
+    "contacts": 0.0,
+    "mobility": 0.0
+   },
+   "model_scores": {
+    "gemma3:12b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "ministral-3:14b": {
+     "location": 0.25,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "gemma2": {
+     "location": 0.35,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "qwen3": {
+     "location": 0.1,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 0.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    },
+    "llama3.1": {
+     "location": 0.28,
+     "time": 0.0,
+     "description": 0.0,
+     "medical": 0.0,
+     "cognitive": 1.0,
+     "behavior": 0.0,
+     "contacts": 0.0,
+     "mobility": 0.0
+    }
+   },
+   "ensemble_mean": {
+    "location": 0.246,
+    "time": 0.0,
+    "description": 0.0,
+    "medical": 0.0,
+    "cognitive": 0.2,
+    "behavior": 0.0,
+    "contacts": 0.0,
+    "mobility": 0.0
+   }
+  }
+ ]
+}

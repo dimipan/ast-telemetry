@@ -1,0 +1,191 @@
+{
+ "full": {
+  "MiniGrid I1": {
+   "auc": 0.8823456260720411,
+   "precision": 0.7420814479638009,
+   "recall": 0.7454545454545455,
+   "span_coverage": 0.8
+  },
+  "MiniGrid I2": {
+   "auc": 0.7148743386243386,
+   "precision": 0.45528455284552843,
+   "recall": 0.4666666666666667,
+   "span_coverage": 0.5
+  },
+  "Crafter injected": {
+   "auc": 0.7665504696086342,
+   "precision": 0.8533333333333334,
+   "recall": 0.6975476839237057,
+   "span_coverage": 0.952054794520548
+  },
+  "MetaWorld I1": {
+   "auc": 0.9825464285714286,
+   "precision": 0.8,
+   "recall": 1.0,
+   "span_coverage": 1.0
+  },
+  "MetaWorld I2": {
+   "auc": 0.4986520737327189,
+   "precision": 0.2127659574468085,
+   "recall": 0.03571428571428571,
+   "span_coverage": 0.05
+  },
+  "SAR expert": {
+   "S1": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "S2": {
+    "mean": 35.0,
+    "sd": 7.0710678118654755
+   },
+   "S3": {
+    "mean": 36.666666666666664,
+    "sd": 12.472191289246473
+   },
+   "G_SAR": 35.83333333333333
+  }
+ },
+ "no_gate": {
+  "MiniGrid I1": {
+   "auc": 0.8571569468267581,
+   "precision": 0.6887966804979253,
+   "recall": 0.7545454545454545,
+   "span_coverage": 0.8
+  },
+  "MiniGrid I2": {
+   "auc": 0.634973544973545,
+   "precision": 0.4163568773234201,
+   "recall": 0.4666666666666667,
+   "span_coverage": 0.5
+  },
+  "Crafter injected": {
+   "auc": 0.7269876546968475,
+   "precision": 0.7717717717717718,
+   "recall": 0.7002724795640327,
+   "span_coverage": 0.952054794520548
+  },
+  "MetaWorld I1": {
+   "auc": 0.9799178571428572,
+   "precision": 0.8130081300813008,
+   "recall": 1.0,
+   "span_coverage": 1.0
+  },
+  "MetaWorld I2": {
+   "auc": 0.4830241935483871,
+   "precision": 0.0,
+   "recall": 0.0,
+   "span_coverage": 0.0
+  },
+  "SAR expert": {
+   "S1": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "S2": {
+    "mean": 15.0,
+    "sd": 14.719601443879744
+   },
+   "S3": {
+    "mean": 23.333333333333332,
+    "sd": 15.456030825826174
+   },
+   "G_SAR": 19.166666666666664
+  }
+ },
+ "no_volume": {
+  "MiniGrid I1": {
+   "auc": 0.9236213550600343,
+   "precision": 0.3714788732394366,
+   "recall": 0.9590909090909091,
+   "span_coverage": 1.0
+  },
+  "MiniGrid I2": {
+   "auc": 0.9041732804232804,
+   "precision": 0.2085181898846495,
+   "recall": 0.9791666666666666,
+   "span_coverage": 1.0
+  },
+  "Crafter injected": {
+   "auc": 0.7856392614129359,
+   "precision": 0.7142857142857143,
+   "recall": 0.7356948228882834,
+   "span_coverage": 0.9863013698630136
+  },
+  "MetaWorld I1": {
+   "auc": 0.42001785714285716,
+   "precision": 0.26420079260237783,
+   "recall": 1.0,
+   "span_coverage": 1.0
+  },
+  "MetaWorld I2": {
+   "auc": 0.6669354838709678,
+   "precision": 0.3393939393939394,
+   "recall": 1.0,
+   "span_coverage": 1.0
+  },
+  "SAR expert": {
+   "S1": {
+    "mean": 36.666666666666664,
+    "sd": 6.236095644623236
+   },
+   "S2": {
+    "mean": 61.666666666666664,
+    "sd": 4.7140452079103135
+   },
+   "S3": {
+    "mean": 51.666666666666664,
+    "sd": 11.785113019775793
+   },
+   "G_SAR": 20.0
+  }
+ },
+ "nearest": {
+  "MiniGrid I1": {
+   "auc": 0.8952165523156089,
+   "precision": 0.8972222222222223,
+   "recall": 0.7340909090909091,
+   "span_coverage": 0.8
+  },
+  "MiniGrid I2": {
+   "auc": 0.73,
+   "precision": 0.68,
+   "recall": 0.49583333333333335,
+   "span_coverage": 0.55
+  },
+  "Crafter injected": {
+   "auc": 0.7855783721248839,
+   "precision": 0.9097472924187726,
+   "recall": 0.6866485013623979,
+   "span_coverage": 0.9383561643835616
+  },
+  "MetaWorld I1": {
+   "auc": 0.9881857142857143,
+   "precision": 0.7874015748031497,
+   "recall": 1.0,
+   "span_coverage": 1.0
+  },
+  "MetaWorld I2": {
+   "auc": 0.5010887096774194,
+   "precision": 0.3333333333333333,
+   "recall": 0.039285714285714285,
+   "span_coverage": 0.05
+  },
+  "SAR expert": {
+   "S1": {
+    "mean": 0.0,
+    "sd": 0.0
+   },
+   "S2": {
+    "mean": 30.0,
+    "sd": 7.0710678118654755
+   },
+   "S3": {
+    "mean": 35.0,
+    "sd": 12.24744871391589
+   },
+   "G_SAR": 32.5
+  }
+ },
+ "gain_gate_exposure_cells": "pending: eligibility rule of the original protocol"
+}
