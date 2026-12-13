@@ -151,7 +151,7 @@ def main():
             row[cell] = {k: m[k] for k in keys}
         row["SAR expert"] = sar_table(sessions, name)
         result[name] = row
-    result["gain_gate_exposure_cells"] = "not reported: the eligibility rule of the original protocol is unavailable, and the claim is removed from the paper (VERIFICATION.md, 2026-12-13)"
+    result["gain_gate_exposure_cells"] = "not reported: the eligibility rule of the original protocol is unavailable, and the claim is removed from the paper (docs/reproduction.md)"
     write_json(out / "summary.json", result)
     for name in READOUTS:
         for cell, m in result[name].items():

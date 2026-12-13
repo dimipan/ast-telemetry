@@ -1,10 +1,10 @@
-"""Shared instrumentation for the revision analyses (PROTOCOL_REVISION.md, A and B).
+"""Shared instrumentation for the supplementary analyses A and B (docs/protocol.md).
 
 The published monitor is not modified. Its friction method is wrapped so that, at every exchange, the published
 readout is recorded together with readouts computed from the same causal state:
 
     full        published SI (asserted equal, at every exchange, to the unpatched Monitor.friction called separately
-                on the same state; until 2026-12-13 the assertion compared the readout with itself, see VERIFICATION.md)
+                on the same state; see docs/reproduction.md)
     no_gate     D = 1                                  (Appendix E, La)
     no_volume   1 - upsilon_i = 1                      (Appendix E, Lb)
     nearest     nearest-vector recurrence              (Appendix E, Lc)

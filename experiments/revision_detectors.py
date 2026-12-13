@@ -1,4 +1,4 @@
-"""Protocol A: simple-detector comparison (PROTOCOL_REVISION.md, commit bcaf495).
+"""Protocol A: simple-detector comparison (docs/protocol.md, committed as bcaf495).
 
 Detectors on the published Study 1 and Study 3 trajectories:
     AST     published friction SI, alarm SI > 0.20

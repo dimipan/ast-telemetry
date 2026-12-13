@@ -187,5 +187,5 @@
    "G_SAR": 32.5
   }
  },
- "gain_gate_exposure_cells": "not reported: the eligibility rule of the original protocol is unavailable, and the claim is removed from the paper (VERIFICATION.md, 2026-12-13)"
+ "gain_gate_exposure_cells": "not reported: the eligibility rule of the original protocol is unavailable, and the claim is removed from the paper (docs/reproduction.md)"
 }

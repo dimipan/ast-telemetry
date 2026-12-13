@@ -33,20 +33,21 @@ pytest
 ```bash
 ./reproduce.sh                  # every result: Studies 1-3, component analysis, Study 4 from the saved policies,
                                 # simpler detectors, saturation and no-gain stopping rule (~18 min on one core)
-./reproduce.sh revision         # only the analyses of Appendices E.1-E.2, F.4 and I.4 (PROTOCOL_REVISION.md, ~9 min)
+./reproduce.sh revision         # only the analyses of Appendices E.1-E.2, F.4 and I.4 (docs/protocol.md, ~9 min)
 JOBS=16 ./reproduce.sh rl-train # Study 4 retrained from scratch (~1-2 h on 16 cores)
 ```
 
 Every target ends by drawing the figures and comparing every result with `reference/`. The stored sentence
 embeddings and language-model scores in `data/` mean that no language model is needed.
-[MANIFEST.md](MANIFEST.md) maps every figure and table of the paper to its script and output, and
-[VERIFICATION.md](VERIFICATION.md) records the reproduction runs.
+[docs/reproduction.md](docs/reproduction.md) maps every figure and table of the paper to its script and output and
+records the release check. [docs/protocol.md](docs/protocol.md) is the protocol of the supplementary analyses.
 
 **Study 4 retraining.** PPO training is seeded and single-threaded, so it is deterministic on a given machine
 and independent of `JOBS` and of the package versions tested. It is not bit-identical across processors,
 because small floating-point differences grow during training. The 300 policies behind Table 1 are therefore
 shipped in `checkpoints/study4/`, and `./reproduce.sh` evaluates them exactly. A retrain on other hardware gives
-statistically equivalent policies; see VERIFICATION.md.
+policies with the same ranking and every published value inside the bootstrap intervals; see
+docs/reproduction.md.
 
 ## Repository
 
@@ -62,7 +63,8 @@ experiments/            one script per study, the component analysis, figures an
 tools/                  regeneration of embeddings and LLM scores (needs a local Ollama server)
 data/                   inputs, with their own README, licences and checksums
 checkpoints/study4/     the 300 trained policies of Study 4 and the calibrated cost weight
-reference/              reference summaries of every study
+reference/              reference outputs of every study and supplementary analysis
+docs/                   reproduction record and the protocol of the supplementary analyses
 tests/                  unit tests
 ```
 

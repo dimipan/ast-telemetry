@@ -1,4 +1,4 @@
-"""Protocol C: friction-independent termination (PROTOCOL_REVISION.md, commit bcaf495).
+"""Protocol C: friction-independent termination (docs/protocol.md, committed as bcaf495).
 
 The 300 saved Study 4 policies are evaluated, without training, in the published interview environment run as
 condition "A" (no friction stop), with one added truncation rule: the episode stops at the first exchange where

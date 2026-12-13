@@ -6,7 +6,7 @@
 #   ./reproduce.sh components component analysis of the friction index, Appendix E (~4 min)
 #   ./reproduce.sh rl-eval    Study 4: evaluate the 300 saved policies in checkpoints/study4 (Table 1, Fig. 5)
 #   ./reproduce.sh revision   simpler detectors, resolution state, saturation and no-gain stopping rule
-#                             (Appendix E.1-E.2, F.4 and I.4; PROTOCOL_REVISION.md) (~9 min)
+#                             (Appendix E.1-E.2, F.4 and I.4; docs/protocol.md) (~9 min)
 #   JOBS=16 ./reproduce.sh rl-train   Study 4: retrain the 300 policies, then evaluate them (~1-2 h on 16 cores)
 # Every target ends with the figures and a comparison of all results with reference/.
 set -euo pipefail

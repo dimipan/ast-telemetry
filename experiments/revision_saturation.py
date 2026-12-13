@@ -1,4 +1,4 @@
-"""Protocol B: historical-subspace saturation audit (PROTOCOL_REVISION.md, commit bcaf495).
+"""Protocol B: historical-subspace saturation audit (docs/protocol.md, committed as bcaf495).
 
 For every scored exchange and every requirement with a non-empty history (active), the numerical rank of the
 history is computed with the solver's tolerance before the current exchange is appended, exactly the history the
