@@ -1,0 +1,30 @@
+{'MiniGrid I1': {'representation_dim': [364], 'max_history_rank': 39, 'max_exchanges': 80, 'can_saturate': False}, 'SAR': {'representation_dim': 4096, 'max_turns_per_session': 20, 'can_saturate': False}}
+
+== Crafter clean: d=[57]  exchanges 723  states {'S0': 1.0, 'S1': 0.0, 'S2': 0.0}
+   sessions saturating 0/100  first None  share of active 0.000  of contributing 0.000  vol None
+   S0     n_event    0 n_clean  523  AST auc None  alarm event None  alarm clean 0.26003824091778205
+   S1+S2  n_event    0 n_clean    0  AST auc None  alarm event None  alarm clean None
+
+== Crafter injected: d=[57]  exchanges 746  states {'S0': 1.0, 'S1': 0.0, 'S2': 0.0}
+   sessions saturating 0/100  first None  share of active 0.000  of contributing 0.000  vol None
+   S0     n_event  367 n_clean  179  AST auc 0.7665504696086342  alarm event 0.6975476839237057  alarm clean 0.24581005586592178
+   S1+S2  n_event    0 n_clean    0  AST auc None  alarm event None  alarm clean None
+
+== MetaWorld C0: d=[13]  exchanges 1000  states {'S0': 0.4, 'S1': 0.6, 'S2': 0.0}
+   sessions saturating 20/20  first {'min': 19, 'median': 21.0}  share of active 0.153  of contributing 0.000  vol None
+   S0     n_event    0 n_clean  300  AST auc None  alarm event None  alarm clean 0.06333333333333334
+   S1+S2  n_event    0 n_clean  600  AST auc None  alarm event None  alarm clean 0.0
+
+== MetaWorld I1: d=[13]  exchanges 1000  states {'S0': 0.26, 'S1': 0.625, 'S2': 0.115}
+   sessions saturating 20/20  first {'min': 14, 'median': 14.0}  share of active 0.303  of contributing 0.197  vol 0.7644923414015766
+   S0     n_event  160 n_clean    0  AST auc None  alarm event 1.0  alarm clean None
+   S1+S2  n_event   40 n_clean  700  AST auc 0.989875  alarm event 1.0  alarm clean 0.07142857142857142
+
+== MetaWorld I2: d=[13]  exchanges 1000  states {'S0': 0.4, 'S1': 0.6, 'S2': 0.0}
+   sessions saturating 20/20  first {'min': 19, 'median': 21.0}  share of active 0.158  of contributing 0.059  vol 0.20602618509860804
+   S0     n_event   22 n_clean  278  AST auc 0.5085022890778287  alarm event 0.0  alarm clean 0.0683453237410072
+   S1+S2  n_event  258 n_clean  342  AST auc 0.4953137041570334  alarm event 0.03875968992248062  alarm clean 0.05263157894736842
+
+real	5m18.303s
+user	5m33.221s
+sys	0m4.796s

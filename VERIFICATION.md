@@ -35,3 +35,23 @@ equals the monitor's own friction at every exchange (asserted in the script).
 | AST-Obs | 1.73 [0.73, 3.03] | 1.77 [0.73, 3.07] | 37.47 [27.58, 45.78] | 36.92 [27.00, 45.59] |
 | AST-Pen | 7.07 [6.33, 7.77] | 6.97 [6.17, 7.73] | 0.00 | 0.00 |
 | Full-AST | 6.93 [6.23, 7.60] | 7.03 [6.30, 7.77] | 0.00 | 0.00 |
+
+## 2026-12-13: revision analyses A–C (PROTOCOL_REVISION.md, commit bcaf495)
+
+Run as specified, with no change to `asttel/`. Outputs are in `reference/revision/`.
+
+**Harness check.** The AST rows recomputed by `revision_detectors.py` equal the published Extended Data Table 2
+and Table E.2 values. The full readout equals the monitor's own friction at every exchange (asserted).
+
+**Run times.** A 3.3 min, B 5.3 min, C 8 s (one core).
+
+**Implementation clarifications:**
+- **Matched operating point.** It is the smallest threshold whose alarm rate on non-stall exchanges does not
+  exceed AST's rate there. Ties in integer scores prevent exact equality, so the achieved rates are reported.
+  This is an operating-point-matched comparison. The same negatives select and evaluate the threshold, so it
+  is not independent validation.
+- **Window sensitivity.** The no-gain ROC-AUC uses the continuous counter, so k changes only the alarm
+  metrics.
+- **SAR.** Stall burden for every detector is computed over all turns, as for AST.
+- **Saturation strata.** Span coverage is not defined within a stratum, so it is not reported per stratum.
+  MetaWorld C0 has no stall labels, so only clean alarm rates are reported for it.
