@@ -95,7 +95,7 @@ def study3_events(runs, warmup, horizons=(1, 3, 5), eps=1e-9):
     out = {}
     for k in horizons:
         acc = {kind: 0.0 for kind in KINDS}
-        pe_first = recency = n = 0
+        pe_first = recency = uniform = n = 0
         for records in runs:
             for j in range(warmup, len(records) - k):
                 base = records[j - 1]
@@ -109,8 +109,10 @@ def study3_events(runs, warmup, horizons=(1, 3, 5), eps=1e-9):
                 pe_first += first_max(base["pe"], gained)
                 tie_stat(CURRENT[0] + f"/k={k}", base["pe"], gained)
                 recency += base["target"] in gained
+                uniform += len(gained) / len(base["upsilon"])
         out[f"k={k}"] = {**{kind: acc[kind] / max(1, n) for kind in KINDS},
-                         "pe_first_max": pe_first / max(1, n), "recency": recency / max(1, n), "n": n}
+                         "pe_first_max": pe_first / max(1, n), "recency": recency / max(1, n),
+                         "uniform_expected": uniform / max(1, n), "n": n}
     return out
 
 
