@@ -7,14 +7,15 @@
 
 | Paper item | Script | Output |
 |---|---|---|
-| Fig. 3, SAR regimes; Results, SAR | `study1_sar.py --scores expert`, `figures.py` | `study1_sar_expert/` |
+| Fig. 3, acquisition trajectories (selection rule in `figures.acquisition_panels`) | the `study1`–`study3` scripts, `figures.py` | `figures/fig_acquisition.*` (selected files in `fig_acquisition.json`) |
+| Fig. 4, SAR regimes; Results, SAR | `study1_sar.py --scores expert`, `figures.py` | `study1_sar_expert/` |
 | SAR with automated scorers; Table B.1 | `study1_sar.py --scores ensemble`, `study1_agreement.py` | `study1_sar_ensemble/`, `study1_agreement/` |
 | MultiWOZ | `study2_multiwoz.py` | `study2_multiwoz/` |
 | HCRC Map Task | `study2_maptask.py` | `study2_maptask/` |
 | AnnoMI; Table C.1; Fig. J.1 | `study2_annomi.py`, `figures.py` | `study2_annomi/` |
 | MiniGrid; Extended Data Table 2; Fig. J.2 | `study3_minigrid.py`, `figures.py` | `study3_minigrid/` |
 | Crafter; Extended Data Table 2 | `study3_crafter.py` | `study3_crafter/` |
-| Fig. 4, MetaWorld; Extended Data Table 2; Fig. J.3 | `study3_metaworld.py`, `figures.py` | `study3_metaworld/` |
+| MetaWorld; Extended Data Table 2; Figs J.3 and J.4 | `study3_metaworld.py`, `figures.py` | `study3_metaworld/` |
 | Table D.1, next-gain prediction | the three `study3_*.py` scripts | `pe` entries of each `summary.json` |
 | BOIR; Table D.2 | `study3_boir.py` | `study3_boir/` |
 | Tables E.1 and E.2, component analysis | `component_analysis.py` | `component_analysis/` |

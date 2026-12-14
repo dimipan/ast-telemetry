@@ -14,6 +14,7 @@ from asttel import trajectory
 from asttel.params import THETA_SI, UPSILON_COMPLETE
 
 FLOW, STALL, PATH = "#2a9d8f", "#d1495b", "#3d405b"
+ACQ_CMAP = matplotlib.colors.LinearSegmentedColormap.from_list("acq", ["#f7f7f7", "#9fd8cf", FLOW, "#1b4f4a"])
 LETTERS = "abcdefghijklmnopqrstuvwxyz"
 
 
@@ -85,6 +86,123 @@ def figure(panels, path):
     print(f"wrote {path.with_suffix('.pdf')}")
 
 
+def median_length(folder):
+    """Session of median length (lower median), ties broken by file name."""
+    files = sorted(Path(folder).glob("*.jsonl"))
+    if not files:
+        return Path(folder) / "missing.jsonl"
+    lengths = {f: len(trajectory.read(f)[1]) for f in files}
+    target = sorted(lengths.values())[(len(files) - 1) // 2]
+    return next(f for f in files if lengths[f] == target)
+
+
+def acquisition_panels(root):
+    """Fixed selection rule for the acquisition-trajectory figure.
+    SAR: child corpus, expert scores, regimes S1 and S2 (the corpus of Fig. 3).
+    MultiWOZ and Map Task: the session of median length.
+    Crafter and MetaWorld: seed 0 of the nominal condition. BOIR: scenario S3, trial 01."""
+    sar = root / "study1_sar_expert" / "trajectories"
+    return [
+        (sar / "child_S1.jsonl", "SAR, systematic inquiry (S1)"),
+        (sar / "child_S2.jsonl", "SAR, repetitive questioning (S2)"),
+        (median_length(root / "study2_multiwoz" / "trajectories"), "MultiWOZ, session {}"),
+        (median_length(root / "study2_maptask" / "trajectories"), "Map Task, dialogue {}"),
+        (root / "study3_crafter" / "trajectories" / "clean_s0.jsonl", "Crafter, clean, seed 0"),
+        (root / "study3_metaworld" / "trajectories" / "C0_s0.jsonl", "MetaWorld, scripted, seed 0"),
+        (root / "study3_boir" / "trajectories" / "S3_01.jsonl", "BOIR, scenario S3, trial 01 (oracle-assisted)"),
+    ]
+
+
+def acquisition_panel(ax_map, ax_gain, header, records, title, show_cbar=False):
+    schema = header["schema"]
+    t = np.array([r["t"] for r in records])
+    U = np.array([[r["upsilon"][d] for r in records] for d in schema])
+    extent = (t[0] - 0.5, t[-1] + 0.5, len(schema) - 0.5, -0.5)
+    im = ax_map.imshow(U, aspect="auto", cmap=ACQ_CMAP, vmin=0, vmax=1, extent=extent, interpolation="nearest")
+    for j, r in enumerate(records):
+        if r["target"] in schema:
+            ax_map.plot(t[j], schema.index(r["target"]), marker="o", ms=2.2, mfc="none", mec="k", mew=0.5)
+    epochs = [r.get("epoch", 0) for r in records]
+    prev = np.zeros(len(schema))
+    gain = []
+    for j in range(len(records)):
+        if j > 0 and epochs[j] != epochs[j - 1]:
+            prev = np.zeros(len(schema))
+            for ax in (ax_map, ax_gain):
+                ax.axvline(t[j] - 0.5, color="w" if ax is ax_map else "0.5", lw=1.2 if ax is ax_map else 0.6)
+        gain.append(float(np.clip(U[:, j] - prev, 0, None).sum()))
+        prev = U[:, j]
+    if "true_goal" in records[0]:
+        for ep in sorted(set(epochs)):
+            idx = [j for j, e in enumerate(epochs) if e == ep]
+            row = schema.index(records[idx[0]]["true_goal"])
+            ax_map.add_patch(plt.Rectangle((t[idx[0]] - 0.5, row - 0.5), len(idx), 1, fill=False, ec=STALL, lw=1.4))
+    succ = [r["t"] for r in records if r.get("engine_success")]
+    if succ:
+        ax_map.axvline(succ[0] - 0.5, color=STALL, lw=0.8, ls="--")
+    labels = [d.replace("_", " ") for d in schema]
+    ax_map.set_yticks(range(len(schema)))
+    ax_map.set_yticklabels(labels, fontsize=4.2 if len(schema) > 12 else 5.5)
+    ax_map.set_title(title, fontsize=6.5, loc="left")
+    ax_map.tick_params(axis="x", labelbottom=False, labelsize=6, length=2)
+    ax_map.tick_params(axis="y", length=0)
+    ax_gain.bar(t, gain, width=0.8, color=PATH)
+    ax_gain.set_xlim(extent[0], extent[1])
+    ax_gain.set_ylim(0, max(1.0, max(gain) * 1.05))
+    ax_gain.set_yticks([0, 1])
+    ax_gain.tick_params(labelsize=6, length=2)
+    ax_gain.set_xlabel("exchange $t$", fontsize=6, labelpad=1)
+    ax_gain.set_ylabel(r"$\Sigma_i\Delta\upsilon_i$", fontsize=6, labelpad=1)
+    from matplotlib.ticker import MaxNLocator
+    ax_gain.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=6))
+    ax_map.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=6))
+    for s in ("top", "right"):
+        ax_gain.spines[s].set_visible(False)
+    return im
+
+
+def acquisition_figure(root, path):
+    panels = acquisition_panels(root)
+    missing = [str(f) for f, _ in panels if not Path(f).exists()]
+    if missing:
+        print(f"skipped {path.name}: missing {missing[0]}")
+        return
+    from matplotlib.gridspec import GridSpec
+    fig = plt.figure(figsize=(7.2, 5.9))
+    outer = GridSpec(3, 3, figure=fig, height_ratios=[1, 1.45, 0.95], hspace=0.62, wspace=0.62,
+                     left=0.1, right=0.985, top=0.965, bottom=0.07)
+    slots = [outer[0, 0], outer[0, 1], outer[0, 2], outer[1, 0], outer[1, 1], outer[1, 2], outer[2, 0]]
+    selection = {}
+    for i, ((f, title), slot) in enumerate(zip(panels, slots)):
+        header, records = trajectory.read(f)
+        title = title.format(Path(f).stem)
+        selection[LETTERS[i]] = {"file": str(Path(f).relative_to(root)), "title": title, "exchanges": len(records)}
+        inner = slot.subgridspec(2, 1, height_ratios=[4, 1], hspace=0.08)
+        ax_map, ax_gain = fig.add_subplot(inner[0]), fig.add_subplot(inner[1])
+        im = acquisition_panel(ax_map, ax_gain, header, records, title)
+        ax_map.text(-0.02, 1.06, LETTERS[i], transform=ax_map.transAxes, fontsize=9, fontweight="bold", ha="right")
+    key = outer[2, 1:].subgridspec(2, 2, height_ratios=[3, 1], width_ratios=[1, 1], hspace=0.9, wspace=0.3)
+    ax_key = fig.add_subplot(key[0, :])
+    ax_key.axis("off")
+    handles = [Line2D([], [], marker="o", ls="", ms=4, mfc="none", mec="k", mew=0.6, label=r"attributed requirement $i_t$"),
+               Line2D([], [], color=STALL, lw=1.0, label="true hypothesis of the epoch (g)"),
+               Line2D([], [], color="0.5", lw=1.2, label="goal change, state reset (g)"),
+               Line2D([], [], color=STALL, lw=0.8, ls="--", label="simulator success (f)"),
+               plt.Rectangle((0, 0), 1, 1, color=PATH, label=r"aggregate gain $\Sigma_i\Delta\upsilon_i(t)$")]
+    ax_key.legend(handles=handles, loc="center left", fontsize=6, frameon=False, ncol=2, columnspacing=1.2)
+    cax = fig.add_subplot(key[1, 0])
+    cb = fig.colorbar(im, cax=cax, orientation="horizontal")
+    cb.set_ticks([0, 0.2, 0.4, 0.6, UPSILON_COMPLETE, 1.0])
+    cb.ax.axvline(UPSILON_COMPLETE, color="k", lw=0.8, ls="--")
+    cb.ax.tick_params(labelsize=6, length=2)
+    cb.set_label(r"attained resolution $\upsilon_i(t)$, binding-specific", fontsize=6.5, labelpad=2)
+    for suffix in (".png", ".pdf"):
+        fig.savefig(path.with_suffix(suffix), dpi=300)
+    plt.close(fig)
+    path.with_suffix(".json").write_text(json.dumps(selection, indent=1))
+    print(f"wrote {path.with_suffix('.pdf')}")
+
+
 def extremes(root, study, label):
     path = root / study / "summary.json"
     if not path.exists():
@@ -111,6 +229,10 @@ def supplementary(root, out, rl_seed):
     figure([(cr / "clean_s0.jsonl", "Crafter, clean (seed 0)"), (cr / "injected_s0.jsonl", "Crafter, injected no-op loops (seed 0)")],
            out / "supp_crafter.png")
     mw = root / "study3_metaworld" / "trajectories"
+    random_run = next(mw.glob("random_s*.jsonl"), mw / "random_s0.jsonl")
+    clean_run = mw / f"C0_{random_run.stem.split('_')[1]}.jsonl"
+    figure([(random_run, "MetaWorld, uniform-random policy"), (clean_run, "MetaWorld, scripted policy")],
+           out / "supp_metaworld_policies.png")
     figure([(mw / "I1_s0.jsonl", "MetaWorld, pre-grasp orbiting (I1, seed 0)"),
             (mw / "I2_s0.jsonl", "MetaWorld, post-goal holding (I2, seed 0)")], out / "supp_metaworld.png")
     bo = root / "study3_boir" / "trajectories"
@@ -138,10 +260,7 @@ def main():
     sar = root / "study1_sar_expert" / "trajectories"
     figure([(sar / f"child_{r}.jsonl", f"SAR child, regime {r}") for r in ("S1", "S2", "S3")], out / "fig3_sar.png")
 
-    mw = root / "study3_metaworld" / "trajectories"
-    random_run = next(mw.glob("random_s*.jsonl"), mw / "random_s0.jsonl")
-    clean_run = mw / f"C0_{random_run.stem.split('_')[1]}.jsonl"
-    figure([(random_run, "MetaWorld, uniform-random policy"), (clean_run, "MetaWorld, scripted policy")], out / "fig4_metaworld.png")
+    acquisition_figure(root, out / "fig_acquisition.png")
 
     rl = root / "study4" / "trajectories"
     runs = [rl / f"{v}_condB_seed{args.rl_seed}_child.jsonl" for v in ("Baseline", "Full-AST")]
