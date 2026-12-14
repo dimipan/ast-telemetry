@@ -16,6 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 
@@ -27,6 +28,9 @@ plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["FreeSans"
                      "xtick.major.width": 0.6, "ytick.major.width": 0.6, "pdf.fonttype": 42})
 CMAP = plt.get_cmap("Blues")
 INK, GREY, ACCENT = "#222222", "#8c8c8c", "#d55e00"
+LOOP_FILL = "#f6d2bc"
+SCORER_STYLE = {"expert": dict(color="#222222", lw=1.3, ls="-"),
+                "ensemble": dict(color="#0072b2", lw=1.3, ls=(0, (3.5, 1.5)))}
 OKABE = {"pe": "#0072b2", "residual": "#009e73", "yield": "#e69f00", "uniform": "#7f7f7f", "recency": "#cc79a7"}
 
 ACQUISITION = """Selection rule, fixed before drawing: SAR child corpus with expert scores, regimes S1 and S2;
@@ -88,7 +92,7 @@ def colourbar(fig, im, rect):
     cb.set_ticks([0, 0.2, 0.4, 0.6, UPSILON_COMPLETE, 1.0])
     cb.ax.axvline(UPSILON_COMPLETE, color=ACCENT, lw=0.9)
     cb.ax.tick_params(labelsize=6, length=2)
-    cb.set_label(r"attained resolution $\upsilon_i(t)$, binding-specific scale", fontsize=6.5, labelpad=2)
+    cb.set_label(r"attained resolution $\upsilon_i(t)$, binding-specific scale; orange mark: completion threshold 0.80", fontsize=6, labelpad=2)
 
 
 def save(fig, path, meta):
@@ -137,21 +141,24 @@ def acquisition(root, path):
                 else:
                     spans.append([x, x])
             for a, b in spans:
-                axg.axvspan(a - 0.5, b + 0.5, color=ACCENT, alpha=0.15, lw=0)
-                ax.add_patch(plt.Rectangle((a - 0.5, -0.5), b - a + 1, len(schema), fill=False, ec=ACCENT, lw=0.9, ls="--"))
+                axg.axvspan(a - 0.5, b + 0.5, fc=LOOP_FILL, ec="none", zorder=0)
+                for axx in (ax, axg):
+                    for edge in (a - 0.5, b + 0.5):
+                        axx.axvline(edge, color=ACCENT, lw=1.0, ls=(0, (3, 1.5)))
             meta["minigrid_loop_spans"] = spans
         if key == "mw":
             succ = [r["t"] for r in records if r.get("engine_success")]
             if succ:
                 for axx in (ax, axg):
-                    axx.axvline(succ[0] - 0.5, color=ACCENT, lw=0.9)
+                    axx.axvline(succ[0] - 0.5, color=ACCENT, lw=1.2)
         gainbar(axg, t, gain, (t[0] - 0.5, t[-1] + 0.5))
         title = titles[key].format(Path(f).stem)
         label(ax, letters[key], title)
         meta["panels"][key] = {"file": str(Path(f).relative_to(root)), "exchanges": len(records), "title": title}
     handles = [Line2D([], [], marker="o", ls="", ms=4, mfc="none", mec=ACCENT, mew=0.8, label="questioned category (a)"),
-               plt.Rectangle((0, 0), 1, 1, fc="none", ec=ACCENT, ls="--", label="injected loop, labelled exchanges (c)"),
-               Line2D([], [], color=ACCENT, lw=0.9, label="simulator success (d)")]
+               Patch(fc=LOOP_FILL, ec=ACCENT, lw=1.0, ls=(0, (3, 1.5)), label="labelled loop exchanges (c)"),
+               Line2D([], [], color=ACCENT, lw=1.2, label="first simulator success (d)"),
+               Patch(fc=INK, ec="none", label=r"aggregate gain $\Sigma_i\Delta\upsilon_i(t)$, binding-specific")]
     fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.53, 0.0), ncol=1, frameon=False, fontsize=6.5)
     colourbar(fig, im, [0.11, 0.065, 0.38, 0.018])
     save(fig, path, meta)
@@ -187,26 +194,33 @@ def semantic(root, path):
                 ax.set_xlabel("exchange $t$", labelpad=1)
             name = "expert scores" if scorer == "expert" else "language-model ensemble"
             label(ax, "abcdef"[row * 3 + col], f"{regime}, {name}")
-        axm = fig.add_subplot(gs[row, 2])
-        for scorer, ls in (("expert", "-"), ("ensemble", "--")):
-            header, records = runs[scorer]
-            schema, t, U, _ = matrix(header, records)
-            axm.step(t, U.mean(0), where="mid", color=INK, ls=ls, lw=1.1, label=scorer)
-            axm.step(t, (U >= UPSILON_COMPLETE).mean(0), where="mid", color=OKABE["pe"], ls=ls, lw=1.1)
-        axm.set_ylim(0, 1.02)
-        axm.set_xlim(t[0] - 0.5, t[-1] + 0.5)
-        axm.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
-        for s in ("top", "right"):
-            axm.spines[s].set_visible(False)
-        if row == 1:
-            axm.set_xlabel("exchange $t$", labelpad=1)
-        label(axm, "abcdef"[row * 3 + 2], f"{regime}, both resolution maps")
-    handles = [Line2D([], [], color=INK, lw=1.1, label=r"mean $\upsilon_i(t)$"),
-               Line2D([], [], color=OKABE["pe"], lw=1.1, label=r"share with $\upsilon_i\geq\upsilon_{\mathrm{complete}}$"),
-               Line2D([], [], color=GREY, lw=1.1, ls="-", label="expert"),
-               Line2D([], [], color=GREY, lw=1.1, ls="--", label="ensemble"),
-               Line2D([], [], marker="o", ls="", ms=4, mfc="none", mec=ACCENT, mew=0.8, label="questioned category")]
-    fig.legend(handles=handles, loc="lower right", bbox_to_anchor=(0.99, 0.0), ncol=3, frameon=False, fontsize=6.5)
+        inner = gs[row, 2].subgridspec(2, 1, hspace=0.35)
+        summaries = [(r"mean $\bar{\upsilon}(t)$", lambda U: U.mean(0)),
+                     (r"share $\upsilon_i\geq0.80$", lambda U: (U >= UPSILON_COMPLETE).mean(0))]
+        for k, (ylab, fn) in enumerate(summaries):
+            axm = fig.add_subplot(inner[k])
+            for scorer in ("expert", "ensemble"):
+                header, records = runs[scorer]
+                schema, t, U, _ = matrix(header, records)
+                axm.step(t, fn(U), where="mid", **SCORER_STYLE[scorer])
+                meta["panels"][f"{regime}/{scorer}/{'mean' if k == 0 else 'share_complete'}"] = [round(float(v), 4) for v in fn(U)]
+            axm.set_ylim(-0.03, 1.05)
+            axm.set_yticks([0, 0.5, 1])
+            axm.set_xlim(t[0] - 0.5, t[-1] + 0.5)
+            axm.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
+            axm.tick_params(labelsize=6, length=2, labelbottom=(k == 1))
+            axm.set_ylabel(ylab, fontsize=6, labelpad=1)
+            axm.grid(axis="y", color="0.9", lw=0.5)
+            for s in ("top", "right"):
+                axm.spines[s].set_visible(False)
+            if k == 0:
+                label(axm, "abcdef"[row * 3 + 2], f"{regime}, summary under both maps")
+            if row == 1 and k == 1:
+                axm.set_xlabel("exchange $t$", labelpad=1)
+    handles = [Line2D([], [], **SCORER_STYLE["expert"], label="expert scores (c, f)"),
+               Line2D([], [], **SCORER_STYLE["ensemble"], label="language-model ensemble (c, f)"),
+               Line2D([], [], marker="o", ls="", ms=4, mfc="none", mec=ACCENT, mew=0.8, label="questioned category (heat maps)")]
+    fig.legend(handles=handles, loc="lower left", bbox_to_anchor=(0.5, 0.0), ncol=1, frameon=False, fontsize=6.5)
     colourbar(fig, im, [0.1, 0.075, 0.3, 0.018])
     save(fig, path, meta)
 
@@ -245,8 +259,9 @@ def measurement(root, ref, path):
         meta["progress"][name.replace("\n", " ")] = vals
         ax.plot([min(vals.values()), max(vals.values())], [y, y], color="0.85", lw=0.8, zorder=0)
         for key, lab, m in marks:
-            ax.scatter(vals[key], y, marker=m, s=70 if m == "|" else 24, color=OKABE[key], zorder=2,
-                       label=lab if y == 0 else None, linewidths=1.5 if m == "|" else 0)
+            dy = {"pe": -0.2, "residual": 0.0, "yield": 0.2, "uniform": 0.0}[key]
+            ax.scatter(vals[key], y + dy, marker=m, s=110 if m == "|" else 26, color=OKABE[key], zorder=2,
+                       label=lab if y == 0 else None, linewidths=1.6 if m == "|" else 0)
     ax.set_yticks(range(len(rows)))
     ax.set_yticklabels([r[0] for r in rows], fontsize=6)
     ax.set_ylim(len(rows) - 0.5, -0.5)
@@ -265,10 +280,11 @@ def measurement(root, ref, path):
         axf = fig.add_axes(rects[i])
         for y, (lab, uses, get) in enumerate(readouts):
             colour = OKABE["pe"] if uses else OKABE["yield"]
-            for cond, key in conds:
+            for c_, (cond, key) in enumerate(conds):
                 val = get(cond, key)
+                dy = (c_ - (len(conds) - 1) / 2) * 0.24
                 meta["friction"].setdefault(lab, {})[f"{cond} {key}"] = val
-                axf.scatter(val, y, marker=shapes[cond], s=24, facecolor=colour if "MiniGrid" in cond else "white",
+                axf.scatter(val, y + dy, marker=shapes[cond], s=24, facecolor=colour if "MiniGrid" in cond else "white",
                             edgecolor=colour, linewidths=0.9, zorder=2)
         axf.set_yticks(range(len(readouts)))
         axf.set_yticklabels([r[0] for r in readouts] if i == 0 else [], fontsize=6)
@@ -282,10 +298,14 @@ def measurement(root, ref, path):
         axf.text(-0.04 if i else -1.15, 1.2, letter, transform=axf.transAxes, fontsize=9, fontweight="bold")
         for s_ in ("top", "right"):
             axf.spines[s_].set_visible(False)
-        handles = [Line2D([], [], marker=shapes[c], ls="", ms=4, mfc=GREY if "MiniGrid" in c else "white", mec=GREY, label=c)
+        handles = [Line2D([], [], marker=shapes[c], ls="", ms=4, mfc=INK if "MiniGrid" in c else "white", mec=INK, label=c)
                    for c, _ in conds]
         axf.legend(handles=handles, loc="upper left", bbox_to_anchor=(-0.05, -0.13), ncol=1, fontsize=5.5,
                    frameon=False, handletextpad=0.1, labelspacing=0.2)
+    key = [Patch(fc=OKABE["pe"], ec="none", label="discounts resolved requirements"),
+           Patch(fc=OKABE["yield"], ec="none", label="does not discount them")]
+    fig.legend(handles=key, loc="lower left", bbox_to_anchor=(0.43, 0.0), ncol=1, fontsize=5.8, frameon=False,
+               title="label and marker colour (b, c)", title_fontsize=5.8, handlelength=1.0, handletextpad=0.4)
     save(fig, path, meta)
 
 
