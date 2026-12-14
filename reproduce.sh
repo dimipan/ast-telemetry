@@ -7,6 +7,7 @@
 #   ./reproduce.sh rl-eval    Study 4: evaluate the 300 saved policies in checkpoints/study4 (Table 1, Fig. 5)
 #   ./reproduce.sh revision   simpler detectors, resolution state, saturation and no-gain stopping rule
 #                             (Appendix E.1-E.2, F.4 and I.4; docs/protocol.md) (~9 min)
+#   ./reproduce.sh v21        acquisition-structure statistics and progress-channel substitution (needs studies)
 #   JOBS=16 ./reproduce.sh rl-train   Study 4: retrain the 300 policies, then evaluate them (~1-2 h on 16 cores)
 # Every target ends with the figures and a comparison of all results with reference/.
 set -euo pipefail
@@ -33,6 +34,10 @@ revision() {
     python experiments/revision_saturation.py
     python experiments/revision_termination.py
 }
+v21() {
+    python experiments/v21_structure.py --outputs "$AST_OUTPUT"
+    PYTHONPATH="$PYTHONPATH:$PWD/experiments" python experiments/v21_progress.py --outputs "$AST_OUTPUT"
+}
 rl_train() {
     python experiments/study4_train.py --jobs "$JOBS"
     python experiments/study4_evaluate.py "$AST_OUTPUT/study4_checkpoints"
@@ -44,6 +49,7 @@ case "${1:-all}" in
     rl-eval) rl_eval ;;
     revision) revision ;;
     rl-train) rl_train ;;
+    v21) v21 ;;
     figures) ;;
     all) studies; components; rl_eval; revision ;;
     *) echo "usage: $0 [all|studies|components|rl-eval|revision|rl-train|figures]"; exit 1 ;;
