@@ -1,0 +1,294 @@
+{
+ "multiwoz": {
+  "k=1": {
+   "pe": 0.38363095238095235,
+   "yield": 0.026785714285714284,
+   "residual": 0.39255952380952375,
+   "pe_first_max": 0.5178571428571429,
+   "recency": 0.0,
+   "n": 56
+  }
+ },
+ "maptask": {
+  "k=5": {
+   "pe": 0.21836828761002083,
+   "yield": 0.20369433872854642,
+   "residual": 0.2634886145148403,
+   "pe_first_max": 0.33751425313568983,
+   "recency": 0.2896237172177879,
+   "n": 877
+  }
+ },
+ "minigrid": {
+  "I1": {
+   "k=1": {
+    "pe": 0.25240722774678637,
+    "yield": 0.33317770232031696,
+    "residual": 0.03611650092974371,
+    "pe_first_max": 0.2529711375212224,
+    "recency": 0.6027164685908319,
+    "uniform_expected": 0.14374646293152388,
+    "n": 589
+   },
+   "k=3": {
+    "pe": 0.3280591804029304,
+    "yield": 0.4153044871794871,
+    "residual": 0.06789148351648353,
+    "pe_first_max": 0.32572115384615385,
+    "recency": 0.6237980769230769,
+    "uniform_expected": 0.18830128205128455,
+    "n": 832
+   },
+   "k=5": {
+    "pe": 0.37787203958996124,
+    "yield": 0.45487804878048765,
+    "residual": 0.09025147704893213,
+    "pe_first_max": 0.37327677624602335,
+    "recency": 0.6511134676564156,
+    "uniform_expected": 0.21833392246966285,
+    "n": 943
+   }
+  }
+ },
+ "crafter": {
+  "clean": {
+   "k=1": {
+    "pe": 0.12387870371691403,
+    "yield": 0.023896103896103884,
+    "residual": 0.09063639429913262,
+    "pe_first_max": 0.22580645161290322,
+    "recency": 0.07741935483870968,
+    "uniform_expected": 0.09325513196480929,
+    "n": 155
+   },
+   "k=3": {
+    "pe": 0.22451776319181205,
+    "yield": 0.053597322922476265,
+    "residual": 0.135871509421102,
+    "pe_first_max": 0.3803680981595092,
+    "recency": 0.17791411042944785,
+    "uniform_expected": 0.1408254322364754,
+    "n": 163
+   },
+   "k=5": {
+    "pe": 0.30861583784021457,
+    "yield": 0.08540290119237487,
+    "residual": 0.18796557759406046,
+    "pe_first_max": 0.543859649122807,
+    "recency": 0.22807017543859648,
+    "uniform_expected": 0.19537480063795856,
+    "n": 57
+   }
+  },
+  "injected": {
+   "k=1": {
+    "pe": 0.07317190033908294,
+    "yield": 0.030112044817927175,
+    "residual": 0.07699269324485583,
+    "pe_first_max": 0.1323529411764706,
+    "recency": 0.11764705882352941,
+    "uniform_expected": 0.07553475935828884,
+    "n": 68
+   },
+   "k=3": {
+    "pe": 0.07901174955737962,
+    "yield": 0.04150283966797726,
+    "residual": 0.0824087085487517,
+    "pe_first_max": 0.11926605504587157,
+    "recency": 0.14678899082568808,
+    "uniform_expected": 0.08131776480400339,
+    "n": 109
+   },
+   "k=5": {
+    "pe": 0.09100608664518439,
+    "yield": 0.04823747680890537,
+    "residual": 0.08615809960347774,
+    "pe_first_max": 0.1,
+    "recency": 0.08571428571428572,
+    "uniform_expected": 0.08896103896103902,
+    "n": 70
+   }
+  }
+ },
+ "metaworld": {
+  "clean": {
+   "k=1": {
+    "pe": 0.859375,
+    "yield": 0.12152777777777778,
+    "residual": 0.5885416666666666,
+    "pe_first_max": 0.90625,
+    "recency": 0.53125,
+    "uniform_expected": 0.2552083333333333,
+    "n": 96
+   },
+   "k=3": {
+    "pe": 0.9028571428571428,
+    "yield": 0.07714285714285715,
+    "residual": 0.7142857142857143,
+    "pe_first_max": 0.9771428571428571,
+    "recency": 0.36,
+    "uniform_expected": 0.2785714285714286,
+    "n": 175
+   },
+   "k=5": {
+    "pe": 0.9353233830845771,
+    "yield": 0.07379767827529021,
+    "residual": 0.835820895522388,
+    "pe_first_max": 0.9850746268656716,
+    "recency": 0.3333333333333333,
+    "uniform_expected": 0.30223880597014924,
+    "n": 201
+   }
+  },
+  "I1": {
+   "k=1": {
+    "pe": 0.5208333333333333,
+    "yield": 0.2123015873015873,
+    "residual": 0.4107142857142858,
+    "pe_first_max": 0.6428571428571429,
+    "recency": 0.6845238095238095,
+    "uniform_expected": 0.29910714285714285,
+    "n": 168
+   },
+   "k=3": {
+    "pe": 0.649305555555556,
+    "yield": 0.21296296296296316,
+    "residual": 0.5613425925925928,
+    "pe_first_max": 0.8194444444444444,
+    "recency": 0.5729166666666666,
+    "uniform_expected": 0.3446180555555556,
+    "n": 288
+   },
+   "k=5": {
+    "pe": 0.7071563088512246,
+    "yield": 0.24435028248587543,
+    "residual": 0.6669020715630883,
+    "pe_first_max": 0.8926553672316384,
+    "recency": 0.5932203389830508,
+    "uniform_expected": 0.3997175141242938,
+    "n": 354
+   }
+  }
+ },
+ "pe_ties": {
+  "multiwoz": {
+   "events": 56,
+   "tied": 53,
+   "tied_first_hit": 26.0,
+   "tied_expected_hit": 18.483333333333334,
+   "tie_size": 154
+  },
+  "maptask": {
+   "events": 877,
+   "tied": 307,
+   "tied_first_hit": 163.0,
+   "tied_expected_hit": 58.50898823398827,
+   "tie_size": 1707
+  },
+  "minigrid/I1/k=1": {
+   "events": 589,
+   "tied": 22,
+   "tied_first_hit": 2.0,
+   "tied_expected_hit": 1.6678571428571427,
+   "tie_size": 125
+  },
+  "minigrid/I1/k=3": {
+   "events": 832,
+   "tied": 33,
+   "tied_first_hit": 2.0,
+   "tied_expected_hit": 3.945238095238095,
+   "tie_size": 195
+  },
+  "minigrid/I1/k=5": {
+   "events": 943,
+   "tied": 40,
+   "tied_first_hit": 2.0,
+   "tied_expected_hit": 6.333333333333335,
+   "tie_size": 238
+  },
+  "crafter/clean/k=1": {
+   "events": 155,
+   "tied": 148,
+   "tied_first_hit": 34.0,
+   "tied_expected_hit": 18.20119907612167,
+   "tie_size": 1805
+  },
+  "crafter/clean/k=3": {
+   "events": 163,
+   "tied": 160,
+   "tied_first_hit": 59.0,
+   "tied_expected_hit": 33.59639540026537,
+   "tie_size": 1898
+  },
+  "crafter/clean/k=5": {
+   "events": 57,
+   "tied": 56,
+   "tied_first_hit": 30.0,
+   "tied_expected_hit": 16.59110275689223,
+   "tie_size": 642
+  },
+  "crafter/injected/k=1": {
+   "events": 68,
+   "tied": 66,
+   "tied_first_hit": 9.0,
+   "tied_expected_hit": 4.97568922305764,
+   "tie_size": 988
+  },
+  "crafter/injected/k=3": {
+   "events": 109,
+   "tied": 105,
+   "tied_first_hit": 13.0,
+   "tied_expected_hit": 8.61228070175438,
+   "tie_size": 1556
+  },
+  "crafter/injected/k=5": {
+   "events": 70,
+   "tied": 66,
+   "tied_first_hit": 7.0,
+   "tied_expected_hit": 6.370426065162907,
+   "tie_size": 951
+  },
+  "metaworld/clean/k=1": {
+   "events": 96,
+   "tied": 9,
+   "tied_first_hit": 9.0,
+   "tied_expected_hit": 4.5,
+   "tie_size": 18
+  },
+  "metaworld/clean/k=3": {
+   "events": 175,
+   "tied": 27,
+   "tied_first_hit": 27.0,
+   "tied_expected_hit": 14.0,
+   "tie_size": 54
+  },
+  "metaworld/clean/k=5": {
+   "events": 201,
+   "tied": 27,
+   "tied_first_hit": 27.0,
+   "tied_expected_hit": 17.0,
+   "tie_size": 54
+  },
+  "metaworld/I1/k=1": {
+   "events": 168,
+   "tied": 78,
+   "tied_first_hit": 35.0,
+   "tied_expected_hit": 14.500000000000002,
+   "tie_size": 209
+  },
+  "metaworld/I1/k=3": {
+   "events": 288,
+   "tied": 136,
+   "tied_first_hit": 94.0,
+   "tied_expected_hit": 45.00000000000002,
+   "tie_size": 365
+  },
+  "metaworld/I1/k=5": {
+   "events": 354,
+   "tied": 176,
+   "tied_first_hit": 143.0,
+   "tied_expected_hit": 77.33333333333331,
+   "tie_size": 485
+  }
+ }
+}

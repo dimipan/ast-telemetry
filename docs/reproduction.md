@@ -1,6 +1,52 @@
 # Reproduction record
 
-## What reproduces what
+## Release v2.1: the formulation paper
+
+Release v2.1 reproduces *Task-Referenced Representation and Measurement of Information Acquisition*. It adds analyses
+and figures that read the v2.0 outputs. The monitor, bindings, thresholds, data and every v2.0 result are unchanged.
+The analysis protocol, fixed before computation, is [protocol_v21.md](protocol_v21.md).
+
+```
+./reproduce.sh studies    # v2.0 Studies 1-3, the trajectories every v2.1 analysis reads
+./reproduce.sh v21        # v2.1 analyses and Figs. 1-5 (~4 min on one core)
+```
+
+| Paper item | Script | Output |
+|---|---|---|
+| Figs. 1 and 2, schematics (no data) | `schematics_v21.py` | `figures_v21/fig_concept.*`, `fig_architecture.*` |
+| Fig. 3, acquisition structures | `figures_v21.py` | `figures_v21/fig_acquisition.*`; selection rule and files in `fig_acquisition.json` |
+| Fig. 4, semantic substitution | `figures_v21.py` | `figures_v21/fig_semantic.*` |
+| Fig. 5, measurement substitution | `figures_v21.py` | `figures_v21/fig_measurement.*`; plotted values in `fig_measurement.json` |
+| Table 1; Appendix C, structure statistics A1-A8, gain tolerance 0.01, both SAR scorers | `v21_structure.py` | `v21/structure.json` |
+| Appendix E.1, progress readouts with expected tie credit, analytical uniform baseline, first-maximum values | `v21_progress.py` | `v21/progress.json` |
+| Appendix E.2-E.7, friction readouts | v2.0 `component_analysis.py`, `revision_detectors.py` | `component_analysis/`, `revision/detectors.json` |
+| Appendix C.4, F and G | v2.0 studies 1-4 | as in the v2.0 table below |
+
+**Checks.**
+- `v21_progress.py` re-runs each study with a read-only copy of the monitor's counters after every update. Before
+  any score is computed, it requires the re-run trajectories (υ, PE, SI, target) to equal the v2.0 trajectories.
+  Otherwise it stops.
+- `check.py` compares `v21/structure.json` and `v21/progress.json` with `reference/v21/`.
+- With the first-maximum rule, the progress accuracies equal the v2.0 published values.
+- Fig. 5 plots values read from `v21/progress.json`, `reference/revision/detectors.json` and
+  `reference/component_analysis.json`. It recomputes nothing.
+
+**Release check (v2.1).** A fresh `./reproduce.sh v21` on the outputs of `./reproduce.sh studies`, with the
+environment of `requirements.txt`, took 3.5 min:
+- Both v2.1 outputs match `reference/v21/` exactly (maximum difference 0).
+- The figure data files and the rendered figures are identical to those in the paper.
+
+**Evaluation correction.** The v2.0 progress evaluation credited the first maximum in schema order when scores
+tied, and it used a sampled uniform baseline for the simulated substrates. v2.1 reports expected credit over tied
+maxima and an analytical uniform baseline on the same events, beside the first-maximum values. The v2.0 outputs
+and their reference files are kept unchanged.
+
+`figures/` holds the figures of the v2.0 paper, written by `figures.py`. `figures_v21/` holds the figures of the
+formulation paper.
+
+## Release v2.0
+
+### What reproduces what
 
 `./reproduce.sh` writes every output to `$AST_OUTPUT` (default `outputs/`). It then compares each output with
 `reference/` (`experiments/check.py`).
@@ -30,7 +76,7 @@ Figs. 1 and 2, Extended Data Table 1, Table A.1 and Appendices G–I are descrip
 `asttel/bindings/` and the monitor is in `asttel/monitor.py`. The protocol of Appendices E.1–E.2, F.4 and I.4 is
 in [protocol.md](protocol.md).
 
-## Release check (v2.0)
+### Release check (v2.0)
 
 The run used a fresh Python 3.12 environment with the versions in `requirements.txt`. It ran on CPU only, with
 single-thread BLAS.
@@ -44,7 +90,7 @@ single-thread BLAS.
   monitor's state. They assert at every exchange that the full readout equals the unpatched
   `Monitor.friction`, called separately.
 
-## Retraining Study 4
+### Retraining Study 4
 
 PPO training is seeded and single-threaded, so it is deterministic on a given machine. It is not
 bit-identical across processors. The 300 policies behind Table 1 are therefore shipped in
@@ -64,7 +110,7 @@ lies inside the retrained bootstrap interval:
 The largest change is the AST-Obs stall burden under Condition A: 0.00 published against 0.87 [0.00, 2.60]
 retrained.
 
-## Departures from the protocol and implementation notes
+### Departures from the protocol and implementation notes
 
 - **Secondary operating point.** The protocol requires the comparator's nominal alarm rate to equal AST's.
   Integer counter scores tie, so the implemented rule takes the smallest threshold whose in-sample rate does
@@ -88,7 +134,7 @@ retrained.
   - the paired completion outcome of each policy under its own termination condition and under the no-gain
     rule (Table F.1).
 
-## Gain-gate exposure counts not reported
+### Gain-gate exposure counts not reported
 
 An earlier version of the paper reported increases of 10.8 to 44.9 percentage points in alarm rate after
 removing the gain gate, "in all seven eligible cells", with a Crafter count of 69 qualifying exchanges. The

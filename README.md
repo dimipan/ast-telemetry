@@ -1,12 +1,16 @@
 # Acquisition-State Telemetry
 
-Code and data for *Model-Free Runtime Measurement of Task-Relevant Information*.
+Code and data for *Task-Referenced Representation and Measurement of Information Acquisition* (release v2.1).
+Release v2.0 reproduces the earlier version, *Model-Free Runtime Measurement of Task-Relevant Information*,
+and every v2.0 result is unchanged in v2.1.
 
-Acquisition-State Telemetry (AST) measures, at every exchange, how an autonomous system is acquiring the
-information its task requires. A task binding maps each observation to resolution scores over a declared task
-schema and to a unit-norm evidence embedding. A frozen monitor turns this stream into two telemetry channels:
-**progress**, the residual acquisition value of each task coordinate, and **friction**, recurrent evidence that
-yields no gain while the task remains unresolved. One monitor configuration is applied, unchanged, to dialogue,
+Acquisition-State Telemetry (AST) represents how a process acquires the information its task requires, with the
+declared task requirements as the reference. A semantic binding maps each piece of evidence to resolution scores
+over the declared requirements, and, where a measurement needs them, to an evidence representation and an
+attribution. A causal state accumulates the attained resolution of each requirement. Measurement functions read
+two channels from that state: **progress**, a prospective assessment of later acquisition for each requirement,
+and **friction**, activity in relation to persistent non-advancement. The reference implementations are the
+Bayesian progress estimator PE^B and the gain-gated stalling index SI^⊥. One monitor configuration is applied, unchanged, to dialogue,
 grid exploration, capability unlocking, robotic manipulation, Bayesian intent inference and closed-loop
 reinforcement learning.
 
@@ -32,10 +36,14 @@ pytest
 
 ```bash
 ./reproduce.sh                  # every result: Studies 1-3, component analysis, Study 4 from the saved policies,
-                                # simpler detectors, saturation and no-gain stopping rule (~18 min on one core)
+                                # simpler detectors, saturation, no-gain stopping rule and v2.1 (~22 min)
 ./reproduce.sh revision         # only the analyses of Appendices E.1-E.2, F.4 and I.4 (docs/protocol.md, ~9 min)
+./reproduce.sh v21              # v2.1 analyses and Figs. 1-5 of the formulation paper (after studies, ~4 min)
 JOBS=16 ./reproduce.sh rl-train # Study 4 retrained from scratch (~1-2 h on 16 cores)
 ```
+
+[docs/reproduction.md](docs/reproduction.md) maps every figure, table and appendix to its script, and
+[docs/protocol_v21.md](docs/protocol_v21.md) gives the v2.1 analysis protocol.
 
 Every target ends by drawing the figures and comparing every result with `reference/`. The stored sentence
 embeddings and language-model scores in `data/` mean that no language model is needed.

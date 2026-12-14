@@ -58,14 +58,17 @@ def heat(ax, schema, t, U, labels=None, fontsize=6):
     ax.tick_params(axis="y", length=0)
     ax.tick_params(axis="x", labelbottom=False, length=2)
     ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=6))
+    for k in range(1, len(schema)):
+        ax.axhline(k - 0.5, color="white", lw=0.8)
     return im
 
 
 def gainbar(ax, t, gain, xlim):
     ax.bar(t, gain, width=0.8, color=INK, lw=0)
     ax.set_xlim(*xlim)
-    ax.set_ylim(0, max(1.0, gain.max() * 1.05))
-    ax.set_yticks([0, 1])
+    top = max(1, int(np.ceil(gain.max() - 1e-9)))
+    ax.set_ylim(0, top * 1.08)
+    ax.set_yticks([0, top])
     ax.set_ylabel(r"$\Sigma_i\Delta\upsilon_i$", labelpad=1)
     ax.set_xlabel("exchange $t$", labelpad=1)
     ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=6))
@@ -102,7 +105,7 @@ def acquisition(root, path):
              "mwoz": median_length(root / "study2_multiwoz" / "trajectories"),
              "grid": root / "study3_minigrid" / "trajectories" / "I1_s0.jsonl",
              "mw": root / "study3_metaworld" / "trajectories" / "C0_s0.jsonl"}
-    fig = plt.figure(figsize=(6.3, 4.4))
+    fig = plt.figure(figsize=(6.3, 4.3))
     top = GridSpec(1, 3, figure=fig, width_ratios=[1, 1, 0.62], wspace=0.42, left=0.11, right=0.99, top=0.95, bottom=0.6)
     bot = GridSpec(1, 2, figure=fig, width_ratios=[1.5, 1], wspace=0.3, left=0.11, right=0.99, top=0.47, bottom=0.17)
     meta = {"rule": ACQUISITION, "panels": {}}
@@ -218,21 +221,21 @@ def measurement(root, ref, path):
     rows = [("MultiWOZ, slot filled\nat next exchange", P["multiwoz"]["k=1"], mw["uniform"]),
             ("Map Task, landmark\nmentioned within 5", P["maptask"]["k=5"], mt["uniform"]),
             ("MiniGrid I1, gain\nwithin 5", P["minigrid"]["I1"]["k=5"], None),
-            ("Crafter, gain\nwithin 5", P["crafter"]["clean"]["k=5"], None),
-            ("MetaWorld, gain\nwithin 5", P["metaworld"]["clean"]["k=5"], None)]
+            ("Crafter clean, gain\nwithin 5", P["crafter"]["clean"]["k=5"], None),
+            ("MetaWorld clean, gain\nwithin 5", P["metaworld"]["clean"]["k=5"], None)]
     D = json.loads((ref / "revision" / "detectors.json").read_text())["study3"]
     C = json.loads((ref / "component_analysis.json").read_text())
     det = lambda name: (lambda cond, key: D[cond][name]["primary"][key])
     comp = lambda name: (lambda cond, key: C[name][cond][key])
     readouts = [(r"SI$^{\perp}$ (reference)", True, det("AST")),
-                ("nearest-vector recurrence", True, comp("nearest")),
+                ("nearest-vector SI", True, comp("nearest")),
                 ("no-gain counter, local mask", True, det("N_loc")),
                 ("no-gain counter, global mask", True, det("N_glob")),
                 (r"SI$^{\perp}$ without $1-\upsilon_i$", False, comp("no_volume")),
                 ("recurrence only", False, det("R")),
                 ("no-gain counter", False, det("N"))]
     fig = plt.figure(figsize=(6.3, 3.0))
-    ax = fig.add_axes([0.14, 0.22, 0.31, 0.56])
+    ax = fig.add_axes([0.165, 0.22, 0.29, 0.56])
     marks = [("pe", r"PE$^{\mathrm{B}}$ (reference)", "o"), ("residual", r"outstanding $1-\upsilon_i$", "s"),
              ("yield", "empirical yield", "^"), ("uniform", "uniform (analytical)", "|")]
     meta = {"progress": {}, "friction": {}}
@@ -254,8 +257,8 @@ def measurement(root, ref, path):
     ax.text(-0.42, 1.2, "a", transform=ax.transAxes, fontsize=9, fontweight="bold")
     for s_ in ("top", "right"):
         ax.spines[s_].set_visible(False)
-    panels = [("b", "loops before completion\n(ROC-AUC)", [("MiniGrid I1", "auc"), ("Crafter injected", "auc"), ("MetaWorld I1", "auc")], (0.35, 1.02)),
-              ("c", "late or post-success\nloops (alarm rate)", [("MiniGrid I2", "recall"), ("MetaWorld I2", "recall")], (-0.02, 1.02))]
+    panels = [("b", "loops before completion\n(ROC-AUC)", [("MiniGrid I1", "auc"), ("Crafter injected", "auc"), ("MetaWorld I1", "auc")], (0.35, 1.03)),
+              ("c", "late or post-success\nloops (alarm rate)", [("MiniGrid I2", "recall"), ("MetaWorld I2", "recall")], (-0.04, 1.06))]
     shapes = {"MiniGrid I1": "o", "Crafter injected": "s", "MetaWorld I1": "^", "MiniGrid I2": "o", "MetaWorld I2": "^"}
     rects = [[0.655, 0.22, 0.155, 0.56], [0.845, 0.22, 0.135, 0.56]]
     for i, (letter, title, conds, xlim) in enumerate(panels):
@@ -292,7 +295,7 @@ def main():
     p.add_argument("--reference", default="reference")
     args = p.parse_args()
     root = Path(args.outputs)
-    out = root / "figures"
+    out = root / "figures_v21"
     out.mkdir(parents=True, exist_ok=True)
     acquisition(root, out / "fig_acquisition")
     semantic(root, out / "fig_semantic")

@@ -1,13 +1,14 @@
-# AST formulation study: protocol (committed before execution)
+# Release v2.1: analysis protocol
 
-Date: 2026-12-14. Amends `DESIGN.md` according to the adviser's six corrections and the clarification on scope.
+This protocol was fixed before any v2.1 computation was run.
+
 Data: the trajectories and states produced by the v2.0 release (`./reproduce.sh studies`, checked against
-`reference/`). The monitor, bindings, thresholds and data are unchanged. New code lives on branch
-`versionB-acquisition-figure` of `ast-telemetry`, which becomes the v2.1 release after approval.
+`reference/`). The monitor, bindings, thresholds and data are unchanged from v2.0. The v2.1 analyses
+(`experiments/v21_*.py`) and figures (`experiments/figures_v21.py`, `experiments/schematics_v21.py`) only read these outputs.
 
 ## 0. Findings of the implementation inspection (before any computation)
 
-**Attribution.** §2.1 of the paper defines i_t as "the requirement targeted by the preceding action". The bindings implement it in two different ways.
+**Attribution.** The v2.0 paper defined i_t as "the requirement targeted by the preceding action". The bindings implement it in several ways.
 
 | Substrate | Attribution rule in code | Kind |
 |---|---|---|
@@ -21,16 +22,15 @@ Data: the trajectories and states produced by the v2.0 release (`./reproduce.sh 
 | MetaWorld | same rule as Crafter; when every milestone is resolved, the argmax ties at 0 and returns `reach` | **outcome-derived** |
 
 **Consequences.**
-- Under outcome-derived attribution, an attributed exchange is, by construction, mostly one in which the attributed requirement gained. The attempt and success counters therefore do not measure the yield of attempts. This affects the PE yield term, the empirical-yield implementation in C, and statistic A5 below.
+- Under outcome-derived attribution, an attributed exchange is, by construction, mostly one in which the attributed requirement gained. The attributed-exchange and success counters therefore measure the yield of attempts only under action-derived attribution. This affects the PE yield term, the empirical-yield implementation in C, and statistic A5 below.
 - The fixed AnnoMI default places every unscored exchange in the history of `presenting_problem`.
 - No future information is used. Attribution reads only the current exchange's evidence, which the monitor receives in the same step.
 
-**Proposed handling.** This is a disclosure, not a correction.
-- The paper states the attribution rule of each binding as a binding assumption.
-- A5 and the yield-based progress implementation are reported separately for action-derived and outcome-derived substrates.
-- Changing the bindings is out of scope unless the author decides otherwise.
+**Handling.** This is a disclosure, not a correction, and the bindings are unchanged.
+- The attribution rule of each binding is stated as a binding assumption.
+- A5 and the yield-based progress implementation are reported with the attribution kind of each substrate.
 
-**Resolution granularity is set by the binding.** Some structures in Table A are therefore partly encoded by the binding.
+**Resolution granularity is set by the binding.** Some acquisition structures are therefore partly encoded by the binding.
 
 | Substrate | Granularity of s_i |
 |---|---|
@@ -41,7 +41,7 @@ Data: the trajectories and states produced by the v2.0 release (`./reproduce.sh 
 | MiniGrid | fraction of revealed walkable tiles |
 | BOIR | posterior p (true hypothesis) or 1 − p (competitors) |
 
-Table A reports granularity beside the statistics.
+The structure table reports granularity beside the statistics.
 
 **Other observations.**
 - SAR scores are per answer, not cumulative, so the max update is non-trivial. MultiWOZ scores are the cumulative belief state, so the max update is idempotent there.
@@ -64,7 +64,7 @@ Table A reports granularity beside the statistics.
 | A2 | first-update completion | requirement-episodes whose first positive increment brings υ_i to ≥ 0.80 | requirement-episodes that reach ≥ 0.80 |
 | A3 | increments to completion | mean number of positive increments of requirement i up to and including the exchange at which υ_i first reaches ≥ 0.80 | same as A2 |
 | A4 | co-advancement | exchanges at which ≥ 2 requirements have Δυ_i > ε. This is not a measure of sequential order. | exchanges with Σ Δυ > ε |
-| A5 | unsuccessful attributed attempts | attributed exchanges (i_t ∈ M) with Δυ_{i_t}(t) ≤ ε | attributed exchanges; split by attribution kind (§0) |
+| A5 | attributed non-advancement | attributed exchanges (i_t ∈ M) with Δυ_{i_t}(t) ≤ ε | attributed exchanges; split by attribution kind (Section 0) |
 | A6 | plateau runs | maximal runs of consecutive exchanges with Σ Δυ ≤ ε during which some requirement is open at υ(t−1); runs end at episode or epoch boundaries | runs; report median, 90th percentile, maximum, and the fraction of open exchanges inside runs of length ≥ 3 |
 | A7 | post-completion activity | exchanges strictly after the first exchange at which every requirement is ≥ 0.80 | all exchanges of episodes that reach full completion; also report the number of such episodes |
 | A8 | final completion | requirement-episodes with υ_i ≥ 0.80 at the last exchange | requirement-episodes |
@@ -77,7 +77,7 @@ Table A reports granularity beside the statistics.
 - MetaWorld C0, the scripted controller (all qualified seeds).
 - BOIR S1 and S3 (by epoch).
 
-**Investigation B** is the SAR rows of this table under the two scorers, read alongside the existing telemetry comparison (Appendix Table B.1). No new scoring and no LLM inference.
+**Investigation B** is the SAR rows of this table under the two stored scorers, read alongside the existing v2.0 telemetry comparison. No new scoring and no LLM inference.
 
 **Reading.** Descriptive and conditional on each binding. No cross-substrate test.
 
@@ -87,10 +87,10 @@ Table A reports granularity beside the statistics.
 
 | Category | Progress channel | Friction channel |
 |---|---|---|
-| **Interface requirement** (needed to be an implementation) | causal function of A_t, the acquisition state and histories through exchange t; one non-negative score per declared requirement; used as a ranking | causal function of A_t; one scalar per exchange; higher means more activity without acquisition; may be thresholded |
+| **Interface requirement** (needed to be an implementation) | causal function of A_t, the acquisition state through exchange t; one non-negative score per declared requirement; used as a ranking | causal function of A_t; one scalar per exchange; higher means more activity without acquisition; may be thresholded |
 | **Measurement desiderata** (desirable; assessed, not required) | P-D1 a fully resolved requirement does not outrank open ones; P-D2 uses only declared inputs (no environment access) | F-D1 bounded in [0, 1]; F-D2 non-increasing in realised gain with other inputs fixed; F-D3 zero when every requirement is fully resolved; F-D4 non-decreasing over a run of unproductive exchanges; F-D5 zero before any history exists |
-| **Implementation properties** | which desiderata each implementation satisfies, partly satisfies or violates (analytical, §3) | same |
-| **Empirical behaviour** | next-gain events (2.2) | existing loop windows and SAR regimes (2.3) |
+| **Implementation properties** | which desiderata each implementation satisfies, partly satisfies or violates (analytical, Section 3) | same |
+| **Empirical behaviour** | next-gain events (Section 2.2) | existing loop windows and SAR regimes (Section 2.3) |
 
 The desiderata are not taken from PE^B or SI^⊥, and neither reference implementation satisfies all of them.
 
@@ -98,8 +98,8 @@ The desiderata are not taken from PE^B or SI^⊥, and neither reference implemen
 
 **Implementations.**
 - PE^B, the reference.
-- Empirical yield, P_i = (1 + k_i)/(2 + m_i), from the monitor's attempt and success counters.
-- Unresolved volume, P_i = 1 − υ_i.
+- Empirical yield, P_i = (1 + k_i)/(2 + m_i), from the monitor's attributed-exchange and success counters.
+- Outstanding resolution, P_i = 1 − υ_i.
 - Recency, as defined by each study's original evaluation.
 
 **Timing.** A score at prediction exchange t uses the state after the update at t, exactly as the original evaluation does.
@@ -111,7 +111,7 @@ The desiderata are not taken from PE^B or SI^⊥, and neither reference implemen
 
 **Eligibility.** All declared requirements are candidates for every implementation. This matches the original evaluation.
 
-**Ties.** Expected hit = |argmax set ∩ event set| / |argmax set|, with ties at a tolerance of 1e-12. This is applied to all four implementations. The original PE values, which take the first maximum, are recomputed and reported beside the tie-corrected values. The published numbers remain the published numbers.
+**Ties.** Expected hit = |argmax set ∩ event set| / |argmax set|, with ties at a tolerance of 1e-12. This is applied to all four implementations. The original PE values, which take the first maximum, are recomputed and reported beside the tie-corrected values. The v2.0 record is unchanged.
 
 **State reconstruction.**
 - Counters are not stored in the trajectory files. The studies are therefore re-run with a read-only wrapper around `Monitor.step` that copies the counters after each step.
@@ -119,7 +119,7 @@ The desiderata are not taken from PE^B or SI^⊥, and neither reference implemen
 
 **Reporting.**
 - Accuracy by implementation, substrate and horizon, with n.
-- Attribution kind (§0) is shown beside each substrate.
+- Attribution kind (Section 0) is shown beside each substrate.
 - No significance claims and no "best" implementation.
 
 ### 2.3 Friction implementations
@@ -129,12 +129,12 @@ These are re-tabulated from existing outputs (`reference/component_analysis.json
 **Implementations.**
 - SI^⊥, the reference.
 - Nearest-vector SI (Lc).
-- SI without unresolved-volume weighting (Lb).
+- SI without outstanding-resolution weighting (Lb).
 - SI without the gain gate (La).
 - Recurrence only (R).
 - No-gain counter (N), and the counter masked by completion (N_glob, N_loc).
 
-**Reported.** The existing ROC-AUC, alarm rate on labelled exchanges and nominal alarm rate, plus SAR regime separation. These are arranged by implementation and analysed against the properties in §3.
+**Reported.** The existing ROC-AUC, alarm rate on labelled exchanges and nominal alarm rate, plus SAR regime separation. These are arranged by implementation and analysed against the properties in Section 3.
 
 ## 3. Formal properties: statements with assumptions
 
@@ -147,7 +147,7 @@ These are re-tabulated from existing outputs (`reference/component_analysis.json
 
 | Property | Statement | Holds under |
 |---|---|---|
-| T1 causality | z_t is a function of (s, r, i)_{1:t} | H1–H5 |
+| T1 causality | z_t is a function of the bound sequence b_{1:t} = (s, r, i)_{1:t} | H1–H5 |
 | T2 process invariance | two processes producing identical bound sequences (s, r, i)_{1:t} receive identical z_{1:t} | H1–H4 |
 | T3 information bound | if two evidence streams have identical bound sequences, no Ψ can distinguish them; what the binding discards is unrecoverable | H1–H4 |
 | T4 boundedness | υ_i(t) ∈ [0, 1] | s_i ∈ [0, 1] |
@@ -166,9 +166,9 @@ The check is bounded and uses primary sources only.
   - runtime verification over signals;
   - turn-level information and redundancy metrics for dialogue (Gorle et al.);
   - trajectory and failure monitors for LLM agents.
-- Output: a table with the columns "what it establishes", "what it shares", "difference" (rules §2.2).
+- Output: a table with the columns "what it establishes", "what it shares", "difference".
 - If a source can't be accessed, that is stated.
 
 ## 5. Reporting rule
 
-Every result is reported, including results that run against the relationships anticipated in `DESIGN.md` §4C. The relation between acquisition structure and measurement behaviour is described as consistent or inconsistent with the observed structure. It is not claimed as a cause, and it is not claimed to predict behaviour in new domains.
+Every result is reported, including results that run against the relationships anticipated before computation. The relation between acquisition structure and measurement behaviour is described as consistent or inconsistent with the observed structure. It is not claimed as a cause, and it is not claimed to predict behaviour in new domains.

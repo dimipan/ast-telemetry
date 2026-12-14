@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 # Reproduce the paper. Run from the repository root. Outputs go to $AST_OUTPUT (default outputs/).
-#   ./reproduce.sh            every result: studies, component analysis, Study 4 evaluation of the saved policies
-#                             and the revision analyses (~18 min on one core)
+#   ./reproduce.sh            every result: studies, component analysis, Study 4 evaluation of the saved policies,
+#                             the revision analyses and the v2.1 analyses (~22 min on one core)
 #   ./reproduce.sh studies    Studies 1-3 (~6 min on one core)
 #   ./reproduce.sh components component analysis of the friction index, Appendix E (~4 min)
 #   ./reproduce.sh rl-eval    Study 4: evaluate the 300 saved policies in checkpoints/study4 (Table 1, Fig. 5)
 #   ./reproduce.sh revision   simpler detectors, resolution state, saturation and no-gain stopping rule
 #                             (Appendix E.1-E.2, F.4 and I.4; docs/protocol.md) (~9 min)
-#   ./reproduce.sh v21        acquisition-structure statistics and progress-channel substitution (needs studies)
+#   ./reproduce.sh v21        v2.1: acquisition-structure statistics, progress readouts with expected tie credit,
+#                             and Figs. 1-5 of the formulation paper (needs studies) (~4 min)
 #   JOBS=16 ./reproduce.sh rl-train   Study 4: retrain the 300 policies, then evaluate them (~1-2 h on 16 cores)
 # Every target ends with the figures and a comparison of all results with reference/.
 set -euo pipefail
@@ -37,6 +38,8 @@ revision() {
 v21() {
     python experiments/v21_structure.py --outputs "$AST_OUTPUT"
     PYTHONPATH="$PYTHONPATH:$PWD/experiments" python experiments/v21_progress.py --outputs "$AST_OUTPUT"
+    python experiments/figures_v21.py --outputs "$AST_OUTPUT"
+    python experiments/schematics_v21.py --out "$AST_OUTPUT/figures_v21"
 }
 rl_train() {
     python experiments/study4_train.py --jobs "$JOBS"
@@ -51,8 +54,8 @@ case "${1:-all}" in
     rl-train) rl_train ;;
     v21) v21 ;;
     figures) ;;
-    all) studies; components; rl_eval; revision ;;
-    *) echo "usage: $0 [all|studies|components|rl-eval|revision|rl-train|figures]"; exit 1 ;;
+    all) studies; components; rl_eval; revision; v21 ;;
+    *) echo "usage: $0 [all|studies|components|rl-eval|revision|v21|rl-train|figures]"; exit 1 ;;
 esac
 python experiments/figures.py --outputs "$AST_OUTPUT"
 python experiments/check.py --outputs "$AST_OUTPUT"
